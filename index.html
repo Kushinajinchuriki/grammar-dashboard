@@ -60,6 +60,7 @@ input.ctl{width:min(260px,100%);font-size:16px}
     <label>German voice<select id="dev" class="ctl"></select></label>
     <label>Speed <span id="ratev"></span><input id="rate" type="range" min="0.6" max="1.3" step="0.05" value="0.9"></label>
     <div><label class="chk"><input id="sEn" type="checkbox" checked> Read the English meaning</label>
+    <label class="chk"><input id="sCase" type="checkbox" checked> Read the case (Akkusativ, Dativ …)</label>
     <label class="chk"><input id="sEx" type="checkbox"> Also read the German examples</label></div>
   </div>
   <div id="move" class="settings">
@@ -137,6 +138,8 @@ table.f b{color:var(--p1)}
 .pairs h4{margin:0 0 4px;font-size:13px;color:var(--mute)}
 .pairs div div{font-size:14.5px;padding:2px 0}
 .pairs em{color:var(--mute);font-style:normal}
+.cs{display:inline-block;font:700 12.5px/1 Barlow,sans-serif;padding:4px 7px;border-radius:5px;vertical-align:3px;margin-left:4px;color:#111;background:#cfcac0}
+.cs-n{background:#f3d34a}.cs-a{background:#6fcf7f}.cs-d{background:#f07a7a}.cs-da{background:#f5a64f}.cs-g{background:#f3a6c8}
 .uses div{font-size:15px;margin-top:4px}.uses em{color:var(--mute);font-style:normal}
 </style>
 <div id="sheet" class="sheet" role="dialog" aria-modal="true" aria-labelledby="ptitle"><div id="pane" class="pane"></div></div>
@@ -166,7 +169,7 @@ const GC=["#f08a7a","#f0a860","#e2c45a","#8fd16f","#7f9cf5","#bf94f0","#5cc8c2"]
 const SPK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-let G=[],TOP=[],ITEM={},S={piles:{},rev:{},ts:0},CFG={eng:"device",dev:"",rate:.9,en:true,ex:false};
+let G=[],TOP=[],ITEM={},S={piles:{},rev:{},ts:0},CFG={eng:"device",dev:"",rate:.9,en:true,ex:false,cs:true};
 try{Object.assign(S,JSON.parse(localStorage.getItem("gd-state")||"{}"));Object.assign(CFG,JSON.parse(localStorage.getItem("gd-cfg")||"{}"))}catch(e){}
 let filter="all",query="",openTopic=null;
 const pileOf=id=>S.piles[id]||0;
@@ -190,7 +193,20 @@ function sayDevice(lang,text){return new Promise(res=>{if(!SS)return res();const
   const tm=setTimeout(res,3000+text.length*140/CFG.rate);u.onend=u.onerror=()=>{clearTimeout(tm);res()};SS.speak(u)})}
 async function say(lang,text,tok){
   for(const c of chunks(text)){if(tok!==P.tok||P.jump!=null)return;await sayDevice(lang,c)}}
-function segs(it){const s=[];for(const[l,t]of it.sp){if(l==="en"&&!CFG.en)continue;s.push([l,t])}
+function caseSpeech(c){if(!c)return"";let t=" "+c+" ";
+  t=t.replace(/no case change/gi,"keine Kasusänderung").replace(/no object|\bnil\b/gi,"kein Objekt").replace(/\bonly\b/gi,"nur")
+   .replace(/\bAkk(usativ)?\b\.?/gi,"Akkusativ").replace(/\bDat(iv)?\b\.?/gi,"Dativ").replace(/\bNom(inativ)?\b/gi,"Nominativ")
+   .replace(/\bGen(itiv)?\b/gi,"Genitiv").replace(/\bModal\b/gi,"Modalverb").replace(/\bFixed\b/gi,"feste Wendung")
+   .replace(/(\S+) nur\b/g,"nur $1").replace(/\(([^)]*)\)/g,", $1")
+   .replace(/(Nominativ|Akkusativ|Dativ|Genitiv)\s*\+\s*(?=Nominativ|Akkusativ|Dativ|Genitiv)/g,"$1 und ").replace(/\s*\+\s*/g," plus ").replace(/\s*\/\s*/g," oder ").replace(/SDMA/g,"");
+  return t.replace(/\s+/g," ").replace(/\s,/g,",").trim().replace(/^,|,$/g,"").trim()}
+function caseKind(c){c=(c||"").toLowerCase();const a=/akk/.test(c),d=/dat/.test(c);
+  return a&&d?"da":d?"d":a?"a":/nom|no object|nil/.test(c)?"n":/gen/.test(c)?"g":"x"}
+function caseBadge(c){return c?`<span class="cs cs-${caseKind(c)}" title="Case">${esc(c)}</span>`:""}
+function segs(it){const s=[];let added=false;const cs=CFG.cs&&caseSpeech(it.case);
+  for(const[l,t]of it.sp){if(l==="en"&&!CFG.en){if(cs&&!added){s.push(["de",cs]);added=true}continue}
+    s.push([l,t]);if(l==="en"&&cs&&!added){s.push(["de",cs]);added=true}}
+  if(cs&&!added)s.splice(Math.min(1,s.length),0,["de",cs]);
   if(CFG.ex&&it.ex)for(const e of it.ex)s.push(["de",e.replace(/→/g,".")]);return s}
 
 /* ---------- player ---------- */
@@ -207,7 +223,7 @@ async function play(list,label,topics){if(!list.length){toast("Nothing in this p
   if(tok!==P.tok)return;const now=Date.now();P.topics.forEach(k=>S.rev[k]=now);if(P.topics.size){save();render()}
   stop();}
 function stop(){P.tok++;cancelSpeech();$("#player").classList.remove("on");document.querySelectorAll(".it.now").forEach(e=>e.classList.remove("now"))}
-function show(it){$("#pTitle").textContent=it.t+(it.en?" — "+it.en:"");$("#pSub").textContent=P.label+" · "+(P.i+1)+" of "+P.list.length;
+function show(it){$("#pTitle").textContent=it.t+(it.en?" — "+it.en:"")+(it.case?" · "+it.case:"");$("#pSub").textContent=P.label+" · "+(P.i+1)+" of "+P.list.length;
   document.querySelectorAll(".it.now").forEach(e=>e.classList.remove("now"));const el=document.getElementById("it-"+it.id);
   if(el){el.classList.add("now");el.scrollIntoView({block:"nearest",behavior:"smooth"})}}
 $("#pStop").onclick=stop;
@@ -256,12 +272,12 @@ $("#tabs").addEventListener("click",e=>{const b=e.target.closest("[data-tab]");i
 /* ---------- sheet ---------- */
 function itemHTML(it){const p=pileOf(it.id);let h=`<article class="it" id="it-${it.id}" style="--ipc:${PILES[p].c}"><div class="ih">
   <button class="spk" data-one="${it.id}" style="--pc:${PILES[p].c}" aria-label="Listen to ${esc(it.t)}">${SPK}</button>
-  <div><b class="de" lang="de">${esc(it.t)}</b>${it.en?`<span class="en">${esc(it.en)}</span>`:""}</div>
+  <div><b class="de" lang="de">${esc(it.t)} ${caseBadge(it.case)}</b>${it.en?`<span class="en">${esc(it.en)}</span>`:""}</div>
   <select class="mv" data-imv="${it.id}" aria-label="Pile for ${esc(it.t)}">${PILES.map((q,qi)=>`<option value="${qi}"${qi===p?" selected":""}>${q.n}</option>`).join("")}</select></div>`;
   if(it.forms)h+=`<table class="f" lang="de">${it.forms.map(f=>`<tr><td>${esc(f[0])}</td><td>${f[1]}</td><td lang="en">${esc(f[2])}</td></tr>`).join("")}</table>`;
   if(it.pairs)h+=`<div class="pairs">${Object.entries(it.pairs).filter(([,v])=>v.length).map(([k,v])=>`<div><h4>${esc(k)}</h4>${v.map(x=>`<div><span lang="de">${esc(x[0])}</span>${x[1]?` <em>· ${esc(x[1])}</em>`:""}</div>`).join("")}</div>`).join("")}</div>`;
   if(it.uses&&it.uses.length>1)h+=`<div class="uses">${it.uses.map(u=>`<div><em>${esc(u[0])}</em>${u[1]?` → <span lang="de">${esc(u[1])}</span>`:""}</div>`).join("")}</div>`;
-  if(it.info&&it.info.length)h+=`<div class="info">${it.info.map(([a,b])=>`<span><i>${esc(a)}:</i> ${esc(b)}</span>`).join("")}</div>`;
+  const inf=(it.info||[]).filter(x=>x[0]!=="Case");if(inf.length)h+=`<div class="info">${inf.map(([a,b])=>`<span><i>${esc(a)}:</i> ${esc(b)}</span>`).join("")}</div>`;
   if(it.ex&&it.ex.length&&!(it.uses&&it.uses.length>1))h+=`<div class="ex" lang="de">${it.ex.map(e=>`<div>${esc(e)}</div>`).join("")}</div>`;
   return h+"</article>"}
 function openSheet(t,keep){openTopic=t;const pane=$("#pane"),y=keep?pane.scrollTop:0;const h=home(t);
@@ -292,6 +308,7 @@ $("#load").onclick=()=>{try{const v=$("#paste").value.trim().replace(/^GD1:/,"")
 $("#dev").onchange=e=>{CFG.dev=e.target.value;saveCfg();sayDevice("de","Hallo! Ich bin, du bist.")};
 $("#rate").oninput=e=>{CFG.rate=+e.target.value;$("#ratev").textContent=CFG.rate+"×";saveCfg()};
 $("#sEn").onchange=e=>{CFG.en=e.target.checked;saveCfg()};
+$("#sCase").checked=CFG.cs!==false;$("#sCase").onchange=e=>{CFG.cs=e.target.checked;saveCfg()};
 $("#sEx").onchange=e=>{CFG.ex=e.target.checked;saveCfg()};
 $("#grp").onchange=e=>{filter=e.target.value;render()};
 $("#q").oninput=e=>{query=e.target.value.trim();render()};
