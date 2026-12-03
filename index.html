@@ -47,17 +47,22 @@ input.ctl{width:min(260px,100%);font-size:16px}
 .settings label{display:grid;gap:4px;font-size:14px;color:var(--mute)}
 .settings .chk{display:flex;align-items:center;gap:10px;color:var(--ink);font-size:15px;min-height:44px}
 .chk input{width:20px;height:20px}
+.about h2{font-size:22px;margin-bottom:6px}.about h3{font-size:16px;margin-bottom:4px}
+.about p,.about li{font-size:15px;margin:0 0 6px}.about ul{margin:0;padding-left:18px}.about a{color:inherit}
+.nums b{font-size:18px}
+@media(max-width:600px){.lede{font-size:15px}.bar{display:grid;grid-template-columns:1fr 1fr}.bar select,.bar input,#sync{grid-column:1/-1}.bar input.ctl{width:100%}.bar .btn{justify-content:center;padding:0 8px;font-size:15px}}
 </style>
 <header class="top">
   <p class="brand">🥨 Pretzel Logic <span>German grammar, untangled</span></p>
   <h1>Which topic is in which pile</h1>
-  <p class="lede">Each card is one section of your <b>Grammer Dashboard</b> doc, shown in the pile where most of its entries are. Press a speaker to hear it: the German word first, its forms in German, then the English meaning. Drag a section into another column to move it (on a phone, use “Move to”). Open a section to see every entry with its notes.</p>
+  <p class="lede">My German grammar notes, sorted into review piles. Press a speaker to hear the German word, its forms and its case, then the English meaning. Move a section to the next pile as you learn it, and open one to see every entry.</p>
   <div class="bar">
     <select id="grp" class="ctl" aria-label="Show group"></select>
     <input id="q" class="ctl" type="search" placeholder="Search a word, e.g. fahren" aria-label="Search">
     <button id="due" class="btn main" type="button">▶ Review due</button>
     <button id="setb" class="btn" type="button" aria-expanded="false">Voice settings</button>
-    <button id="moveb" class="btn" type="button" aria-expanded="false">Use on another device</button>
+    <button id="moveb" class="btn" type="button" aria-expanded="false">Other devices</button>
+    <button id="aboutb" class="btn" type="button" aria-expanded="false">About</button>
     <span id="sync" class="sync">Loading…</span>
   </div>
   <div id="settings" class="settings">
@@ -66,6 +71,17 @@ input.ctl{width:min(260px,100%);font-size:16px}
     <div><label class="chk"><input id="sEn" type="checkbox" checked> Read the English meaning</label>
     <label class="chk"><input id="sCase" type="checkbox" checked> Read the case (Akkusativ, Dativ …)</label>
     <label class="chk"><input id="sEx" type="checkbox"> Also read the German examples</label></div>
+  </div>
+  <div id="about" class="settings about">
+    <div><h2>About Pretzel Logic</h2>
+    <p>A German-learning tool I designed for my own studies. I keep my grammar notes in a Google Doc; this app turns them into a spaced-repetition board that reads every conjugation and grammatical case aloud.</p>
+    <p class="nums"><b id="nTopics">–</b> sections · <b id="nItems">–</b> entries · <b>4</b> review piles</p></div>
+    <div><h3>How it works</h3><ul>
+      <li>Every hour a GitHub Action downloads the doc and a Python parser turns its tables into structured data.</li>
+      <li>The page is plain HTML and JavaScript on GitHub Pages: no server, no tracking, no cost.</li>
+      <li>Speech uses the browser’s built-in German voice, so it also works offline.</li></ul></div>
+    <div><h3>Credits</h3><p>Designed, specified and tested by <a href="https://github.com/Kushinajinchuriki">Kushinajinchuriki</a>; code written with an AI coding assistant (Claude).</p>
+    <p><a href="https://github.com/Kushinajinchuriki/grammar-dashboard">Source code on GitHub</a></p></div>
   </div>
   <div id="move" class="settings">
     <label>1 · On this device, copy your progress code<textarea id="code" class="ctl" rows="3" readonly style="padding:8px;font-size:13px"></textarea></label>
@@ -304,6 +320,7 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape"){if($("#sheet").clas
 function saveCfg(){try{localStorage.setItem("gd-cfg",JSON.stringify(CFG))}catch(e){}}
 $("#setb").onclick=()=>{const s=$("#settings").classList.toggle("on");$("#setb").setAttribute("aria-expanded",s)};
 $("#rate").value=CFG.rate;$("#ratev").textContent=CFG.rate+"×";$("#sEn").checked=CFG.en;$("#sEx").checked=CFG.ex;
+$("#aboutb").onclick=()=>{const s=$("#about").classList.toggle("on");$("#aboutb").setAttribute("aria-expanded",s)};
 $("#moveb").onclick=()=>{const s=$("#move").classList.toggle("on");$("#moveb").setAttribute("aria-expanded",s);
   $("#code").value="GD1:"+btoa(unescape(encodeURIComponent(JSON.stringify({p:S.piles,r:S.rev}))))};
 $("#copy").onclick=async()=>{try{await navigator.clipboard.writeText($("#code").value);toast("Code copied")}catch(e){$("#code").select();toast("Select the code and copy it")}};
@@ -323,6 +340,7 @@ fetch("data.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{G=Array.isArray
   if(d.updated)$("#sync").textContent="Doc checked "+new Date(d.updated).toLocaleString([], {dateStyle:"medium",timeStyle:"short"})+" · progress saved on this device";const L="ABCDEFGHIJ";
   G.forEach((g,gi)=>g.topics.forEach(t=>{t.g=gi;t.letter=L[gi];t.key=g.name+"|"+t.title;t.idx=TOP.length;TOP.push(t);t.items.forEach(i=>ITEM[i.id]=i)}));
   $("#grp").innerHTML=`<option value="all">All groups (A–${L[G.length-1]})</option>`+G.map((g,i)=>`<option value="${i}">${L[i]} · ${esc(g.name)}</option>`).join("");
+  $("#nTopics").textContent=TOP.length;$("#nItems").textContent=Object.keys(ITEM).length;
   render()}).catch(()=>{$("#board").innerHTML='<p style="grid-column:1/-1">Could not load the topics. Reload the page to try again.</p>'});
 }
 </script>
