@@ -1,0 +1,57 @@
+name: Sync from Google Doc
+
+on:
+  schedule:
+    - cron: "17 * * * *"   # every hour
+  workflow_dispatch:        # "Run workflow" button for an instant sync
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-doc
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    env:
+      DOC_ID: 1UZUTRbDSj73aApSJkj2nVd2l-34lHO9u1qx2utqQdGg
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Download the doc as Markdown
+        run: |
+          curl -sSL --fail -o doc.md \
+            "https://docs.google.com/document/d/${DOC_ID}/export?format=md"
+          echo "Downloaded $(wc -c < doc.md) bytes"
+
+      - name: Rebuild data.json
+        run: python tools/parse.py doc.md data.json > /dev/null
+
+      - name: Commit if the doc changed
+        run: |
+          git config user.name "doc-sync"
+          git config user.email "doc-sync@users.noreply.github.com"
+          python - <<'EOF'
+          import json, subprocess
+          new = json.load(open("data.json"))
+          try:
+              old = json.loads(subprocess.run(["git", "show", "HEAD:data.json"], capture_output=True, text=True).stdout)
+          except Exception:
+              old = {}
+          same = (old.get("groups") if isinstance(old, dict) else old) == new["groups"]
+          open("same.flag", "w").write("1" if same else "0")
+          EOF
+          if [ "$(cat same.flag)" = "1" ]; then
+            echo "No changes in the doc."
+            git checkout -- data.json
+          else
+            git add data.json
+            git commit -m "Update from Google Doc"
+            git push
+          fi

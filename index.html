@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grammar Dashboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&family=Barlow+Semi+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a calm study tool, like the vocab board you already use.
+   IDEA: a German Lernkartei (Leitner box): four piles of index cards, review the due ones.
+   PICTURE: the board itself, four columns with the flag's colours marking the piles.
+   COLOUR and TYPE: charcoal ground; piles in stone, Rot, Gold, green; Barlow throughout.
+   LAYOUT: compact controls, then the board; a reading sheet slides over it; a player bar docks at the bottom. */
+:root{color-scheme:light dark;
+--bg:light-dark(#f3f1ec,#151515);--panel:light-dark(#ffffff,#1f1f1f);--card:light-dark(#faf9f6,#262626);--line:light-dark(#dedad2,#333);
+--ink:light-dark(#1b1b1b,#f2f2f2);--mute:light-dark(#6b6760,#a3a3a3);--soft:light-dark(#eeebe4,#2d2d2d);
+--p0:light-dark(#8c877e,#b9b4ab);--p1:light-dark(#c8102e,#e0303f);--p2:light-dark(#d99a00,#ffce00);--p3:light-dark(#2e8b57,#45b878)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip;padding-bottom:96px}
+button,select,input{font:inherit;color:inherit}
+h1,h2,h3{font-family:"Barlow Semi Condensed",Barlow,sans-serif;margin:0;line-height:1.1}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{padding:22px max(4vw,14px) 10px;display:grid;gap:12px}
+.top h1{font-size:clamp(30px,5vw,44px);font-weight:700}
+.lede{color:var(--mute);max-width:70ch;margin:0}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.ctl{background:var(--panel);border:1px solid var(--line);border-radius:10px;min-height:44px;padding:0 12px}
+select.ctl{padding-right:8px}
+input.ctl{width:min(260px,100%);font-size:16px}
+.btn{background:var(--panel);border:1px solid var(--line);border-radius:10px;min-height:44px;padding:0 14px;cursor:pointer;display:inline-flex;align-items:center;gap:8px;font-weight:600}
+.btn:hover{border-color:var(--mute)}
+.btn.main{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+:focus-visible{outline:2px solid var(--p2);outline-offset:2px}
+.sync{font-size:13px;color:var(--mute)}
+.settings{display:none;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px;gap:12px 20px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.settings.on{display:grid}
+.settings label{display:grid;gap:4px;font-size:14px;color:var(--mute)}
+.settings .chk{display:flex;align-items:center;gap:10px;color:var(--ink);font-size:15px;min-height:44px}
+.chk input{width:20px;height:20px}
+</style>
+<header class="top">
+  <h1>Which topic is in which pile</h1>
+  <p class="lede">Each card is one section of your <b>Grammer Dashboard</b> doc, shown in the pile where most of its entries are. Press a speaker to hear it: the German word first, its forms in German, then the English meaning. Drag a section into another column to move it (on a phone, use “Move to”). Open a section to see every entry with its notes.</p>
+  <div class="bar">
+    <select id="grp" class="ctl" aria-label="Show group"></select>
+    <input id="q" class="ctl" type="search" placeholder="Search a word, e.g. fahren" aria-label="Search">
+    <button id="due" class="btn main" type="button">▶ Review due</button>
+    <button id="setb" class="btn" type="button" aria-expanded="false">Voice settings</button>
+    <button id="moveb" class="btn" type="button" aria-expanded="false">Use on another device</button>
+    <span id="sync" class="sync">Loading…</span>
+  </div>
+  <div id="settings" class="settings">
+    <label>German voice<select id="dev" class="ctl"></select></label>
+    <label>Speed <span id="ratev"></span><input id="rate" type="range" min="0.6" max="1.3" step="0.05" value="0.9"></label>
+    <div><label class="chk"><input id="sEn" type="checkbox" checked> Read the English meaning</label>
+    <label class="chk"><input id="sEx" type="checkbox"> Also read the German examples</label></div>
+  </div>
+  <div id="move" class="settings">
+    <label>1 · On this device, copy your progress code<textarea id="code" class="ctl" rows="3" readonly style="padding:8px;font-size:13px"></textarea></label>
+    <div style="display:grid;gap:8px;align-content:start"><button id="copy" class="btn" type="button">Copy code</button><span class="sync">Send it to yourself (e.g. by email or WhatsApp).</span></div>
+    <label>2 · On the other device, paste it here<textarea id="paste" class="ctl" rows="3" style="padding:8px;font-size:16px"></textarea></label>
+    <div style="display:grid;gap:8px;align-content:start"><button id="load" class="btn main" type="button">Load progress</button><span class="sync">This replaces the piles on that device.</span></div>
+  </div>
+</header>
+
+<style>
+.tabs{display:none;gap:8px;padding:0 max(4vw,14px) 10px;overflow-x:auto}
+.tabs button{flex:none;border:1px solid var(--line);background:var(--panel);border-radius:999px;min-height:40px;padding:0 14px;font-weight:600;cursor:pointer}
+.board{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;padding:0 max(4vw,14px);align-items:start}
+.col{background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--pc);border-radius:12px;padding:12px;min-height:220px}
+.col.over{outline:2px dashed var(--pc);outline-offset:-6px}
+.ch{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.ch h2{font-size:21px}
+.ch small{display:block;color:var(--mute);font-size:13px;margin-top:3px}
+.ch>div{flex:1}
+.spk{flex:none;width:44px;height:44px;border-radius:50%;border:1.5px solid var(--pc,var(--mute));background:transparent;cursor:pointer;display:grid;place-items:center;color:var(--ink)}
+.spk svg{width:18px;height:18px}
+.spk.on{background:var(--pc,var(--ink));color:var(--bg)}
+.gl{font-size:12.5px;font-weight:700;color:var(--gc);margin:14px 2px 6px;display:flex;gap:6px;align-items:center}
+.gl::before{content:"";width:9px;height:9px;border-radius:2px;background:var(--gc)}
+.card{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gc);border-radius:8px;padding:10px 10px 10px 12px;margin-bottom:8px;cursor:pointer;display:grid;gap:8px}
+.card[draggable=true]{cursor:grab}
+.card:hover{border-color:var(--mute);border-left-color:var(--gc)}
+.card .row{display:flex;gap:10px;align-items:flex-start}
+.card h3{font-size:16.5px;flex:1;font-weight:700;overflow-wrap:anywhere}
+.card small{color:var(--mute);font-size:13px}
+.due{display:inline-block;font-size:11.5px;font-weight:700;background:var(--pc);color:#111;border-radius:4px;padding:1px 6px;margin-left:6px;vertical-align:1px}
+.mix{display:flex;height:5px;border-radius:3px;overflow:hidden;background:var(--soft)}
+.mix i{display:block}
+.mv{min-height:40px;border-radius:8px;border:1px solid var(--line);background:var(--panel);padding:0 8px;font-size:14px;width:100%}
+.empty{border:1.5px dashed var(--line);border-radius:8px;padding:18px;text-align:center;color:var(--mute);font-size:14px}
+@media(max-width:820px){
+ .tabs{display:flex}
+ .board{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:6px}
+ .col{flex:0 0 86%;scroll-snap-align:start}
+}
+</style>
+<nav id="tabs" class="tabs" aria-label="Piles"></nav>
+<main id="board" class="board" aria-live="polite"><p style="grid-column:1/-1;color:var(--mute)">Loading your topics…</p></main>
+
+<style>
+.sheet{position:fixed;inset:0;z-index:20;display:none;background:rgb(0 0 0/.45)}
+.sheet.on{display:block}
+.pane{position:absolute;inset:0 0 0 auto;width:min(760px,100%);background:var(--bg);overflow-y:auto;padding:18px max(3vw,14px) 120px;border-left:1px solid var(--line)}
+.ph{display:flex;gap:10px;align-items:flex-start;position:sticky;top:-18px;background:var(--bg);padding:14px 0 10px;z-index:1;border-bottom:1px solid var(--line)}
+.ph h2{font-size:clamp(24px,4vw,32px);flex:1}
+.ph .gl{margin:0 0 6px}
+.x{width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:var(--panel);cursor:pointer;font-size:22px;flex:none}
+.pa{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+.notes{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:4px 14px;margin-bottom:14px}
+.notes summary{cursor:pointer;font-weight:700;min-height:40px;display:flex;align-items:center}
+.notes p{margin:6px 0;font-size:15px}
+.it{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--ipc);border-radius:10px;padding:12px 14px;margin-bottom:10px;scroll-margin:90px}
+.it.now{box-shadow:0 0 0 2px var(--p2)}
+.ih{display:flex;gap:12px;align-items:flex-start}
+.ih>div{flex:1}
+.ih b.de{font-size:20px;display:block;line-height:1.2}
+.ih .en{color:var(--mute)}
+.ih select{width:auto;min-height:36px}
+.info{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:8px;font-size:14.5px}
+.info span i{font-style:normal;color:var(--mute)}
+.ex{margin:8px 0 0;padding-left:12px;border-left:2px solid var(--line);font-style:italic;font-size:15px}
+.ex div+div{margin-top:3px}
+table.f{border-collapse:collapse;margin-top:8px;font-size:15px;width:100%}
+table.f td{padding:4px 8px 4px 0;border-top:1px solid var(--line);vertical-align:top}
+table.f td:first-child{color:var(--mute);width:6.5em}
+table.f td:last-child{color:var(--mute)}
+table.f b{color:var(--p1)}
+.pairs{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px;margin-top:8px}
+.pairs h4{margin:0 0 4px;font-size:13px;color:var(--mute)}
+.pairs div div{font-size:14.5px;padding:2px 0}
+.pairs em{color:var(--mute);font-style:normal}
+.uses div{font-size:15px;margin-top:4px}.uses em{color:var(--mute);font-style:normal}
+</style>
+<div id="sheet" class="sheet" role="dialog" aria-modal="true" aria-labelledby="ptitle"><div id="pane" class="pane"></div></div>
+
+<style>
+.player{position:fixed;left:50%;bottom:12px;transform:translateX(-50%);width:min(720px,calc(100% - 20px));background:var(--ink);color:var(--bg);border-radius:14px;padding:10px 12px;display:none;gap:10px;align-items:center;z-index:30;box-shadow:0 8px 30px rgb(0 0 0/.35)}
+.player.on{display:flex}
+.player .t{flex:1;line-height:1.25}
+.player .t b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.player .t small{opacity:.75;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.player button{width:44px;height:44px;border-radius:10px;border:0;background:rgb(127 127 127/.25);color:inherit;cursor:pointer;font-size:17px;flex:none}
+.toast{position:fixed;top:14px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;z-index:40;display:none;max-width:90vw}
+</style>
+<div id="player" class="player" aria-live="polite">
+  <button id="pPrev" type="button" aria-label="Previous">⏮</button>
+  <button id="pPlay" type="button" aria-label="Pause">⏸</button>
+  <button id="pNext" type="button" aria-label="Next">⏭</button>
+  <div class="t"><b id="pTitle"></b><small id="pSub"></small></div>
+  <button id="pStop" type="button" aria-label="Stop">✕</button>
+</div>
+<div id="toast" class="toast"></div>
+
+<script>
+{
+const PILES=[{n:"Not started",c:"var(--p0)"},{n:"Every 2 days",c:"var(--p1)",d:2},{n:"Once a week",c:"var(--p2)",d:7},{n:"Once a month",c:"var(--p3)",d:30}];
+const GC=["#f08a7a","#f0a860","#e2c45a","#8fd16f","#7f9cf5","#bf94f0","#5cc8c2"];
+const SPK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let G=[],TOP=[],ITEM={},S={piles:{},rev:{},ts:0},CFG={eng:"device",dev:"",rate:.9,en:true,ex:false};
+try{Object.assign(S,JSON.parse(localStorage.getItem("gd-state")||"{}"));Object.assign(CFG,JSON.parse(localStorage.getItem("gd-cfg")||"{}"))}catch(e){}
+let filter="all",query="",openTopic=null;
+const pileOf=id=>S.piles[id]||0;
+const toast=m=>{const t=$("#toast");t.textContent=m;t.style.display="block";clearTimeout(toast.h);toast.h=setTimeout(()=>t.style.display="none",2600)};
+
+/* ---------- saving (this device) ---------- */
+function save(){S.ts=Date.now();try{localStorage.setItem("gd-state",JSON.stringify(S))}catch(e){toast("Your browser blocked saving: progress will reset on reload")}}
+function applyRemote(){}
+/* ---------- speech ---------- */
+let voices=[];
+const SS=window.speechSynthesis;
+function loadVoices(){if(!SS)return;voices=SS.getVoices();const de=voices.filter(v=>/^de/i.test(v.lang));
+  $("#dev").innerHTML=de.length?de.map(v=>`<option value="${esc(v.name)}">${esc(v.name)} (${esc(v.lang)})</option>`).join(""):'<option value="">No German voice on this device</option>';
+  if(CFG.dev&&de.some(v=>v.name===CFG.dev))$("#dev").value=CFG.dev}
+if(SS){loadVoices();SS.onvoiceschanged=loadVoices}
+function deVoice(){const de=voices.filter(v=>/^de/i.test(v.lang));return de.find(v=>v.name===CFG.dev)||de.find(v=>/google|natural|premium|enhanced/i.test(v.name))||de[0]}
+function enVoice(){const en=voices.filter(v=>/^en/i.test(v.lang));return en.find(v=>/en-GB/i.test(v.lang)&&/google|natural|premium/i.test(v.name))||en.find(v=>/en-GB/i.test(v.lang))||en[0]}
+function chunks(t){const out=[];let cur="";for(const p of t.split(/(?<=[.;!?])\s+/)){if((cur+" "+p).length>170&&cur){out.push(cur);cur=p}else cur=cur?cur+" "+p:p}if(cur)out.push(cur);return out}
+function sayDevice(lang,text){return new Promise(res=>{if(!SS)return res();const u=new SpeechSynthesisUtterance(text);
+  u.lang=lang==="de"?"de-DE":"en-GB";const v=lang==="de"?deVoice():enVoice();if(v)u.voice=v;u.rate=CFG.rate;
+  const tm=setTimeout(res,3000+text.length*140/CFG.rate);u.onend=u.onerror=()=>{clearTimeout(tm);res()};SS.speak(u)})}
+async function say(lang,text,tok){
+  for(const c of chunks(text)){if(tok!==P.tok||P.jump!=null)return;await sayDevice(lang,c)}}
+function segs(it){const s=[];for(const[l,t]of it.sp){if(l==="en"&&!CFG.en)continue;s.push([l,t])}
+  if(CFG.ex&&it.ex)for(const e of it.ex)s.push(["de",e.replace(/→/g,".")]);return s}
+
+/* ---------- player ---------- */
+const P={list:[],i:0,tok:0,jump:null,paused:false,label:"",topics:new Set()};
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+function cancelSpeech(){try{SS&&SS.cancel()}catch(e){}}
+async function play(list,label,topics){if(!list.length){toast("Nothing in this pile yet");return}
+  stop();const tok=++P.tok;Object.assign(P,{list,i:0,jump:null,paused:false,label,topics:new Set(topics||[])});
+  $("#player").classList.add("on");$("#pPlay").textContent="⏸";
+  while(P.i<P.list.length){if(tok!==P.tok)return;const it=P.list[P.i];show(it);
+    for(const[l,t]of segs(it)){if(tok!==P.tok||P.jump!=null)break;while(P.paused&&tok===P.tok)await sleep(200);await say(l,t,tok);await sleep(250)}
+    if(tok!==P.tok)return;if(P.jump!=null){P.i=P.jump;P.jump=null;continue}
+    await sleep(500);P.i++}
+  if(tok!==P.tok)return;const now=Date.now();P.topics.forEach(k=>S.rev[k]=now);if(P.topics.size){save();render()}
+  stop();}
+function stop(){P.tok++;cancelSpeech();$("#player").classList.remove("on");document.querySelectorAll(".it.now").forEach(e=>e.classList.remove("now"))}
+function show(it){$("#pTitle").textContent=it.t+(it.en?" — "+it.en:"");$("#pSub").textContent=P.label+" · "+(P.i+1)+" of "+P.list.length;
+  document.querySelectorAll(".it.now").forEach(e=>e.classList.remove("now"));const el=document.getElementById("it-"+it.id);
+  if(el){el.classList.add("now");el.scrollIntoView({block:"nearest",behavior:"smooth"})}}
+$("#pStop").onclick=stop;
+$("#pNext").onclick=()=>{if(P.i<P.list.length-1){P.jump=P.i+1;P.paused=false;$("#pPlay").textContent="⏸";cancelSpeech()}};
+$("#pPrev").onclick=()=>{P.jump=Math.max(0,P.i-1);P.paused=false;$("#pPlay").textContent="⏸";cancelSpeech()};
+$("#pPlay").onclick=()=>{P.paused=!P.paused;$("#pPlay").textContent=P.paused?"▶":"⏸";
+  if(P.paused){P.jump=P.i;cancelSpeech()}};
+
+/* ---------- board ---------- */
+function topicsShown(){const q=query.toLowerCase();return TOP.filter(t=>(filter==="all"||String(t.g)===filter)&&
+  (!q||t.title.toLowerCase().includes(q)||t.items.some(i=>(i.t+" "+i.en+" "+(i.info||[]).map(x=>x[1]).join(" ")).toLowerCase().includes(q))))}
+function counts(t){const c=[0,0,0,0];t.items.forEach(i=>c[pileOf(i.id)]++);return c}
+function home(t){const c=counts(t);let b=0;c.forEach((n,i)=>{if(n>c[b])b=i});return b}
+function isDue(t){const h=home(t);if(!h)return false;const last=S.rev[t.key]||0;return Date.now()-last>=PILES[h].d*864e5-36e5}
+function itemsIn(p,ts){const o=[];ts.forEach(t=>t.items.forEach(i=>{if(pileOf(i.id)===p)o.push(i)}));return o}
+function render(){const ts=topicsShown();const by=[[],[],[],[]];ts.forEach(t=>by[home(t)].push(t));
+  $("#board").innerHTML=PILES.map((p,pi)=>{const its=itemsIn(pi,ts);let lastG=-1;
+    const cards=by[pi].map(t=>{const c=counts(t),n=t.items.length;let gl="";if(t.g!==lastG){lastG=t.g;gl=`<div class="gl" style="--gc:${GC[t.g%7]}">${esc(t.letter+" · "+G[t.g].name)}</div>`}
+      const parts=c.map((k,i)=>k?`${k} ${PILES[i].n.toLowerCase()}`:"").filter(Boolean);
+      const sub=n?(c[pi]===n?`${n} ${n===1?"entry":"entries"} · all here`:parts.join(" · ")):"notes only";
+      const mix=n&&c[pi]!==n?`<div class="mix">${c.map((k,i)=>k?`<i style="width:${k/n*100}%;background:${PILES[i].c}"></i>`:"").join("")}</div>`:"";
+      return gl+`<div class="card" draggable="true" data-k="${t.idx}" style="--gc:${GC[t.g%7]};--pc:${p.c}">
+        <div class="row"><h3>${esc(t.title)}${isDue(t)?'<span class="due">due</span>':""}</h3>${n?`<button class="spk" data-play="${t.idx}" style="--pc:${p.c}" aria-label="Listen to ${esc(t.title)}">${SPK}</button>`:""}</div>
+        <small>${sub}</small>${mix}
+        <select class="mv" data-mv="${t.idx}" aria-label="Move whole section"><option value="">Move whole section to…</option>${PILES.map((q,qi)=>`<option value="${qi}">${q.n}</option>`).join("")}</select></div>`}).join("");
+    return `<section class="col" id="col${pi}" data-p="${pi}" style="--pc:${p.c}"><div class="ch"><div><h2>${p.n}</h2><small>${by[pi].length} section${by[pi].length===1?"":"s"} · ${its.length} entr${its.length===1?"y":"ies"}</small></div>
+      <button class="spk" data-pile="${pi}" aria-label="Listen to ${p.n}">${SPK}</button></div>${cards||'<div class="empty">Drag a section here</div>'}</section>`}).join("");
+  $("#tabs").innerHTML=PILES.map((p,i)=>`<button data-tab="${i}" style="border-color:${p.c}">${p.n} · ${by[i].length}</button>`).join("");
+  const due=TOP.filter(isDue);$("#due").textContent=due.length?`▶ Review due (${due.length})`:"▶ Nothing due";}
+
+function moveTopic(t,p){t.items.forEach(i=>{if(p)S.piles[i.id]=p;else delete S.piles[i.id]});if(p&&!S.rev[t.key])S.rev[t.key]=Date.now();save();render();toast(`“${t.title}” → ${PILES[p].n}`)}
+const B=$("#board");
+B.addEventListener("click",e=>{const pl=e.target.closest("[data-play]"),pp=e.target.closest("[data-pile]");
+  if(pl){const t=TOP[pl.dataset.play];play(t.items,t.title,[t.key]);return}
+  if(pp){const p=+pp.dataset.pile,ts=topicsShown().filter(t=>home(t)===p);play(itemsIn(p,topicsShown()),PILES[p].n,ts.map(t=>t.key));return}
+  if(e.target.closest("select"))return;const c=e.target.closest(".card");if(c)openSheet(TOP[c.dataset.k])});
+B.addEventListener("change",e=>{const s=e.target.closest("[data-mv]");if(s&&s.value!=="")moveTopic(TOP[s.dataset.mv],+s.value)});
+let dragK=null;
+B.addEventListener("dragstart",e=>{const c=e.target.closest(".card");if(c){dragK=c.dataset.k;e.dataTransfer.setData("text/plain",dragK);e.dataTransfer.effectAllowed="move"}});
+B.addEventListener("dragover",e=>{const c=e.target.closest(".col");if(c&&dragK!=null){e.preventDefault();document.querySelectorAll(".col.over").forEach(x=>x!==c&&x.classList.remove("over"));c.classList.add("over")}});
+B.addEventListener("dragleave",e=>{const c=e.target.closest(".col");if(c&&!c.contains(e.relatedTarget))c.classList.remove("over")});
+B.addEventListener("drop",e=>{const c=e.target.closest(".col");if(c&&dragK!=null){e.preventDefault();c.classList.remove("over");moveTopic(TOP[dragK],+c.dataset.p);dragK=null}});
+B.addEventListener("dragend",()=>{dragK=null;document.querySelectorAll(".col.over").forEach(x=>x.classList.remove("over"))});
+$("#tabs").addEventListener("click",e=>{const b=e.target.closest("[data-tab]");if(b)document.getElementById("col"+b.dataset.tab).scrollIntoView({behavior:"smooth",inline:"start",block:"nearest"})});
+
+/* ---------- sheet ---------- */
+function itemHTML(it){const p=pileOf(it.id);let h=`<article class="it" id="it-${it.id}" style="--ipc:${PILES[p].c}"><div class="ih">
+  <button class="spk" data-one="${it.id}" style="--pc:${PILES[p].c}" aria-label="Listen to ${esc(it.t)}">${SPK}</button>
+  <div><b class="de" lang="de">${esc(it.t)}</b>${it.en?`<span class="en">${esc(it.en)}</span>`:""}</div>
+  <select class="mv" data-imv="${it.id}" aria-label="Pile for ${esc(it.t)}">${PILES.map((q,qi)=>`<option value="${qi}"${qi===p?" selected":""}>${q.n}</option>`).join("")}</select></div>`;
+  if(it.forms)h+=`<table class="f" lang="de">${it.forms.map(f=>`<tr><td>${esc(f[0])}</td><td>${f[1]}</td><td lang="en">${esc(f[2])}</td></tr>`).join("")}</table>`;
+  if(it.pairs)h+=`<div class="pairs">${Object.entries(it.pairs).filter(([,v])=>v.length).map(([k,v])=>`<div><h4>${esc(k)}</h4>${v.map(x=>`<div><span lang="de">${esc(x[0])}</span>${x[1]?` <em>· ${esc(x[1])}</em>`:""}</div>`).join("")}</div>`).join("")}</div>`;
+  if(it.uses&&it.uses.length>1)h+=`<div class="uses">${it.uses.map(u=>`<div><em>${esc(u[0])}</em>${u[1]?` → <span lang="de">${esc(u[1])}</span>`:""}</div>`).join("")}</div>`;
+  if(it.info&&it.info.length)h+=`<div class="info">${it.info.map(([a,b])=>`<span><i>${esc(a)}:</i> ${esc(b)}</span>`).join("")}</div>`;
+  if(it.ex&&it.ex.length&&!(it.uses&&it.uses.length>1))h+=`<div class="ex" lang="de">${it.ex.map(e=>`<div>${esc(e)}</div>`).join("")}</div>`;
+  return h+"</article>"}
+function openSheet(t,keep){openTopic=t;const pane=$("#pane"),y=keep?pane.scrollTop:0;const h=home(t);
+  pane.innerHTML=`<div class="ph"><div><div class="gl" style="--gc:${GC[t.g%7]}">${esc(t.letter+" · "+G[t.g].name)}</div><h2 id="ptitle">${esc(t.title)}</h2></div><button class="x" id="close" type="button" aria-label="Close">×</button></div>
+  <div class="pa">${t.items.length?`<button class="btn main" id="playAll" type="button">▶ Listen to all ${t.items.length}</button>`:""}
+  <select class="ctl" id="mvAll" aria-label="Move whole section"><option value="">Move whole section to…</option>${PILES.map((q,qi)=>`<option value="${qi}">${q.n}${qi===h?" (now)":""}</option>`).join("")}</select></div>
+  ${t.notes.length?`<details class="notes"${t.items.length?"":" open"}><summary>Notes from your doc (${t.notes.length})</summary>${t.notes.map(n=>`<p>${n}</p>`).join("")}</details>`:""}
+  ${t.items.map(itemHTML).join("")}`;
+  $("#sheet").classList.add("on");document.body.style.overflow="hidden";pane.scrollTop=y;if(!keep)$("#close").focus()}
+function closeSheet(){$("#sheet").classList.remove("on");document.body.style.overflow="";openTopic=null}
+$("#sheet").addEventListener("click",e=>{if(e.target.id==="sheet"||e.target.id==="close")return closeSheet();const t=openTopic;
+  if(e.target.closest("#playAll"))return play(t.items,t.title,[t.key]);
+  const o=e.target.closest("[data-one]");if(o){const i=t.items.findIndex(x=>x.id===o.dataset.one);play(t.items.slice(i),t.title,[])}});
+$("#sheet").addEventListener("change",e=>{const t=openTopic;
+  if(e.target.id==="mvAll"&&e.target.value!==""){moveTopic(t,+e.target.value);openSheet(t,true)}
+  const s=e.target.closest("[data-imv]");if(s){const p=+s.value;if(p)S.piles[s.dataset.imv]=p;else delete S.piles[s.dataset.imv];save();render();openSheet(t,true)}});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){if($("#sheet").classList.contains("on"))closeSheet();else stop()}});
+
+/* ---------- controls ---------- */
+function saveCfg(){try{localStorage.setItem("gd-cfg",JSON.stringify(CFG))}catch(e){}}
+$("#setb").onclick=()=>{const s=$("#settings").classList.toggle("on");$("#setb").setAttribute("aria-expanded",s)};
+$("#rate").value=CFG.rate;$("#ratev").textContent=CFG.rate+"×";$("#sEn").checked=CFG.en;$("#sEx").checked=CFG.ex;
+$("#moveb").onclick=()=>{const s=$("#move").classList.toggle("on");$("#moveb").setAttribute("aria-expanded",s);
+  $("#code").value="GD1:"+btoa(unescape(encodeURIComponent(JSON.stringify({p:S.piles,r:S.rev}))))};
+$("#copy").onclick=async()=>{try{await navigator.clipboard.writeText($("#code").value);toast("Code copied")}catch(e){$("#code").select();toast("Select the code and copy it")}};
+$("#load").onclick=()=>{try{const v=$("#paste").value.trim().replace(/^GD1:/,"");const d=JSON.parse(decodeURIComponent(escape(atob(v))));
+  S.piles=d.p||{};S.rev=d.r||{};save();render();$("#paste").value="";toast("Progress loaded")}catch(e){toast("That code didn’t work: copy the whole code and try again")}};
+$("#dev").onchange=e=>{CFG.dev=e.target.value;saveCfg();sayDevice("de","Hallo! Ich bin, du bist.")};
+$("#rate").oninput=e=>{CFG.rate=+e.target.value;$("#ratev").textContent=CFG.rate+"×";saveCfg()};
+$("#sEn").onchange=e=>{CFG.en=e.target.checked;saveCfg()};
+$("#sEx").onchange=e=>{CFG.ex=e.target.checked;saveCfg()};
+$("#grp").onchange=e=>{filter=e.target.value;render()};
+$("#q").oninput=e=>{query=e.target.value.trim();render()};
+$("#due").onclick=()=>{const ts=TOP.filter(isDue);if(!ts.length)return toast("Nothing is due. Move sections into a pile to start reviewing.");
+  play(ts.flatMap(t=>t.items.filter(i=>pileOf(i.id)>0)),"Due today",ts.map(t=>t.key))};
+
+fetch("data.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{G=Array.isArray(d)?d:d.groups;
+  if(d.updated)$("#sync").textContent="Doc checked "+new Date(d.updated).toLocaleString([], {dateStyle:"medium",timeStyle:"short"})+" · progress saved on this device";const L="ABCDEFGHIJ";
+  G.forEach((g,gi)=>g.topics.forEach(t=>{t.g=gi;t.letter=L[gi];t.key=g.name+"|"+t.title;t.idx=TOP.length;TOP.push(t);t.items.forEach(i=>ITEM[i.id]=i)}));
+  $("#grp").innerHTML=`<option value="all">All groups (A–${L[G.length-1]})</option>`+G.map((g,i)=>`<option value="${i}">${L[i]} · ${esc(g.name)}</option>`).join("");
+  render()}).catch(()=>{$("#board").innerHTML='<p style="grid-column:1/-1">Could not load the topics. Reload the page to try again.</p>'});
+}
+</script>
+</body>
+</html>
