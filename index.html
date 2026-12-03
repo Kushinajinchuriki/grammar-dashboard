@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Grammar Dashboard</title>
+<title>Pretzel Logic · German grammar</title>
+<meta name="description" content="Pretzel Logic: German grammar review board with spoken conjugations, cases and spaced-repetition piles.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&family=Barlow+Semi+Condensed:wght@600;700&display=swap" rel="stylesheet">
 <style>
@@ -28,6 +29,8 @@ h1,h2,h3{font-family:"Barlow Semi Condensed",Barlow,sans-serif;margin:0;line-hei
 
 <style>
 .top{padding:22px max(4vw,14px) 10px;display:grid;gap:12px}
+.brand{margin:0;font:800 20px/1 "Barlow Semi Condensed",Barlow,sans-serif;color:var(--p2);letter-spacing:.01em}
+.brand span{font:500 14px Barlow,sans-serif;color:var(--mute);margin-left:8px}
 .top h1{font-size:clamp(30px,5vw,44px);font-weight:700}
 .lede{color:var(--mute);max-width:70ch;margin:0}
 .bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
@@ -46,6 +49,7 @@ input.ctl{width:min(260px,100%);font-size:16px}
 .chk input{width:20px;height:20px}
 </style>
 <header class="top">
+  <p class="brand">🥨 Pretzel Logic <span>German grammar, untangled</span></p>
   <h1>Which topic is in which pile</h1>
   <p class="lede">Each card is one section of your <b>Grammer Dashboard</b> doc, shown in the pile where most of its entries are. Press a speaker to hear it: the German word first, its forms in German, then the English meaning. Drag a section into another column to move it (on a phone, use “Move to”). Open a section to see every entry with its notes.</p>
   <div class="bar">

@@ -1,4 +1,6 @@
-# Grammar Dashboard
+# 🥨 Pretzel Logic
+
+*German grammar, untangled.*
 
 A German grammar review board built from the Google Doc **Grammer Dashboard**.
 
