@@ -50,16 +50,28 @@ input.ctl{width:min(260px,100%);font-size:16px}
 .about h2{font-size:22px;margin-bottom:6px}.about h3{font-size:16px;margin-bottom:4px}
 .about p,.about li{font-size:15px;margin:0 0 6px}.about ul{margin:0;padding-left:18px}.about a{color:inherit}
 .nums b{font-size:18px}
+.toprow{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}
+.views{display:flex;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:3px}
+.views a{padding:8px 16px;border-radius:7px;text-decoration:none;color:var(--mute);font-weight:700;min-height:38px;display:flex;align-items:center}
+.views a.on{background:var(--ink);color:var(--bg)}
+.stats{margin:0 0 0 auto;color:var(--mute);font-size:15px}
+.stats b{font:700 26px/1 "Barlow Semi Condensed",Barlow,sans-serif;color:var(--ink);margin-right:3px}
+body.pr .bonly,body:not(.pr) .ponly{display:none!important}
+@media(max-width:600px){.stats{margin:0;width:100%}}
 @media(max-width:600px){.lede{font-size:15px}.bar{display:grid;grid-template-columns:1fr 1fr}.bar select,.bar input,#sync{grid-column:1/-1}.bar input.ctl{width:100%}.bar .btn{justify-content:center;padding:0 8px;font-size:15px}}
 </style>
 <header class="top">
-  <p class="brand">🥨 Pretzel Logic <span>German grammar, untangled</span></p>
-  <h1>Which topic is in which pile</h1>
-  <p class="lede">My German grammar notes, sorted into review piles. Press a speaker to hear the German word, its forms and its case, then the English meaning. Move a section to the next pile as you learn it, and open one to see every entry.</p>
+  <div class="toprow"><p class="brand">🥨 Pretzel Logic <span>German grammar, untangled</span></p>
+    <nav class="views" aria-label="View"><a href="#board" id="vBoard">Board</a><a href="#practise" id="vPrac">Practise</a></nav>
+    <p class="stats" id="stats"></p></div>
+  <h1 class="bonly">Which topic is in which pile</h1>
+  <h1 class="ponly">Grammatik laut üben</h1>
+  <p class="lede ponly">Your grammar, as flashcards or read aloud: a few entries every day, and the ones you find hard come back sooner.</p>
+  <p class="lede bonly">My German grammar notes, sorted into review piles. Press a speaker to hear the German word, its forms and its case, then the English meaning. Move a section to the next pile as you learn it, and open one to see every entry.</p>
   <div class="bar">
-    <select id="grp" class="ctl" aria-label="Show group"></select>
-    <input id="q" class="ctl" type="search" placeholder="Search a word, e.g. fahren" aria-label="Search">
-    <button id="due" class="btn main" type="button">▶ Review due</button>
+    <select id="grp" class="ctl bonly" aria-label="Show group"></select>
+    <input id="q" class="ctl bonly" type="search" placeholder="Search a word, e.g. fahren" aria-label="Search">
+    <button id="due" class="btn main bonly" type="button">▶ Review due</button>
     <button id="setb" class="btn" type="button" aria-expanded="false">Voice settings</button>
     <button id="moveb" class="btn" type="button" aria-expanded="false">Other devices</button>
     <button id="aboutb" class="btn" type="button" aria-expanded="false">About</button>
@@ -123,8 +135,83 @@ input.ctl{width:min(260px,100%);font-size:16px}
  .col{flex:0 0 86%;scroll-snap-align:start}
 }
 </style>
-<nav id="tabs" class="tabs" aria-label="Piles"></nav>
-<main id="board" class="board" aria-live="polite"><p style="grid-column:1/-1;color:var(--mute)">Loading your topics…</p></main>
+<nav id="tabs" class="tabs bonly" aria-label="Piles"></nav>
+<main id="board" class="board bonly" aria-live="polite"><p style="grid-column:1/-1;color:var(--mute)">Loading your topics…</p></main>
+
+<style>
+.prac{padding:0 max(4vw,14px);display:flex;flex-direction:column}
+body.pr .lede{display:none}
+.steps{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.1fr) minmax(0,1fr);background:var(--panel);border:1px solid var(--line);border-radius:14px}
+.step{padding:16px;border-left:1px solid var(--line)}.step:first-child{border-left:0}
+.step h3{font-size:17px;display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.step h3 i{font-style:normal;width:22px;height:22px;border-radius:50%;background:var(--p1);color:#fff;display:grid;place-items:center;font-size:12px}
+.hint{font-size:13px;color:var(--mute);margin:8px 0 0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);background:transparent;border-radius:999px;min-height:38px;padding:0 13px;cursor:pointer;font-weight:600;font-size:14.5px}
+.chip small{color:var(--mute);font-weight:500;margin-left:4px}
+.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}.chip.on small{color:inherit;opacity:.7}
+.chips.more{max-height:136px;overflow:hidden}.chips.open{max-height:none}
+.mode{display:flex;gap:8px;margin:14px 0 10px;flex-wrap:wrap;align-items:center}
+.mode .sp{flex:1}
+.pboxes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.pbox{border:1px solid var(--line);border-top:4px solid var(--pc);border-radius:10px;padding:10px}
+.pbox b{font:700 26px/1 "Barlow Semi Condensed",Barlow,sans-serif;display:block}
+.pbox span{font-size:14px;font-weight:600}
+.pbox div{display:flex;gap:6px;margin-top:8px}
+.pbox button{flex:1;min-height:38px;border:1px solid var(--line);background:transparent;border-radius:8px;cursor:pointer;font-weight:600;font-size:14px}
+.pbox button:disabled{opacity:.35;cursor:default}
+.seg{display:flex;border:1px solid var(--line);border-radius:9px;overflow:hidden;margin-bottom:10px}
+.seg button{flex:1;min-height:42px;border:0;background:transparent;cursor:pointer;font-weight:600}
+.seg button.on{background:var(--ink);color:var(--bg)}
+.stage{margin-top:14px;position:relative;scroll-margin-top:12px}
+.fc{background:var(--panel);border:1px solid var(--line);border-radius:16px;min-height:340px;padding:28px clamp(16px,4vw,48px) 24px;display:flex;flex-direction:column;align-items:center;text-align:center;
+  background-image:repeating-linear-gradient(90deg,var(--p1) 0 34px,transparent 34px 48px);background-size:100% 7px;background-repeat:no-repeat;cursor:pointer;
+  box-shadow:0 7px 0 -2px var(--card),0 7px 0 -1px var(--line),0 14px 0 -4px var(--card),0 14px 0 -3px var(--line)}
+.fc .where{font-size:13px;color:var(--mute);font-weight:600}
+.fc .big{font:700 clamp(34px,6vw,62px)/1.05 "Barlow Semi Condensed",Barlow,sans-serif;margin:18px 0 6px;overflow-wrap:anywhere;text-wrap:balance}
+.fc .sub{color:var(--mute);font-size:18px}
+.fc .back{width:min(640px,100%);text-align:left;margin-top:14px;border-top:1px dashed var(--line);padding-top:14px;cursor:auto}
+.fc .back .en{font-size:22px;font-weight:700;text-align:center;margin-bottom:6px}
+.fc .back .cbox{text-align:center;margin-bottom:6px}
+.fc .tap{margin-top:auto;padding-top:18px;color:var(--mute);font-size:14px}
+.fc .cnt{position:absolute;top:18px;right:20px;font-size:13px;color:var(--mute)}
+.grade{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:22px;position:sticky;bottom:12px;z-index:5}
+body:has(.player.on) .grade{bottom:88px}
+.grade button{min-height:58px;border-radius:10px;border:1px solid var(--line);border-top:4px solid var(--pc);background:var(--panel);cursor:pointer;font-weight:700;font-size:16px;line-height:1.15}
+.grade button small{display:block;font-weight:500;color:var(--mute);font-size:13px}
+.done h2{font-size:clamp(40px,7vw,64px);margin:18px 0 10px}
+.done p{color:var(--mute)}
+.done .row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:16px}
+.auto{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:20px;color:var(--mute);font-size:14.5px}
+.auto select{min-height:44px}
+.auto .chk{display:flex;gap:8px;align-items:center;color:var(--ink)}
+.cardspk{margin-top:14px}
+@media(max-width:900px){.stage{order:-1;margin:0 0 6px}.auto{order:-1;margin:12px 0 18px}.steps{grid-template-columns:1fr}.step{border-left:0;border-top:1px solid var(--line)}.step:first-child{border-top:0}}
+@media(max-width:600px){.pboxes{grid-template-columns:1fr 1fr 1fr;gap:6px}.pbox{padding:8px}.pbox div{flex-direction:column}.pbox span{font-size:12.5px}.grade button{font-size:14.5px}}
+</style>
+<section id="prac" class="prac ponly" aria-label="Practise">
+  <div class="steps">
+    <div class="step"><h3><i>1</i>Which group?</h3>
+      <select id="pGrp" class="ctl" style="width:100%" aria-label="Group"></select>
+      <p class="hint">Pick a part of your doc: conjugations, verb lists, prepositions …</p></div>
+    <div class="step"><h3><i>2</i>Which entries?</h3>
+      <p class="hint" style="margin:0 0 8px">Which section?</p>
+      <div id="pTopics" class="chips more"></div>
+      <button id="pMore" class="chip" type="button" style="margin-top:8px">Show all sections</button>
+      <div class="mode"><button id="mToday" class="chip on" type="button">Today’s practice</button><button id="mAll" class="chip" type="button">All entries</button><span class="sp"></span></div>
+      <div id="pBoxes" class="pboxes"></div>
+      <p id="pNew" class="hint"></p></div>
+    <div class="step"><h3><i>3</i>How?</h3>
+      <div class="seg"><button id="hFlash" type="button" class="on">Flashcards</button><button id="hListen" type="button">Listen</button></div>
+      <div class="seg"><button id="hSlow" type="button">Slow</button><button id="hNorm" type="button" class="on">Normal</button></div>
+      <label class="chk" style="display:flex;gap:10px;align-items:center;min-height:40px"><input id="hEnFront" type="checkbox" style="width:20px;height:20px"> English on the front</label>
+      <p class="hint">Flashcards: see the German, think of the meaning, forms and case, then flip. Listen: everything is read aloud, card after card.</p></div>
+  </div>
+  <div id="stage" class="stage" aria-live="polite"></div>
+  <div class="auto"><button id="autoB" class="btn main" type="button">▶ Auto-play</button> next card after
+    <select id="autoS" class="ctl" aria-label="Seconds between cards"><option value="2">2 s</option><option value="3">3 s</option><option value="5" selected>5 s</option><option value="8">8 s</option></select>
+    <label class="chk"><input id="autoEx" type="checkbox" style="width:20px;height:20px"> read the example too</label></div>
+</section>
 
 <style>
 .sheet{position:fixed;inset:0;z-index:20;display:none;background:rgb(0 0 0/.45)}
@@ -189,8 +276,8 @@ const GC=["#f08a7a","#f0a860","#e2c45a","#8fd16f","#7f9cf5","#bf94f0","#5cc8c2"]
 const SPK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-let G=[],TOP=[],ITEM={},S={piles:{},rev:{},ts:0},CFG={eng:"device",dev:"",rate:.9,en:true,ex:false,cs:true};
-try{Object.assign(S,JSON.parse(localStorage.getItem("gd-state")||"{}"));Object.assign(CFG,JSON.parse(localStorage.getItem("gd-cfg")||"{}"))}catch(e){}
+let G=[],TOP=[],ITEM={},S={piles:{},rev:{},last:{},streak:{n:0,day:-1},nd:{day:-1,n:0,extra:0},ts:0},ITEM_T={},CFG={eng:"device",dev:"",rate:.9,en:true,ex:false,cs:true};
+try{Object.assign(S,JSON.parse(localStorage.getItem("gd-state")||"{}"));S.last=S.last||{};S.streak=S.streak||{n:0,day:-1};S.nd=S.nd||{day:-1,n:0,extra:0};Object.assign(CFG,JSON.parse(localStorage.getItem("gd-cfg")||"{}"))}catch(e){}
 let filter="all",query="",openTopic=null;
 const pileOf=id=>S.piles[id]||0;
 const toast=m=>{const t=$("#toast");t.textContent=m;t.style.display="block";clearTimeout(toast.h);toast.h=setTimeout(()=>t.style.display="none",2600)};
@@ -233,15 +320,17 @@ function segs(it){const s=[];let added=false;const cs=CFG.cs&&caseSpeech(it.case
 const P={list:[],i:0,tok:0,jump:null,paused:false,label:"",topics:new Set()};
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 function cancelSpeech(){try{SS&&SS.cancel()}catch(e){}}
-async function play(list,label,topics){if(!list.length){toast("Nothing in this pile yet");return}
+async function play(list,label,topics,o={}){if(!list.length){toast("Nothing in this pile yet");return}
   stop();const tok=++P.tok;Object.assign(P,{list,i:0,jump:null,paused:false,label,topics:new Set(topics||[])});
   $("#player").classList.add("on");$("#pPlay").textContent="⏸";
-  while(P.i<P.list.length){if(tok!==P.tok)return;const it=P.list[P.i];show(it);
-    for(const[l,t]of segs(it)){if(tok!==P.tok||P.jump!=null)break;while(P.paused&&tok===P.tok)await sleep(200);await say(l,t,tok);await sleep(250)}
+  while(P.i<P.list.length){if(tok!==P.tok)return;const it=P.list[P.i];show(it);o.before&&o.before(P.i);let k=0;
+    for(const[l,t]of segs(it)){if(tok!==P.tok||P.jump!=null)break;while(P.paused&&tok===P.tok)await sleep(200);await say(l,t,tok);await sleep(250);if(++k===1&&o.flip)o.flip(P.i)}
     if(tok!==P.tok)return;if(P.jump!=null){P.i=P.jump;P.jump=null;continue}
-    await sleep(500);P.i++}
-  if(tok!==P.tok)return;const now=Date.now();P.topics.forEach(k=>S.rev[k]=now);if(P.topics.size){save();render()}
-  stop();}
+    const w=o.gap||500;for(let s=0;s<w&&tok===P.tok&&P.jump==null;s+=200)await sleep(200);
+    if(tok!==P.tok)return;if(P.jump!=null){P.i=P.jump;P.jump=null;continue}P.i++}
+  if(tok!==P.tok)return;if(P.topics.size){const now=Date.now();P.topics.forEach(k=>S.rev[k]=now);
+    P.list.forEach(i=>{if(pileOf(i.id)>0)S.last[i.id]=now});save();render();renderStats()}
+  stop();o.end&&o.end()}
 function stop(){P.tok++;cancelSpeech();$("#player").classList.remove("on");document.querySelectorAll(".it.now").forEach(e=>e.classList.remove("now"))}
 function show(it){$("#pTitle").textContent=it.t+(it.en?" — "+it.en:"")+(it.case?" · "+it.case:"");$("#pSub").textContent=P.label+" · "+(P.i+1)+" of "+P.list.length;
   document.querySelectorAll(".it.now").forEach(e=>e.classList.remove("now"));const el=document.getElementById("it-"+it.id);
@@ -257,7 +346,12 @@ function topicsShown(){const q=query.toLowerCase();return TOP.filter(t=>(filter=
   (!q||t.title.toLowerCase().includes(q)||t.items.some(i=>(i.t+" "+i.en+" "+(i.info||[]).map(x=>x[1]).join(" ")).toLowerCase().includes(q))))}
 function counts(t){const c=[0,0,0,0];t.items.forEach(i=>c[pileOf(i.id)]++);return c}
 function home(t){const c=counts(t);let b=0;c.forEach((n,i)=>{if(n>c[b])b=i});return b}
-function isDue(t){const h=home(t);if(!h)return false;const last=S.rev[t.key]||0;return Date.now()-last>=PILES[h].d*864e5-36e5}
+const dayNum=ts=>Math.floor((ts-new Date(ts).getTimezoneOffset()*6e4)/864e5);
+const today=()=>dayNum(Date.now());
+function lastOf(id){return S.last[id]||(ITEM_T[id]&&S.rev[ITEM_T[id].key])||0}
+function nextDay(id){const p=pileOf(id);return p?dayNum(lastOf(id))+PILES[p].d:Infinity}
+function itemDue(id){return pileOf(id)>0&&nextDay(id)<=today()}
+function isDue(t){return t.items.some(i=>itemDue(i.id))}
 function itemsIn(p,ts){const o=[];ts.forEach(t=>t.items.forEach(i=>{if(pileOf(i.id)===p)o.push(i)}));return o}
 function render(){const ts=topicsShown();const by=[[],[],[],[]];ts.forEach(t=>by[home(t)].push(t));
   $("#board").innerHTML=PILES.map((p,pi)=>{const its=itemsIn(pi,ts);let lastG=-1;
@@ -272,9 +366,9 @@ function render(){const ts=topicsShown();const by=[[],[],[],[]];ts.forEach(t=>by
     return `<section class="col" id="col${pi}" data-p="${pi}" style="--pc:${p.c}"><div class="ch"><div><h2>${p.n}</h2><small>${by[pi].length} section${by[pi].length===1?"":"s"} · ${its.length} entr${its.length===1?"y":"ies"}</small></div>
       <button class="spk" data-pile="${pi}" aria-label="Listen to ${p.n}">${SPK}</button></div>${cards||'<div class="empty">Drag a section here</div>'}</section>`}).join("");
   $("#tabs").innerHTML=PILES.map((p,i)=>`<button data-tab="${i}" style="border-color:${p.c}">${p.n} · ${by[i].length}</button>`).join("");
-  const due=TOP.filter(isDue);$("#due").textContent=due.length?`▶ Review due (${due.length})`:"▶ Nothing due";}
+  renderStats();const due=TOP.filter(isDue);$("#due").textContent=due.length?`▶ Review due (${due.length})`:"▶ Nothing due";}
 
-function moveTopic(t,p){t.items.forEach(i=>{if(p)S.piles[i.id]=p;else delete S.piles[i.id]});if(p&&!S.rev[t.key])S.rev[t.key]=Date.now();save();render();toast(`“${t.title}” → ${PILES[p].n}`)}
+function moveTopic(t,p){const now=Date.now();t.items.forEach(i=>{if(p){S.piles[i.id]=p;S.last[i.id]=now}else delete S.piles[i.id]});if(p&&!S.rev[t.key])S.rev[t.key]=Date.now();save();render();toast(`“${t.title}” → ${PILES[p].n}`)}
 const B=$("#board");
 B.addEventListener("click",e=>{const pl=e.target.closest("[data-play]"),pp=e.target.closest("[data-pile]");
   if(pl){const t=TOP[pl.dataset.play];play(t.items,t.title,[t.key]);return}
@@ -294,27 +388,32 @@ function itemHTML(it){const p=pileOf(it.id);let h=`<article class="it" id="it-${
   <button class="spk" data-one="${it.id}" style="--pc:${PILES[p].c}" aria-label="Listen to ${esc(it.t)}">${SPK}</button>
   <div><b class="de" lang="de">${esc(it.t)} ${caseBadge(it.case)}</b>${it.en?`<span class="en">${esc(it.en)}</span>`:""}</div>
   <select class="mv" data-imv="${it.id}" aria-label="Pile for ${esc(it.t)}">${PILES.map((q,qi)=>`<option value="${qi}"${qi===p?" selected":""}>${q.n}</option>`).join("")}</select></div>`;
+  return h+detailHTML(it)+"</article>"}
+function detailHTML(it){let h="";
   if(it.forms)h+=`<table class="f" lang="de">${it.forms.map(f=>`<tr><td>${esc(f[0])}</td><td>${f[1]}</td><td lang="en">${esc(f[2])}</td></tr>`).join("")}</table>`;
   if(it.pairs)h+=`<div class="pairs">${Object.entries(it.pairs).filter(([,v])=>v.length).map(([k,v])=>`<div><h4>${esc(k)}</h4>${v.map(x=>`<div><span lang="de">${esc(x[0])}</span>${x[1]?` <em>· ${esc(x[1])}</em>`:""}</div>`).join("")}</div>`).join("")}</div>`;
   if(it.uses&&it.uses.length>1)h+=`<div class="uses">${it.uses.map(u=>`<div><em>${esc(u[0])}</em>${u[1]?` → <span lang="de">${esc(u[1])}</span>`:""}</div>`).join("")}</div>`;
   const inf=(it.info||[]).filter(x=>x[0]!=="Case");if(inf.length)h+=`<div class="info">${inf.map(([a,b])=>`<span><i>${esc(a)}:</i> ${esc(b)}</span>`).join("")}</div>`;
   if(it.ex&&it.ex.length&&!(it.uses&&it.uses.length>1))h+=`<div class="ex" lang="de">${it.ex.map(e=>`<div>${esc(e)}</div>`).join("")}</div>`;
-  return h+"</article>"}
+  return h}
 function openSheet(t,keep){openTopic=t;const pane=$("#pane"),y=keep?pane.scrollTop:0;const h=home(t);
-  pane.innerHTML=`<div class="ph"><div><div class="gl" style="--gc:${GC[t.g%7]}">${esc(t.letter+" · "+G[t.g].name)}</div><h2 id="ptitle">${esc(t.title)}</h2></div><button class="x" id="close" type="button" aria-label="Close">×</button></div>
-  <div class="pa">${t.items.length?`<button class="btn main" id="playAll" type="button">▶ Listen to all ${t.items.length}</button>`:""}
-  <select class="ctl" id="mvAll" aria-label="Move whole section"><option value="">Move whole section to…</option>${PILES.map((q,qi)=>`<option value="${qi}">${q.n}${qi===h?" (now)":""}</option>`).join("")}</select></div>
+  pane.innerHTML=`<div class="ph"><div><div class="gl" style="--gc:${t.virtual?"var(--mute)":GC[t.g%7]}">${esc(t.virtual?t.sub:t.letter+" · "+G[t.g].name)}</div><h2 id="ptitle">${esc(t.title)}</h2></div><button class="x" id="close" type="button" aria-label="Close">×</button></div>
+  <div class="pa">${t.items.length?`<button class="btn main" id="playAll" type="button">▶ Listen to all ${t.items.length}</button>`:`<p class="sync">Nothing here yet.</p>`}
+  ${t.virtual?"":`<select class="ctl" id="mvAll" aria-label="Move whole section"><option value="">Move whole section to…</option>${PILES.map((q,qi)=>`<option value="${qi}">${q.n}${qi===h?" (now)":""}</option>`).join("")}</select>`}</div>
   ${t.notes.length?`<details class="notes"${t.items.length?"":" open"}><summary>Notes from your doc (${t.notes.length})</summary>${t.notes.map(n=>`<p>${n}</p>`).join("")}</details>`:""}
   ${t.items.map(itemHTML).join("")}`;
   $("#sheet").classList.add("on");document.body.style.overflow="hidden";pane.scrollTop=y;if(!keep)$("#close").focus()}
 function closeSheet(){$("#sheet").classList.remove("on");document.body.style.overflow="";openTopic=null}
 $("#sheet").addEventListener("click",e=>{if(e.target.id==="sheet"||e.target.id==="close")return closeSheet();const t=openTopic;
-  if(e.target.closest("#playAll"))return play(t.items,t.title,[t.key]);
+  if(e.target.closest("#playAll"))return play(t.items,t.title,t.virtual?[]:[t.key]);
   const o=e.target.closest("[data-one]");if(o){const i=t.items.findIndex(x=>x.id===o.dataset.one);play(t.items.slice(i),t.title,[])}});
 $("#sheet").addEventListener("change",e=>{const t=openTopic;
   if(e.target.id==="mvAll"&&e.target.value!==""){moveTopic(t,+e.target.value);openSheet(t,true)}
-  const s=e.target.closest("[data-imv]");if(s){const p=+s.value;if(p)S.piles[s.dataset.imv]=p;else delete S.piles[s.dataset.imv];save();render();openSheet(t,true)}});
-document.addEventListener("keydown",e=>{if(e.key==="Escape"){if($("#sheet").classList.contains("on"))closeSheet();else stop()}});
+  const s=e.target.closest("[data-imv]");if(s){const p=+s.value;if(p){S.piles[s.dataset.imv]=p;S.last[s.dataset.imv]=Date.now()}else delete S.piles[s.dataset.imv];save();render();if(isPr())renderPrac();openSheet(t,true)}});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){if($("#sheet").classList.contains("on"))closeSheet();else stop();return}
+  if(!isPr()||$("#sheet").classList.contains("on")||e.target.closest("input,select,textarea")||e.ctrlKey||e.metaKey||e.altKey)return;
+  if((e.key===" "||e.key==="Enter")&&!e.target.closest("button")&&PS.q.length&&PS.i<PS.q.length){e.preventDefault();flip()}
+  else if(PS.flipped&&PS.how==="flash"&&"123".includes(e.key))grade(+e.key)});
 
 /* ---------- controls ---------- */
 function saveCfg(){try{localStorage.setItem("gd-cfg",JSON.stringify(CFG))}catch(e){}}
@@ -322,26 +421,118 @@ $("#setb").onclick=()=>{const s=$("#settings").classList.toggle("on");$("#setb")
 $("#rate").value=CFG.rate;$("#ratev").textContent=CFG.rate+"×";$("#sEn").checked=CFG.en;$("#sEx").checked=CFG.ex;
 $("#aboutb").onclick=()=>{const s=$("#about").classList.toggle("on");$("#aboutb").setAttribute("aria-expanded",s)};
 $("#moveb").onclick=()=>{const s=$("#move").classList.toggle("on");$("#moveb").setAttribute("aria-expanded",s);
-  $("#code").value="GD1:"+btoa(unescape(encodeURIComponent(JSON.stringify({p:S.piles,r:S.rev}))))};
+  $("#code").value="GD1:"+btoa(unescape(encodeURIComponent(JSON.stringify({p:S.piles,r:S.rev,l:S.last,s:S.streak}))))};
 $("#copy").onclick=async()=>{try{await navigator.clipboard.writeText($("#code").value);toast("Code copied")}catch(e){$("#code").select();toast("Select the code and copy it")}};
 $("#load").onclick=()=>{try{const v=$("#paste").value.trim().replace(/^GD1:/,"");const d=JSON.parse(decodeURIComponent(escape(atob(v))));
-  S.piles=d.p||{};S.rev=d.r||{};save();render();$("#paste").value="";toast("Progress loaded")}catch(e){toast("That code didn’t work: copy the whole code and try again")}};
+  S.piles=d.p||{};S.rev=d.r||{};S.last=d.l||{};if(d.s)S.streak=d.s;save();render();if(isPr())renderPrac();$("#paste").value="";toast("Progress loaded")}catch(e){toast("That code didn’t work: copy the whole code and try again")}};
 $("#dev").onchange=e=>{CFG.dev=e.target.value;saveCfg();sayDevice("de","Hallo! Ich bin, du bist.")};
 $("#rate").oninput=e=>{CFG.rate=+e.target.value;$("#ratev").textContent=CFG.rate+"×";saveCfg()};
 $("#sEn").onchange=e=>{CFG.en=e.target.checked;saveCfg()};
 $("#sCase").checked=CFG.cs!==false;$("#sCase").onchange=e=>{CFG.cs=e.target.checked;saveCfg()};
-$("#sEx").onchange=e=>{CFG.ex=e.target.checked;saveCfg()};
+$("#sEx").onchange=e=>{CFG.ex=e.target.checked;$("#autoEx").checked=CFG.ex;saveCfg()};
 $("#grp").onchange=e=>{filter=e.target.value;render()};
 $("#q").oninput=e=>{query=e.target.value.trim();render()};
 $("#due").onclick=()=>{const ts=TOP.filter(isDue);if(!ts.length)return toast("Nothing is due. Move sections into a pile to start reviewing.");
-  play(ts.flatMap(t=>t.items.filter(i=>pileOf(i.id)>0)),"Due today",ts.map(t=>t.key))};
+  play(ts.flatMap(t=>t.items.filter(i=>itemDue(i.id))),"Due today",ts.map(t=>t.key))};
+
+/* ---------- practise ---------- */
+const NEW_PER_DAY=10;
+const PS={grp:"all",topic:"all",mode:"today",how:"flash",q:[],i:0,flipped:false,again:new Set(),auto:false};
+const isPr=()=>document.body.classList.contains("pr");
+function fmtDay(n){return new Date(n*864e5).toLocaleDateString([], {timeZone:"UTC",weekday:"short",day:"numeric",month:"short"})}
+function streakNow(){const d=today();return S.streak.day>=d-1?S.streak.n:0}
+function newLeft(){const d=today();if(S.nd.day!==d)return NEW_PER_DAY;return Math.max(0,NEW_PER_DAY+S.nd.extra-S.nd.n)}
+function renderStats(){if(!TOP.length)return;let due=0,nw=0;for(const id in ITEM){if(itemDue(id))due++;else if(!pileOf(id))nw++}
+  const st=streakNow();$("#stats").innerHTML=`<b>${due}</b> due today · <b>${nw}</b> new waiting · <b>${st}</b>-day streak`}
+function pool(){return TOP.filter(t=>(PS.grp==="all"||String(t.g)===PS.grp)&&(PS.topic==="all"||String(t.idx)===PS.topic)).flatMap(t=>t.items)}
+function buildQueue(){const p=pool();let q;
+  if(PS.mode==="today"){const due=p.filter(i=>itemDue(i.id)).sort((a,b)=>pileOf(a.id)-pileOf(b.id)||lastOf(a.id)-lastOf(b.id));
+    q=due.concat(p.filter(i=>!pileOf(i.id)).slice(0,newLeft()))}
+  else if(PS.mode==="all")q=p.slice();
+  else q=p.filter(i=>pileOf(i.id)===+PS.mode);
+  Object.assign(PS,{q,i:0,flipped:false,again:new Set()})}
+function renderPicker(){
+  const tops=TOP.filter(t=>t.items.length&&(PS.grp==="all"||String(t.g)===PS.grp));
+  if(PS.topic!=="all"&&!tops.some(t=>String(t.idx)===PS.topic))PS.topic="all";
+  const n=tops.reduce((a,t)=>a+t.items.length,0);
+  $("#pTopics").innerHTML=`<button class="chip${PS.topic==="all"?" on":""}" data-tp="all" type="button">All sections<small>${n}</small></button>`+
+    tops.map(t=>`<button class="chip${PS.topic===String(t.idx)?" on":""}" data-tp="${t.idx}" type="button">${esc(t.title.length>38?t.title.slice(0,36)+"…":t.title)}<small>${t.items.length}</small></button>`).join("");
+  $("#pMore").style.display=tops.length>8?"":"none";
+  const p=pool(),c=[0,0,0,0];p.forEach(i=>c[pileOf(i.id)]++);
+  $("#pBoxes").innerHTML=[1,2,3].map(k=>`<div class="pbox" style="--pc:${PILES[k].c}"><b>${c[k]}</b><span>${PILES[k].n}</span>
+    <div><button type="button" data-pp="${k}"${c[k]?"":" disabled"}>Practise</button><button type="button" data-pl="${k}">List</button></div></div>`).join("");
+  const nl=Math.min(c[0],newLeft());
+  $("#pNew").textContent=c[0]?`${c[0]} entr${c[0]===1?"y":"ies"} not started yet: `+(nl?`${nl} new one${nl===1?"":"s"} join today’s practice.`:"today’s new ones are done.")+" Grading a card puts it in a pile.":"Every entry here has a pile.";
+  $("#mToday").classList.toggle("on",PS.mode==="today");$("#mAll").classList.toggle("on",PS.mode==="all");
+  document.querySelectorAll("[data-pp]").forEach(b=>b.closest(".pbox").style.outline=PS.mode===b.dataset.pp?"2px solid var(--pc)":"")}
+function cardFront(it){return PS.how==="flash"&&!CFG.enFront?"":`<div class="sub">${esc(it.en||"")}</div>`}
+function renderStage(){const st=$("#stage");renderStats();
+  if(PS.i>=PS.q.length){const p=pool();
+    if(PS.mode==="today"){const nx=p.map(i=>nextDay(i.id)).filter(n=>n>today()&&n<Infinity).sort((a,b)=>a-b)[0];const left=p.filter(i=>!pileOf(i.id)).length;
+      st.innerHTML=`<div class="fc done" style="cursor:auto"><h2>${PS.q.length?"Fertig für heute!":"Nichts fällig!"}</h2>
+        <p>${PS.q.length?`You went through ${PS.q.length} card${PS.q.length===1?"":"s"}. `:"Nothing is due in this selection. "}${nx?`Next review: ${fmtDay(nx)}.`:""}</p>
+        <div class="row">${left?`<button class="btn main" id="more" type="button">Learn ${Math.min(NEW_PER_DAY,left)} more new entries</button>`:""}<button class="btn" id="anyway" type="button">Practise all entries anyway</button></div></div>`}
+    else st.innerHTML=`<div class="fc done" style="cursor:auto"><h2>${PS.q.length?"Geschafft!":"Leer!"}</h2><p>${PS.q.length?`You went through all ${PS.q.length} cards.`:"There are no entries in this pile yet."}</p>
+        <div class="row"><button class="btn main" id="again" type="button">Start again</button><button class="btn" id="backToday" type="button">Back to today’s practice</button></div></div>`;
+    return}
+  const it=PS.q[PS.i],t=ITEM_T[it.id],p=pileOf(it.id),show=PS.flipped||PS.how==="listen"&&PS.flipped;
+  st.innerHTML=`<div class="fc" id="card" role="button" tabindex="0" aria-label="Flashcard: press to flip">
+    <span class="cnt">${PS.i+1} / ${PS.q.length}</span>
+    <span class="where">${esc(t.letter+" · "+t.title)} · <span style="color:${PILES[p].c}">${PILES[p].n}</span></span>
+    <div class="big" lang="de">${esc(it.t)}</div>${cardFront(it)}
+    <button class="spk cardspk" id="cardSpk" type="button" aria-label="Listen">${SPK}</button>
+    ${show?`<div class="back">${it.en?`<div class="en">${esc(it.en)}</div>`:""}${it.case?`<div class="cbox">${caseBadge(it.case)}</div>`:""}${detailHTML(it)}</div>`:
+      `<p class="tap">${PS.how==="flash"?"Think of the meaning, the forms and the case. Then tap the card or press Space.":"Press ▶ Auto-play to hear the cards."}</p>`}</div>
+    ${show&&PS.how==="flash"?`<div class="grade">${[[1,"Again","every 2 days"],[2,"Good","once a week"],[3,"Easy","once a month"]].map(([k,a,b])=>`<button type="button" data-g="${k}" style="--pc:${PILES[k].c}">${a}<small>${k} · ${b}</small></button>`).join("")}</div>`:""}`}
+function renderPrac(){if(!TOP.length)return;renderPicker();renderStage()}
+function flip(){if(PS.flipped)return;PS.flipped=true;renderStage();const c=$("#card");if(c&&(c.getBoundingClientRect().top<0||c.getBoundingClientRect().top>innerHeight*.5))c.scrollIntoView({behavior:"smooth",block:"start"});if(PS.how==="flash"){const it=PS.q[PS.i];play([it],"Flashcard",[])}}
+function grade(k){const it=PS.q[PS.i];if(!it)return;stop();const now=Date.now(),d=today();
+  if(!pileOf(it.id)&&!S.last[it.id]){if(S.nd.day!==d)S.nd={day:d,n:0,extra:0};S.nd.n++}
+  S.piles[it.id]=k;S.last[it.id]=now;
+  if(S.streak.day!==d){S.streak={n:S.streak.day===d-1?S.streak.n+1:1,day:d}}
+  if(k===1&&!PS.again.has(it.id)){PS.again.add(it.id);PS.q.push(it)}
+  PS.i++;PS.flipped=false;save();render();renderPicker();renderStage()}
+function startAuto(){if(PS.i>=PS.q.length)return toast("Pick some entries first");PS.auto=true;$("#autoB").textContent="⏹ Stop auto-play";
+  const list=PS.q.slice(PS.i),start=PS.i;
+  play(list,"Auto-play",[],{gap:(+$("#autoS").value)*1000,before:i=>{PS.i=start+i;PS.flipped=false;renderStage()},flip:i=>{PS.i=start+i;PS.flipped=true;renderStage()},end:()=>{PS.i=start+list.length;stopAuto();renderStage()}})}
+function stopAuto(){PS.auto=false;$("#autoB").textContent="▶ Auto-play"}
+const PR=$("#prac");
+PR.addEventListener("click",e=>{const b=e.target.closest("button");
+  if(b&&b.dataset.tp!=null){PS.topic=b.dataset.tp;buildQueue();renderPrac();return}
+  if(b&&b.dataset.pp){PS.mode=b.dataset.pp;buildQueue();renderPrac();return}
+  if(b&&b.dataset.pl){const k=+b.dataset.pl,its=pool().filter(i=>pileOf(i.id)===k);openSheet({title:PILES[k].n+" · "+its.length+" entries",sub:"Practise list",items:its,notes:[],virtual:true});return}
+  if(b&&b.dataset.g){grade(+b.dataset.g);return}
+  if(b&&b.id==="cardSpk"){const it=PS.q[PS.i];play([it],"Flashcard",[]);return}
+  if(b&&b.id==="more"){const d=today();if(S.nd.day!==d)S.nd={day:d,n:0,extra:0};S.nd.extra+=NEW_PER_DAY;save();buildQueue();renderPrac();return}
+  if(b&&(b.id==="anyway"||b.id==="again")){if(b.id==="anyway")PS.mode="all";buildQueue();renderPrac();return}
+  if(b&&b.id==="backToday"){PS.mode="today";buildQueue();renderPrac();return}
+  if(!b&&e.target.closest("#card")&&!e.target.closest(".back")){if(PS.how==="flash")flip();else{PS.flipped=true;renderStage()}}});
+$("#pGrp").onchange=e=>{PS.grp=e.target.value;PS.topic="all";buildQueue();renderPrac()};
+$("#pMore").onclick=()=>{const o=$("#pTopics").classList.toggle("open");$("#pMore").textContent=o?"Show fewer":"Show all sections"};
+$("#mToday").onclick=()=>{PS.mode="today";buildQueue();renderPrac()};
+$("#mAll").onclick=()=>{PS.mode="all";buildQueue();renderPrac()};
+function setHow(h){PS.how=h;PS.flipped=false;$("#hFlash").classList.toggle("on",h==="flash");$("#hListen").classList.toggle("on",h==="listen");renderStage()}
+$("#hFlash").onclick=()=>{stop();stopAuto();setHow("flash")};
+$("#hListen").onclick=()=>{setHow("listen");startAuto()};
+function setSpeed(slow){CFG.rate=slow?.7:.95;$("#rate").value=CFG.rate;$("#ratev").textContent=CFG.rate+"×";saveCfg();$("#hSlow").classList.toggle("on",slow);$("#hNorm").classList.toggle("on",!slow)}
+$("#hSlow").onclick=()=>setSpeed(true);$("#hNorm").onclick=()=>setSpeed(false);
+$("#hEnFront").checked=!!CFG.enFront;$("#hEnFront").onchange=e=>{CFG.enFront=e.target.checked;saveCfg();renderStage()};
+$("#autoEx").checked=CFG.ex;$("#autoEx").onchange=e=>{CFG.ex=e.target.checked;$("#sEx").checked=CFG.ex;saveCfg()};
+$("#autoB").onclick=()=>{if(PS.auto){stop();stopAuto()}else startAuto()};
+$("#pStop").addEventListener("click",stopAuto);
+function route(){const pr=location.hash==="#practise";document.body.classList.toggle("pr",pr);$("#vBoard").classList.toggle("on",!pr);$("#vPrac").classList.toggle("on",pr);
+  if(pr&&TOP.length){if(!PS.q.length&&PS.i===0)buildQueue();renderPrac()}}
+addEventListener("hashchange",()=>{stop();stopAuto();route()});
+route();
 
 fetch("data.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{G=Array.isArray(d)?d:d.groups;
   if(d.updated)$("#sync").textContent="Doc checked "+new Date(d.updated).toLocaleString([], {dateStyle:"medium",timeStyle:"short"})+" · progress saved on this device";const L="ABCDEFGHIJ";
-  G.forEach((g,gi)=>g.topics.forEach(t=>{t.g=gi;t.letter=L[gi];t.key=g.name+"|"+t.title;t.idx=TOP.length;TOP.push(t);t.items.forEach(i=>ITEM[i.id]=i)}));
+  G.forEach((g,gi)=>g.topics.forEach(t=>{t.g=gi;t.letter=L[gi];t.key=g.name+"|"+t.title;t.idx=TOP.length;TOP.push(t);t.items.forEach(i=>{ITEM[i.id]=i;ITEM_T[i.id]=t})}));
+  $("#pGrp").innerHTML=`<option value="all">All groups (${Object.keys(ITEM).length})</option>`+G.map((g,i)=>`<option value="${i}">${L[i]} · ${esc(g.name)} (${g.topics.reduce((a,t)=>a+t.items.length,0)})</option>`).join("");
+  if(CFG.rate<=.75){$("#hSlow").classList.add("on");$("#hNorm").classList.remove("on")}
   $("#grp").innerHTML=`<option value="all">All groups (A–${L[G.length-1]})</option>`+G.map((g,i)=>`<option value="${i}">${L[i]} · ${esc(g.name)}</option>`).join("");
   $("#nTopics").textContent=TOP.length;$("#nItems").textContent=Object.keys(ITEM).length;
-  render()}).catch(()=>{$("#board").innerHTML='<p style="grid-column:1/-1">Could not load the topics. Reload the page to try again.</p>'});
+  render();buildQueue();route()}).catch(()=>{$("#board").innerHTML='<p style="grid-column:1/-1">Could not load the topics. Reload the page to try again.</p>'});
 }
 </script>
 </body>
