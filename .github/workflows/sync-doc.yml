@@ -31,7 +31,16 @@ jobs:
           echo "Downloaded $(wc -c < doc.md) bytes"
 
       - name: Rebuild data.json
-        run: python tools/parse.py doc.md data.json > /dev/null
+        run: |
+          mkdir -p source
+          # keep the text of the doc (without embedded pictures) so changes can be reviewed and tested
+          python - <<'EOF'
+          import re
+          t = open("doc.md", encoding="utf-8").read()
+          t = re.sub(r"^\[image\d+\]:\s*<data:[^>]*>\s*$", "", t, flags=re.M)
+          open("source/doc.md", "w", encoding="utf-8").write(t)
+          EOF
+          python tools/parse.py doc.md data.json > /dev/null
 
       - name: Commit if the doc changed
         run: |
@@ -47,11 +56,11 @@ jobs:
           same = (old.get("groups") if isinstance(old, dict) else old) == new["groups"]
           open("same.flag", "w").write("1" if same else "0")
           EOF
-          if [ "$(cat same.flag)" = "1" ]; then
+          if [ "$(cat same.flag)" = "1" ] && git diff --quiet -- source/doc.md 2>/dev/null && git ls-files --error-unmatch source/doc.md >/dev/null 2>&1; then
             echo "No changes in the doc."
             git checkout -- data.json
           else
-            git add data.json
+            git add data.json source/doc.md
             git commit -m "Update from Google Doc"
             git push
           fi
