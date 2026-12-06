@@ -1,16 +1,234 @@
-> Nom: 
+**Colour key**
 
-er= Der/ein/ mein/kein/dein/ihr///////////
+| Nominativ | Akkusativ | Dativ | Genitiv |
+| :---: | :---: | :---: | :---: |
 
-sie= Die/ eine/meine/keine/deine/
+# **1\. The four cases**
 
-es= Das/ein/mein/kein/dein/
+The case shows the job a word does in the sentence. Articles, pronouns and possessives all change with the case.
 
-Sie PL= Die/–/meine/keine/deine/
+| Case | Job in the sentence | Question |  |
+| :---- | :---- | :---- | :---- |
+| **Nom** subject (who or what does the action. ) |  | Wer? Was? |  |
+| **Akk** direct object (who or what receives the action directly. ) |  | Wen? Was? |  |
+| **Verb Verb that needs Akkusativ object:** haben / lieben / tragen \+ Akk **Nominativ:** sein: connects two things that are the same. |  |  | In Akkusativ, only masculine words change (der → den, ein → einen, kein → keinen, mein → meinen). Feminine, neuter and plural stay the same.  |
+| **Dat** indirect object |  | Wem? | If you can say “to” someone in English (I give the book to him), it’s usually Dativ. |
+| **Gen** | possession | Wessen? | “of” / ’s (the car of the man \= the man’s car). |
 
-> 
+# **2\. Gender and articles**
 
-> 
+**Every noun has a grammatical gender:  DER is HE.   DIE is SHE.   DAS is IT.**
+
+## **Overview: der / ein / kein**
+
+| Case | Masculine (der) | Feminine (die) | Neuter (das) | Plural (die) |
+| :---- | :---: | :---: | :---: | :---: |
+| **Nom** | der / ein / kein | die / eine / keine | das / ein / kein | die / — / keine |
+| **Akk** | den / einen / keinen | die / eine / keine | das / ein / kein | die / — / keine |
+| **Dat** | dem / einem / keinem | der / einer / keiner | dem / einem / keinem | den / — / keinen *\+ noun \-n* |
+| **Gen** | des / eines / keines *\+ noun \-(e)s* | der / einer / keiner | des / eines / keines *\+ noun \-(e)s* | der / — / keiner |
+
+— \= no indefinite plural article.   \+ noun \-n \= Dativ plural noun ending.   \+ noun \-(e)s \= Genitiv masc./neuter noun ending.
+
+## **Definite articles (bestimmter Artikel)**
+
+| Case | Masculine | Feminine | Neuter | Plural |
+| :---- | :---: | :---: | :---: | :---: |
+| **Nom** | **der** | **die** | **das** | **die** |
+| **Akk** | **den** | **die** | **das** | **die** |
+| **Dat** | **dem** | **der** | **dem** | **den (+n)** |
+| **Gen** | **des (+s/-es)** | **der** | **des (+s/-es)** | **der** |
+
+## **Indefinite articles (unbestimmter Artikel)**
+
+| Case | Masculine | Feminine | Neuter | Plural |
+| :---- | :---: | :---: | :---: | :---: |
+| **Nom** | **ein** | **eine** | **ein** | **—** |
+| **Akk** | **einen** | **eine** | **ein** | **—** |
+| **Dat** | **einem** | **einer** | **einem** | **— (+n)** |
+| **Gen** | **eines (+s/-es)** | **einer** | **eines (+s/-es)** | **—** |
+
+## **Negative article (kein)**
+
+| Case | Masculine | Feminine | Neuter | Plural |
+| :---- | :---: | :---: | :---: | :---: |
+| **Nom** | **kein** | **keine** | **kein** | **keine** |
+| **Akk** | **keinen** | **keine** | **kein** | **keine** |
+| **Dat** | **keinem** | **keiner** | **keinem** | **keinen (+n)** |
+| **Gen** | **keines (+s/-es)** | **keiner** | **keines (+s/-es)** | **keiner** |
+
+## **Rule: no article**
+
+With training, lessons, work and feelings like hunger, there is no article:
+
+•    Ich habe Hunger.
+
+•    Wir haben Fußballtraining.
+
+•    Sie hat Deutschunterricht. (She has German class.)
+
+# **3\. Pronouns**
+
+•	Personal pronoun: replaces a noun (person, place, animal, thing) so you don’t repeat it.
+
+•    Reflexive pronoun: used when the action goes back to the subject (“-self”). Ich wasche mich.
+
+•	Possessive: tells you who something belongs to (my, your, his…).
+
+*Nominativ, Akkusativ and Dativ are cases (the job). Reflexive and possessive are types of pronoun.*
+
+|   | CASES – normal pronouns |  |  | REFLEXIVE (-self) |  | POSSESSIVE |   |
+| :---- | ----- | :---- | :---- | ----- | :---- | ----- | :---- |
+| **Person** | **Nominativ** *subject* | **Akkusativ** *direct object* | **Dativ** *indirect object* | **Akkusativ** *back to subject* | **Dativ** *to/for oneself* | **mein, dein…** *belongs to* | **Who?** |
+| **Singular** |  |  |  |  |  |  |  |
+| 1st | **ich** *I* | **mich** *me* | **mir** *(to) me* | **mich** *myself* | **mir** *(to) myself* | **mein** *my* | me (the speaker) |
+| 2nd | **du** *you* | **dich** *you* | **dir** *(to) you* | **dich** *yourself* | **dir** *(to) yourself* | **dein** *your* | you – one person, informal |
+| 3rd | **er** *he* | **ihn** *him* | **ihm** *(to) him* | **sich** *himself* | **sich** *(to) himself* | **sein** *his* | he / masculine noun |
+| 3rd | **sie** *she* | **sie** *her* | **ihr** *(to) her* | **sich** *herself* | **sich** *(to) herself* | **ihr** *her* | she / feminine noun |
+| 3rd | **es** *it* | **es** *it* | **ihm** *(to) it* | **sich** *itself* | **sich** *(to) itself* | **sein** *its* | it / neuter noun |
+| **Plural** |  |  |  |  |  |  |  |
+| 1st | **wir** *we* | **uns** *us* | **uns** *(to) us* | **uns** *ourselves* | **uns** *(to) ourselves* | **unser** *our* | me \+ others |
+| 2nd | **ihr** *you all* | **euch** *you all* | **euch** *(to) you all* | **euch** *yourselves* | **euch** *(to) yourselves* | **euer** *your* | you – several people, informal |
+| 3rd | **sie** *they* | **sie** *them* | **ihnen** *(to) them* | **sich** *themselves* | **sich** *(to) themselves* | **ihr** *their* | they – people or things |
+| formal | **Sie** *you* | **Sie** *you* | **Ihnen** *(to) you* | **sich** *yourself* | **sich** *(to) yourself* | **Ihr** *your* | you – formal, 1 or more people |
+
+## **Remember**
+
+•	Reflexive \= normal pronoun for ich, du, wir, ihr. Only the 3rd person and formal Sie change to sich.
+
+•	sich is never written with a capital letter, even with formal Sie.
+
+•	sie can mean she, her, they or them. Look at the verb: sie ist \= she is, sie sind \= they are.
+
+•	ihr can mean you all, (to) her, her (possessive) or their.
+
+•	Sie / Ihnen / Ihr with a capital letter in the middle of a sentence \= formal “you / your”.
+
+## **Informal vs. formal “you”**
+
+du \= one person you know well · ihr \= several people you know well · Sie \= polite/formal, for one or more people.
+
+| Case | Informal (one person) | Informal (several people) | Formal (one or more people) |
+| :---- | ----- | ----- | ----- |
+| **Nominativ** | **du** | **ihr** | **Sie** |
+| **Akkusativ** | **dich** | **euch** | **Sie** |
+| **Dativ** | **dir** | **euch** | **Ihnen** |
+| **Possessive (base)** | **dein** | **euer** | **Ihr** |
+
+# **4\. Possessive articles (mein, dein, sein…)**
+
+Possessives take the same endings as ein / kein. Feminine and plural add \-e in Nom/Akk.
+
+•    This works the same for dein, sein, ihr, unser, euer, Ihr.
+
+•	euer drops its middle e when an ending is added: euer → eure, euren, eurem…
+
+## **Which possessive? (Nominativ forms)**
+
+| Person | English | Mask. *Nominativ* | Neut. *Nominativ* | Fem. *Nominativ* | Plural *Nominativ* | Hindi/Urdu hint |
+| :---- | :---- | :---: | :---: | :---: | :---: | :---- |
+| **ich** | my | **mein** | **mein** | **meine** | **meine** | mera |
+| **du** | your (informal) | **dein** | **dein** | **deine** | **deine** | tumhara |
+| **er** | his | **sein** | **sein** | **seine** | **seine** | uska |
+| **es** | its | **sein** | **sein** | **seine** | **seine** | uska |
+| **sie** | her | **ihr** | **ihr** | **ihre** | **ihre** | uska (female) |
+| **wir** | our | **unser** | **unser** | **unsere** | **unsere** | hamara |
+| **ihr** | your (you all) | **euer** | **euer** | **eure** | **eure** | tum logo ka |
+| **sie** | their | **ihr** | **ihr** | **ihre** | **ihre** | unka |
+| **Sie** | your (formal) | **Ihr** | **Ihr** | **Ihre** | **Ihre** | aapka / aap logo ka |
+
+ 
+
+## **Possessive articles – full tables**
+
+|   | mein (my) |  |  |  |   | dein (your – informal) |  |  |  |
+| :---- | ----- | ----- | ----- | ----- | :---- | ----- | ----- | ----- | ----- |
+|   | **Mask./der** | **Neut./das** | **Fem./die** | **Plural/die** |   | **Mask./der** | **Neut./das** | **Fem./die** | **Plural/die** |
+| **Nom** | **mein** | **mein** | **meine** | **meine** |   | **dein** | **dein** | **deine** | **deine** |
+| **Akk** | **meinen** | **mein** | **meine** | **meine** |   | **deinen** | **dein** | **deine** | **deine** |
+| **Dat** | **meinem** | **meinem** | **meiner** | **meinen** *\+ noun \-n* |   | **deinem** | **deinem** | **deiner** | **deinen** *\+ noun \-n* |
+| **Gen** | **meines** *\+ noun \-(e)s* | **meines** *\+ noun \-(e)s* | **meiner** | **meiner** |   | **deines** *\+ noun \-(e)s* | **deines** *\+ noun \-(e)s* | **deiner** | **deiner** |
+
+ 
+
+|   | sein (his / its) |  |  |  |   | ihr (her / their)  ·  Ihr (your – formal) |  |  |  |
+| :---- | ----- | ----- | ----- | ----- | :---- | ----- | ----- | ----- | ----- |
+|   | **Mask./der** | **Neut./das** | **Fem./die** | **Plural/die** |   | **Mask./der** | **Neut./das** | **Fem./die** | **Plural/die** |
+| **Nom** | **sein** | **sein** | **seine** | **seine** |   | **ihr** | **ihr** | **ihre** | **ihre** |
+| **Akk** | **seinen** | **sein** | **seine** | **seine** |   | **ihren** | **ihr** | **ihre** | **ihre** |
+| **Dat** | **seinem** | **seinem** | **seiner** | **seinen** *\+ noun \-n* |   | **ihrem** | **ihrem** | **ihrer** | **ihren** *\+ noun \-n* |
+| **Gen** | **seines** *\+ noun \-(e)s* | **seines** *\+ noun \-(e)s* | **seiner** | **seiner** |   | **ihres** *\+ noun \-(e)s* | **ihres** *\+ noun \-(e)s* | **ihrer** | **ihrer** |
+
+ 
+
+|   | unser (our) |  |  |  |   | euer (your – you all) |  |  |  |
+| :---- | ----- | ----- | ----- | ----- | :---- | ----- | ----- | ----- | ----- |
+|   | **Mask./der** | **Neut./das** | **Fem./die** | **Plural/die** |   | **Mask./der** | **Neut./das** | **Fem./die** | **Plural/die** |
+| **Nom** | **unser** | **unser** | **unsere** | **unsere** |   | **euer** | **euer** | **eure** | **eure** |
+| **Akk** | **unseren** | **unser** | **unsere** | **unsere** |   | **euren** | **euer** | **eure** | **eure** |
+| **Dat** | **unserem** | **unserem** | **unserer** | **unseren** *\+ noun \-n* |   | **eurem** | **eurem** | **eurer** | **euren** *\+ noun \-n* |
+| **Gen** | **unseres** *\+ noun \-(e)s* | **unseres** *\+ noun \-(e)s* | **unserer** | **unserer** |   | **eures** *\+ noun \-(e)s* | **eures** *\+ noun \-(e)s* | **eurer** | **eurer** |
+
+# **5\. der-words: welch- and dies-**
+
+welch- and dies- copy the last letter of the definite article in every case.
+
+|   | welch- (which?) |  |  |  |   | dies- (this / these) |  |  |  |
+| :---- | ----- | ----- | ----- | ----- | :---- | ----- | ----- | ----- | ----- |
+|   | **Mask./der** | **Neut./das** | **Fem./die** | **Plural/die** |   | **Mask./der** | **Neut./das** | **Fem./die** | **Plural/die** |
+| **Nom** | **der → welcher** | **das → welches** | **die → welche** | **die → welche** |   | **der → dieser** | **das → dieses** | **die → diese** | **die → diese** |
+| **Akk** | **den → welchen** | **das → welches** | **die → welche** | **die → welche** |   | **den → diesen** | **das → dieses** | **die → diese** | **die → diese** |
+| **Dat** | **dem → welchem** | **dem → welchem** | **der → welcher** | **den → welchen** *\+ noun \-n* |   | **dem → diesem** | **dem → diesem** | **der → dieser** | **den → diesen** *\+ noun \-n* |
+| **Gen** | **des → welches** *\+ noun \-(e)s* | **des → welches** *\+ noun \-(e)s* | **der → welcher** | **der → welcher** |   | **des → dieses** *\+ noun \-(e)s* | **des → dieses** *\+ noun \-(e)s* | **der → dieser** | **der → dieser** |
+
+ 
+
+# **6\. Relative pronouns (Relativpronomen)**
+
+A relative pronoun starts a relative clause. It gives extra information about a noun (English: who / which / that / whose).
+
+**They are the same as the definite article, except for the 5 red forms.**
+
+| Case | Masculine | Neuter | Feminine | Plural |
+| :---- | :---: | :---: | :---: | :---: |
+| **Nom** | **der** | **das** | **die** | **die** |
+| **Akk** | **den** | **das** | **die** | **die** |
+| **Dat** | **dem** | **dem** | **der** | **denen** *article: den* |
+| **Gen** | **dessen** *article: des* | **dessen** *article: des* | **deren** *article: der* | **deren** *article: der* |
+
+## **How to choose the right one**
+
+•	Gender and number come from the noun it refers to (der Mann → masculine).
+
+•	Case comes from its job inside the relative clause, not in the main sentence.
+
+•	The relative clause is separated by a comma, and the verb goes to the end.
+
+## **Examples**
+
+•    Der Mann, der dort steht, ist mein Lehrer.   (Nom – he stands)
+
+•    Der Mann, den ich sehe, ist mein Lehrer.   (Akk – I see him)
+
+•    Der Mann, dem ich helfe, ist mein Lehrer.   (Dat – I help him)
+
+•    Der Mann, dessen Auto rot ist, ist mein Lehrer.   (Gen – whose car)
+
+•	Die Kinder, denen ich das Buch gebe, sind nett.   (Dat plural – I give to them)
+
+# **7\. Everything in Nominativ**
+
+All the words that can stand in front of a noun in the Nominativ – one line per gender, like: er \= der / ein / mein / kein …
+
+|   | der-words  →  ending shows gender (r / e / s / e) |  |  |  | ein-words  →  no ending for masc. & neuter, \-e for fem. & plural |  |  |  |  |  |  |  |  |
+| :---- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Nominativ** | **der** *(the)* | **dies-** *(this)* | **welch-** *(which?)* | **Relativ** *(who / which)* | **ein** *(a)* | **kein** *(no / not a)* | **mein** *(my)* | **dein** *(your)* | **sein** *(his / its)* | **ihr** *(her / their)* | **unser** *(our)* | **euer** *(your, you all)* | **Ihr** *(your, formal)* |
+| **er,Der** | **der** | **dieser** | **welcher** | **der** | **ein** | **kein** | **mein** | **dein** | **sein** | **ihr** | **unser** | **euer** | **Ihr** |
+| **sie,Die** | **die** | **diese** | **welche** | **die** | **eine** | **keine** | **meine** | **deine** | **seine** | **ihre** | **unsere** | **eure** | **Ihre** |
+| **es,Das** | **das** | **dieses** | **welches** | **das** | **ein** | **kein** | **mein** | **dein** | **sein** | **ihr** | **unser** | **euer** | **Ihr** |
+| **Sie pl,Die** | **die** | **diese** | **welche** | **die** | **—** | **keine** | **meine** | **deine** | **seine** | **ihre** | **unsere** | **eure** | **Ihre** |
+
+ 
 
 ## Verb Conjugations (Verbkonjugationen)
 
@@ -1306,47 +1524,67 @@ Not a connector: **wegen** \+ noun \= because of (**wegen** des Regens). It is a
 | **NICHT \+ ACTION — NICHT GOES TO THE END Subject (who?)** \+ **Verb  (action, conj from)**  \+ **(time)** \+ **nicht** | **Ich** **schlafe** **nicht.** · **Sie** **kommt** **heute** **nicht.** |
 | **KEIN — NOUNS WITH EIN/EINE OR NO ARTICLE Subject (who?)** \+ **Verb  (action, conj from)**  \+ **keinen (der) / keine (die, plural) / kein (das)** \+ **noun (what?)** | **Ich** **habe** **keinen** **Hund** / **keine** **Katze** / **kein** **Auto. Ich** **bin** **kein** **Lehrer.** |
 
-**1\. Yes/No Questions (Ja/Nein-Fragen)**
+|  | Subject \= Nom Person.thing doing action | Verb the action or state  | AKK \= Object thing the action directly hits  | DAT \= ind. Obj person who receives the thing or benefits from it  | GEN \= says whose it is. whose | Description |
+| :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+|  | **Wer? Was?  (who? what?)** | **conjugated** | **Wen? Was?  (whom? what?)** | **Wem?  (to whom?)** | **Wessen?  (whose?)** | **after sein / other** |
+| Der Tisch ist mein.  | Der Tisch | ist |  |  |  | mein |
+| Ich habe einen Tisch. | Ich | habe | Einen Tisch. |  |  |  |
+| Ist das deine Mama?  | Das S1 | Ist |  |  |  | Deine Mama. (also Nom, *ist* works like "=": *das* \= *deine Mama* S2 )  |
+| Der Tisch ist klein. | Der Tisch | ist |  |  |  | klein |
+| Der Tisch ist schön. | Der Tisch | ist |  |  |  | schön |
+| Ich habe einen Tisch. | Ich | habe | einen Tisch |  |  |  |
+| Ich liebe meine Mama. | Ich  | liebe | meine Mama *lieben \+ Akk · fem. \= no change*  |  |  |  |
+| Ich habe keine Hunde.  | Ich | habe | Keine hund. |  |  |  |
+| Ich habe keine Hund.  | Ich  | habe | Keine  Hund. |  |  |  |
+| Kein Hund ist hier | Kein Hund | Ist  |  |  |  | hier |
+| Kein hund zu haben ist langweilig | Kein hund zu haben | Ist  | Kein hund |  |  | langweilig |
+| Kein Sofa ist bequem. | Kein Sofa | ist |  |  |  | bequem |
+| Der Tisch ist weiß und dunkelbraun. | Der Tisch | Ist  | Weiss und dunkelbraun. |  |  |  |
+| Mein Handy ist grau-gold. | Mein Handy | ist | Grau gold. |  |  |  |
+| Ruchis Tasche ist schwarz und lila. | Ruchi Tasche | ist | Swarz unt lila |  |  |  |
+| Sie hat viele Funktionen. | Sie | hat | Viele Funktionen.  |  |  |  |
+| Sie funktioniert als Rucksack | Sie | funktioniert  |  als Rucksack  |  |  |  |
+| Ich habe zwei Schlüssel, eine für die Wohnung und eine für die Haustür. | Ich  | habe  | zwei Schlüssel, eine für die Wohnung und eine für die Haustür |  |  |  |
+| Habt ihr einen Schlüsselanhänger? | You | Habt  | einen Schlüsselanhänger? |  |  |  |
+| Ich habe beides. | Ich  | habe | beides |  |  |  |
+| Stanleys cups sind schwer und sehr groß. | Stanleys cups | sind  | schwer und sehr groß. |  |  |  |
+| Pink gibt Augenkrebs. | Pink  | gibt  | Augenkrebs |  |  |  |
+| Du hast eine Brille.  | Du  | hast  |  eine Brille. |  |  |  |
+| Hast du Kontaktlinsen? | Hast  | du  | Kontaktlinsen |  |  |  |
+| Ich trage beides. (to wear) | Ich  | trage  | beides |  |  |  |
+| Ich trage meine Brille nicht.  | Ich  | trage  | meine Brille nicht. |  |  |  |
+| **3\. Negation with Nicht**  |  |  |  |  |  |  |
+| Ich bin nicht glücklich. |  |  |  |  |  | I am not happy. |
+| Er ist nicht krank. |  |  |  |  |  | He is not sick. |
+| Das Auto ist nicht teuer. |  |  |  |  |  | The car is not expensive. |
+| Sie kommt heute nicht. |  |  |  |  |  | She is not coming today. |
+| Ich bin nicht müde. |  |  |  |  |  | I am not tired. |
+| Ich schlafe nicht. |  |  |  |  |  | I am not sleeping. |
+| **Negation with Kein** |  |  |  |  |  |  |
+| Ich habe keinen Hund. |  |  |  |  |  | I don't have a dog. |
+| Ich habe keine Katze. |  |  |  |  |  | I don't have a cat. |
+| Ich habe kein Auto. |  |  |  |  |  | I don't have a car. |
+| Ich habe keine Bücher. |  |  |  |  |  | I don't have any books. |
+| Ich bin kein Lehrer. |  |  |  |  |  | I am not a teacher. |
+| Ich habe kein Auto. |  |  |  |  |  | I don't have a car. |
+| **1\. Yes/No Questions (Ja/Nein-Fragen)** |  |  |  |  |  |  |
+| Du hast ein Auto. → Hast du ein Auto? |  |  |  |  |  | You have a car. → Do you have a car? |
+| Er ist Student. → Ist er Student? |  |  |  |  |  | He is a student. → Is he a student? |
+| Wir lernen Deutsch. → Lernen wir Deutsch? |  |  |  |  |  | We learn German. → Are we learning German? |
+| Sie trinkt Wasser. → Trinkt sie Wasser? |  |  |  |  |  | She drinks water. → Is she drinking water? |
+| **2\. W-Questions (W-Fragen)** |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |
+| Was machst du am Wochenende? |  |  |  |  |  | What are you doing on the weekend? |
+| Wer ist das? |  |  |  |  |  | Who is that? |
+| Wer ist deine Lehrerin? |  |  |  |  |  | Who is your teacher? |
+| Wo wohnst du? |  |  |  |  |  | Where do you live? |
+| Wann beginnt der Film? |  |  |  |  |  | When does the film start? |
+| Wie heißt du? |  |  |  |  |  | What's your name? (Literally: How are you called?) |
+| Warum lernst du Deutsch? |  |  |  |  |  | Why are you learning German? |
+| Woher kommst du? |  |  |  |  |  | Where do you come from? |
+| Wohin fährst du im Sommer? |  |  |  |  |  | Where are you going in the summer? |
 
-| Du hast ein Auto. → Hast du ein Auto? | You have a car. → Do you have a car? |
-| :---- | :---- |
-| Er ist Student. → Ist er Student? | He is a student. → Is he a student? |
-| Wir lernen Deutsch. → Lernen wir Deutsch? | We learn German. → Are we learning German? |
-| Sie trinkt Wasser. → Trinkt sie Wasser? | She drinks water. → Is she drinking water? |
-
-Rule: The conjugated verb comes in the first position.  
-**2\. W-Questions (W-Fragen)**
-
-| Was machst du am Wochenende? | What are you doing on the weekend? |
-| :---- | :---- |
-| Wer ist das? | Who is that? |
-| Wer ist deine Lehrerin? | Who is your teacher? |
-| Wo wohnst du? | Where do you live? |
-| Wann beginnt der Film? | When does the film start? |
-| Wie heißt du? | What's your name? (Literally: How are you called?) |
-| Warum lernst du Deutsch? | Why are you learning German? |
-| Woher kommst du? | Where do you come from? |
-| Wohin fährst du im Sommer? | Where are you going in the summer? |
-
-**3\. Negation with Nicht**
-
-| Ich bin nicht glücklich. | I am not happy. |
-| :---- | :---- |
-| Er ist nicht krank. | He is not sick. |
-| Das Auto ist nicht teuer. | The car is not expensive. |
-| Sie kommt heute nicht. | She is not coming today. |
-| Ich bin nicht müde. | I am not tired. |
-| Ich schlafe nicht. | I am not sleeping. |
-
-**4\. Negation with Kein**
-
-| Ich habe keinen Hund. | I don't have a dog. |
-| :---- | :---- |
-| Ich habe keine Katze. | I don't have a cat. |
-| Ich habe kein Auto. | I don't have a car. |
-| Ich habe keine Bücher. | I don't have any books. |
-| Ich bin kein Lehrer. | I am not a teacher. |
-| Ich habe kein Auto. | I don't have a car. |
+Rule: The conjugated verb comes in the first position.
 
 
 
