@@ -476,6 +476,7 @@ def pattern_table(rows):
         de = re.sub(r"\s+([.?!,])", r"\1", re.sub(r"\s*/\s*", " / ", de)).strip(" ·/")
         en = re.sub(r"\s*·\s*(·\s*)+", " · ", en)
         name = (label[:1] + label[1:].lower()) if label else formula
+        name = re.sub(r"\b(aduso|tekamolo)\b", lambda m: m.group(1).upper(), name, flags=re.I)
         it = {"t": name, "en": formula if label else "", "sp": [["de", de]] + ([["en", en]] if en else []),
               "info": ([["Group", sub]] if sub else []) + ([["Example", plain(c1)]] if not de else [])}
         if de: it["ex"] = [de + (" — " + en if en and not en.startswith("was ") else "")]
