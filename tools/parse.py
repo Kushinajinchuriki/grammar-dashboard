@@ -142,6 +142,8 @@ def new_topic(title):
 
 
 def topic():
+    if cur_group is None:
+        new_group("Notes")
     if cur_topic is None:
         new_topic(cur_group["name"])
     return cur_topic
@@ -421,102 +423,165 @@ def is_conj(rows):
 
 
 # ---------- walk ----------
-skip_until_table = False
+def clean_title(t):
+    t = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", t)          # markdown links -> text
+    t = t.replace("[", "").replace("]", "")
+    t = plain(t.replace("\\*", "*").replace("\\#", "#").replace("#", ""))
+    return t.strip(" :")
+
+
+def runs_text(cell, want_bold):
+    return " ".join(t.replace(NL, " ").strip() for b, i, t in runs(cell) if bool(b) == want_bold and t.strip())
+
+
+def is_header_row(c):
+    return all(c) and all(len(x) <= 32 and not re.search(r"[.!?]$", x) for x in c)
+
+
+def group_case():
+    n = cur_group["name"].lower() if cur_group else ""
+    return "Dativ" if "dativ" in n else "Akkusativ" if "akkusativ" in n else "Genitiv" if "genitiv" in n else ""
+
+
+def pattern_table(rows):
+    """Satzbau-style: col0 = BOLD LABEL + formula, col1 = bold German + italic English.
+    A cell holding a heading (######) starts a new section."""
+    sub = ""
+    for r in rows:
+        if not r or not plain(r[0]):
+            continue
+        raw0 = r[0]
+        if "######" in raw0.replace("\\#", "#"):
+            new_topic(clean_title(raw0)); sub = ""; continue
+        rs = [(b, i, t.replace(NL, " ")) for b, i, t in runs(raw0) if t.strip()]
+        label = rs[0][2].strip() if rs and rs[0][0] else ""
+        formula = re.sub(r"\s+", " ", " ".join(t.strip() for b, i, t in rs[1:])).strip() if label else plain(raw0)
+        c1 = r[1] if len(r) > 1 else ""
+        if not plain(c1) and not formula:
+            sub = label.title() if label else plain(raw0); continue
+        de = " ".join(t.replace(NL, " ").strip() for b, i, t in runs(c1) if b and not i and t.strip())
+        en = " ".join(t.replace(NL, " ").strip() for b, i, t in runs(c1) if i and t.strip()).strip(" ·")
+        en = re.sub(r"\s*·\s*·\s*", " · ", en)
+        de = re.sub(r"\s+([.?!,])", r"\1", de)
+        it = {"t": (label.capitalize() if label else plain(raw0)), "en": formula,
+              "sp": [["de", de], ["en", en]] if de else [["en", formula]], "ex": [plain(c1)] if plain(c1) else [],
+              "info": [["Group", sub]] if sub else []}
+        topic()["items"].append(it)
+
+
+def generic_table(rows):
+    """Any table we don't know: one entry per row. A short header row labels the columns."""
+    rows = [r for r in rows if any(plain(c) for c in r)]
+    if not rows: return
+    width = max(len(r) for r in rows)
+    first = [plain(c) for c in rows[0]]
+    hdr = None
+    if len(rows) > 2 and is_header_row([x for x in first if x] or ["x."]) and len([x for x in first if x]) >= 2:
+        hdr, rows = first, rows[1:]
+    if width == 1 or all(len([c for c in r if plain(c)]) <= 1 for r in rows):
+        for r in rows:
+            topic()["notes"].append(rich(r[0]))
+        return
+    for r in rows:
+        c = [plain(x) for x in r] + [""] * width
+        if not c[0]: continue
+        de, en = c[0], c[1]
+        if "→" in de and "→" in en:          # "Du hast ein Auto. → Hast du ein Auto?"
+            pass
+        it = {"t": de, "en": en, "sp": [["de", clean_de(de) if len(de) < 60 else de], ["en", en]]}
+        info = []
+        for k in range(2, width):
+            if c[k]:
+                info.append([(hdr[k] if hdr and k < len(hdr) and hdr[k] else "More"), c[k]])
+        if info: it["info"] = info
+        topic()["items"].append(it)
+
+
+BOLD_LINE = re.compile(r"^\s*\*\*([^*].*?)\*\*\s*:?\s*$")
+SPECIAL_TOPIC_LINES = {"rb - conjugation": "Present · Präteritum · Perfekt"}
+KEEP_TOPIC_LINES = {"time related noun": "More prepositions"}
+
+nb = len(blocks)
 for bi, blk in enumerate(blocks):
     kind = blk[0]
     if kind == "h":
-        lvl, txt = blk[1], plain(blk[2].replace("*", ""))
+        lvl, txt = blk[1], clean_title(blk[2])
         if not txt: continue
-        if txt.startswith("Verb Conjugations"):
-            new_group("Verb conjugations", "Konjugation"); continue
-        if txt == "German verbs":
-            new_group("Verb lists", "Verben"); new_topic("How to read the verb lists"); continue
-        if txt == "Preposition":
-            new_group("Prepositions", "Präpositionen"); continue
-        if txt == "Wechselpräpositionen":
-            new_group("Wechselpräpositionen", "two-way prepositions"); new_topic("Wechselpräpositionen: overview"); continue
-        if txt.startswith("Adjektive"):
-            new_group("Adjectives", "Adjektive"); new_topic("Komparativ und Superlativ"); continue
-        if txt.startswith("Conjunctions"):
-            new_group("Conjunctions & connectors", "Konjunktionen"); new_topic("Konjunktionen"); continue
-        if txt == "Connectors":
-            new_topic("Connectors (Konnektoren)"); continue
-        if txt == "Dativ": new_topic("Dativ prepositions"); continue
-        if txt == "Akkusativ": new_topic("Akkusativ prepositions"); continue
-        t = re.sub(r"^\d+\.\s*", "", txt)
-        new_topic(t)
+        if lvl <= 2:
+            new_group(txt)
+        else:
+            new_topic(re.sub(r"^\d+\.\s*", "", txt))
         continue
     if kind == "p":
         txt = blk[1].strip()
-        pl = plain(txt.replace("*", ""))
-        if not pl or pl in ("German verbs",): continue
-        if pl.startswith("replacing nouns with personal pronouns"):
-            new_topic("Personalpronomen & gefallen")
-        elif pl.startswith("RB - Conjugation"):
-            new_topic("Present · Präteritum · Perfekt"); continue
-        elif pl == "Time Expression":
-            new_topic("Time expressions"); continue
-        elif pl.startswith("Time related noun"):
-            new_topic("More prepositions")
-        elif pl.startswith("connector pairs"):
-            new_topic("Connector pairs (Zweiteilige Konnektoren)"); continue
-        elif pl.startswith("Memory Trick"):
-            pass
-        elif pl.startswith("Yes! ✅ All three") or pl.startswith("Yes\\! ✅"):
-            continue
+        pl = plain(txt.replace("\\*", "*"))
+        if not pl: continue
+        nxt = blocks[bi + 1] if bi + 1 < nb else None
+        low = pl.lower()
+        if low in SPECIAL_TOPIC_LINES or any(low.startswith(k) for k in SPECIAL_TOPIC_LINES):
+            new_topic(next(v for k, v in SPECIAL_TOPIC_LINES.items() if low.startswith(k))); continue
+        if any(low.startswith(k) for k in KEEP_TOPIC_LINES):
+            new_topic(next(v for k, v in KEEP_TOPIC_LINES.items() if low.startswith(k)))
+            topic()["notes"].append(md_inline(txt.replace("\\*", "*"))); continue
+        if (BOLD_LINE.match(txt) or re.match(r"^[A-Z][\w ()\-–,/]{2,60}$", pl)) and nxt and nxt[0] == "t" and len(pl) < 70 \
+                and cur_group is not None:
+            new_topic(re.sub(r"^\d+\.\s*", "", pl.rstrip(":"))); continue
         topic()["notes"].append(md_inline(txt.replace("\\*", "*")))
         continue
     rows = blk[1]
     if not rows: continue
-    h0 = [plain(c) for c in rows[0]]
+    h0 = [plain(c) for c in rows[0]] + ["", "", "", "", ""]
     T = topic()
+    gname = (cur_group["name"] if cur_group else "").lower()
     if is_conj(rows):
         conj_table(rows)
     elif h0[:2] == ["Verb", "Präteritum (er/sie)"]:
         verb_table(rows)
-    elif h0[:2] == ["Nom", "nominative (yellow): only a subject, no object · der / ein / ich"]:
+    elif h0[0] == "Nom" and h0[1].startswith("nominative"):
         T["notes"].append("<b>Case colours:</b> " + " · ".join("<b>%s</b> %s" % (html_esc(plain(r[0])), html_esc(plain(r[1]))) for r in rows))
     elif h0[:2] == ["Verb", "Prefix"]:
         simple_rows(rows[1:], lambda c, r: {"t": c[0], "en": "", "sp": [["de", c[0]], ["de", c[4]]],
                                              "info": [["Partizip II", c[4]], ["Built as", "%s + %s + %s" % (c[1], c[2], c[3])]]})
-    elif "dativ prepositions" in T["title"].lower():
-        prep_table(rows, "Dativ")
-    elif T["title"] == "Akkusativ prepositions" and h0[1:3] == ["der (masc.)", "das (neut.)"]:
-        T["notes"].append("<b>Akkusativ articles:</b> " + " · ".join(
-            "%s: %s" % (html_esc(plain(r[0])), html_esc(" / ".join(plain(x) for x in r[1:5]))) for r in rows[1:]))
-        simple_rows(rows[1:], lambda c, r: {"t": " · ".join(c[1:5]), "en": c[0] + " articles (Akkusativ)",
-                                             "sp": [["de", ", ".join(x for x in c[1:5] if x != "–")], ["en", c[0] + " articles"]],
-                                             "info": [["der / das / die / plural", " · ".join(c[1:5])]]})
-    elif T["title"] == "Akkusativ prepositions":
-        prep_table(rows, "Akkusativ")
-    elif T["title"].startswith("Wechselpräpositionen"):
+    elif ("wechsel" in gname or "wechsel" in T["title"].lower()) and \
+            (T.get("prep") or any(plain(r[0]).lower() in WECHSEL for r in rows if r)):
         wechsel_table(rows)
-    elif T["title"] == "Time expressions":
+    elif h0[1:3] == ["der (masc.)", "das (neut.)"]:
+        simple_rows(rows[1:], lambda c, r: {"t": " · ".join(c[1:5]), "en": c[0] + " articles",
+                                             "sp": [["de", ", ".join(x for x in c[1:5] if x and x != "–")], ["en", c[0] + " articles"]],
+                                             "info": [["der / das / die / plural", " · ".join(c[1:5])]]})
+    elif ("präposition" in gname or "preposition" in gname or "präposition" in T["title"].lower()) and \
+            any(re.match(r"^[A-Z]\s*[–-]\s", plain(r[0])) for r in rows):
+        prep_table(rows, group_case() or "Dativ")
+    elif h0[:3] == ["English", "German", "Dativ"]:
         simple_rows(rows[1:], lambda c, r: {"t": c[1], "en": c[0], "sp": [["de", c[1]], ["en", c[0]]], "info": [["Case", "Dativ"]]})
-    elif T["title"] == "More prepositions":
-        simple_rows(rows, lambda c, r: {"t": c[0] if c[0] != "entlage" else "entlang", "en": c[1],
-                                         "sp": [["de", c[0] if c[0] != "entlage" else "entlang"], ["en", c[1]]], "info": [["Case", c[2]]]})
-    elif T["title"] == "Personalpronomen & gefallen":
+    elif h0[:2] == ["Singular → gefällt", "Plural → gefallen"] or h0[0].startswith("Singular"):
         simple_rows(rows[1:], lambda c, r: {"t": c[0] + "  /  " + c[1], "en": "singular → gefällt · plural → gefallen",
                                              "sp": [["de", c[0] + " " + c[1]]], "info": [["Singular", c[0]], ["Plural", c[1]]]})
-    elif T["title"].startswith("For sein") or (len(rows) == 1 and len(rows[0]) <= 2):
+    elif len(rows) == 1 and len([c for c in rows[0] if plain(c)]) <= 1:
         T["notes"].append(rich(rows[0][0]))
-    elif T["title"] == "Komparativ und Superlativ":
+    elif h0[:2] == ["Grundform", "Komparativ"] or (h0[1] == "Komparativ"):
         grp = [""]
         def adj(c, r):
             if c[0] and not c[1] and not c[2]:
                 grp[0] = c[0]; return None
-            if c[0].startswith("+ Grundform"): return None
+            if c[0].startswith("+ Grundform") or c[0] == "Grundform": return None
             return {"t": c[0], "en": c[3], "sp": [["de", clean_de(c[0])], ["de", clean_de(c[1])], ["de", clean_de(c[2])], ["en", c[3]]],
                     "info": [["Komparativ", c[1]], ["Superlativ", c[2]], ["Rule", grp[0]]]}
         simple_rows(rows, adj)
-    elif T["title"] == "Making comparisons (Vergleiche)":
+    elif h0[0] == "Level":
         simple_rows(rows[1:], lambda c, r: {"t": c[2], "en": c[1], "sp": [["en", c[1].split("→")[-1].strip()], ["de", c[3]]],
                                              "ex": [c[3]], "info": [["Level", c[0]]]})
-    elif T["title"].startswith("Opposites"):
+    elif h0[:2] == ["Opposites", "Comparative"]:
         simple_rows(rows[1:], lambda c, r: {"t": c[0], "en": c[2], "sp": [["de", clean_de(c[0])], ["de", clean_de(c[1])], ["en", c[2].replace("↔", ",")]],
                                              "info": [["Comparative", c[1]]]})
-    elif T["title"] == "Konjunktionen":
+    elif h0[0] == "Group" and "verb" in h0[1].lower():
+        simple_rows(rows[1:], lambda c, r: {"t": c[2], "en": c[0] + ": " + c[1],
+                                             "sp": [["de", clean_de(c[2])], ["en", c[1]]], "ex": [c[3]], "info": [["Group", c[0]]]})
+    elif h0[:4] == ["Meaning", "German", "English", "Order"]:
+        orders = {"A": "position 0: nothing changes", "B": "verb to the end", "C": "position 1: verb straight after (inversion)"}
+        simple_rows(rows[1:], lambda c, r: {"t": c[1], "en": c[2], "sp": [["de", clean_de(c[1])], ["en", c[2]]], "ex": [c[4]],
+                                             "info": [["Meaning", c[0]], ["Word order", (c[3] + " · " + orders[c[3]]) if c[3] in orders else c[3]]]})
+    elif h0[:3] == ["German", "English meaning", "Grammar clue"]:
         mode = ["list"]
         def conj(c, r):
             if c[0] == "German": return None
@@ -529,7 +594,7 @@ for bi, blk in enumerate(blocks):
             c = [plain(x) for x in r] + [""] * 4
             it = conj(c, r)
             if it: topic()["items"].append(it)
-    elif T["title"].startswith("Connectors"):
+    elif h0[:3] == ["Meaning", "Connectors", "English"]:
         def conn(c, r):
             if c[0] == "Meaning": return None
             words = [w.strip() for w in c[1].split(",") if "=" not in w and w.strip()]
@@ -537,34 +602,48 @@ for bi, blk in enumerate(blocks):
             return {"t": ", ".join(words), "en": c[0] + " — " + c[2], "sp": [["de", ", ".join(words).lower()], ["en", c[0] + ": " + c[2]]],
                     "info": [["Use", c[0]]] + ([["Tip", " · ".join(extra)]] if extra else [])}
         simple_rows(rows, conn)
-    elif T["title"].startswith("Connector pairs"):
+    elif h0[:3] == ["Pattern", "Meaning", "Example"]:
         simple_rows(rows[1:], lambda c, r: {"t": c[0], "en": c[1], "sp": [["de", clean_de(c[0])], ["en", c[1].replace("…", ",")]], "ex": [c[2]]})
+    elif h0[:2] == ["Words", "Difference"]:
+        simple_rows(rows[1:], lambda c, r: {"t": c[0], "en": "", "sp": [["de", clean_de(c[0])]], "info": [["Difference", c[1]]]})
+    elif any("######" in (r[0] if r else "").replace("\\#", "#") for r in rows):
+        pattern_table(rows)
     else:
-        print("UNHANDLED table in", T["title"], h0[:4], file=sys.stderr)
+        generic_table(rows)
 
 # ---------- finalise ----------
+def item_kind(it):
+    return "c" if "forms" in it else "w" if "pairs" in it else "u" if "uses" in it else "x"
+
+
 for g in GROUPS:
     g["topics"] = [t for t in g["topics"] if t["items"] or t["notes"]]
     for t in g["topics"]:
+        t["notes"] = [re.sub(r"([a-zäöüß][.!?])([A-ZÄÖÜ])", r"\1 \2", n) for n in t["notes"] if n.strip() not in ("Tips", "")]
         for it in t["items"]:
             it["t"] = it["t"].strip()
+            it.setdefault("en", "")
             it["sp"] = [[l, s.strip()] for l, s in it.get("sp", []) if s and s.strip()]
             if "info" in it:
                 it["info"] = [[a, b] for a, b in it["info"] if b and b.strip()]
             if "ex" in it:
                 it["ex"] = [re.sub(r"([a-zäöüß][.!?])([A-ZÄÖÜ])", r"\1 \2", e) for e in it["ex"] if e and e.strip()]
-            key = g["name"] + "|" + t["title"] + "|" + it["t"]
-            it["id"] = hashlib.md5(key.encode()).hexdigest()[:10]
-        ids = {}
-        for it in t["items"]:
-            n = ids.get(it["id"], 0); ids[it["id"]] = n + 1
-            if n: it["id"] += "-%d" % n
+GROUPS = [g for g in GROUPS if g["topics"]]
 
+# Stable ids: they depend on the entry itself, not on the heading it sits under,
+# so renaming or moving a heading in the doc keeps the learner's progress.
+seen = {}
 for g in GROUPS:
     for t in g["topics"]:
-        t["notes"] = [re.sub(r"([a-zäöüß][.!?])([A-ZÄÖÜ])", r"\1 \2", n) for n in t["notes"] if n.strip() not in ("Tips",)]
+        for it in t["items"]:
+            key = item_kind(it) + "|" + it["t"].lower() + "|" + it["en"].lower()
+            base = "e" + hashlib.md5(key.encode()).hexdigest()[:9]
+            n = seen.get(base, 0); seen[base] = n + 1
+            it["id"] = base + ("-%d" % n if n else "")
+
 import datetime
 total = sum(len(t["items"]) for g in GROUPS for t in g["topics"])
+prev = None
 try:
     prev = json.load(open(OUT, encoding="utf-8"))
     prev_total = sum(len(t["items"]) for g in (prev["groups"] if isinstance(prev, dict) else prev) for t in g["topics"])
@@ -572,9 +651,40 @@ except Exception:
     prev_total = 0
 if total < 20 or (prev_total and total < prev_total * 0.6):
     sys.exit("Refusing to overwrite data.json: only %d entries parsed (was %d). Is the doc still shared by link?" % (total, prev_total))
-json.dump({"updated": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="minutes"), "groups": GROUPS},
+
+# Map ids from earlier versions to today's, so saved piles follow their entries.
+by_t = {}
+for g in GROUPS:
+    for t in g["topics"]:
+        for it in t["items"]:
+            by_t.setdefault((it["t"].lower(), it["en"].lower()), it["id"])
+            by_t.setdefault((it["t"].lower(), None), it["id"])
+alias = {}
+olds = [prev] + [json.load(open(p, encoding="utf-8")) for p in sys.argv[3:]]
+for old in olds:
+    if not old: continue
+    if isinstance(old, dict):
+        for a, b in (old.get("alias") or {}).items():
+            alias[a] = b
+    for g in (old["groups"] if isinstance(old, dict) else old):
+        for t in g["topics"]:
+            for it in t["items"]:
+                new = by_t.get((it["t"].lower(), it.get("en", "").lower())) or by_t.get((it["t"].lower(), None))
+                if new and new != it["id"]:
+                    alias[it["id"]] = new
+live = {it["id"] for g in GROUPS for t in g["topics"] for it in t["items"]}
+for a in list(alias):
+    b = alias[a]
+    hops = 0
+    while b in alias and b not in live and hops < 10:
+        b = alias[b]; hops += 1
+    if b in live and a not in live: alias[a] = b
+    else: del alias[a]
+
+json.dump({"updated": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="minutes"), "groups": GROUPS, "alias": alias},
           open(OUT, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 for g in GROUPS:
     print("##", g["name"])
     for t in g["topics"]:
         print("   ", t["title"], "|", len(t["items"]), "items |", len(t["notes"]), "notes")
+print("TOTAL", total, "aliases", len(alias))
