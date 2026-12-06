@@ -11,6 +11,9 @@ def norm_table_line(l):
     return re.sub(r"(?<!\\)\*", r"\\*", l)
 
 
+md = re.sub(r"^\[image\d+\]:\s*<data:[^>]*>\s*$", "", md, flags=re.M)      # embedded picture data
+md = re.sub(r"!\[[^\]]*\](\[[^\]]*\]|\([^)]*\))", "", md)                 # picture references
+md = re.sub(r"^[ \t*_]*$", "", md, flags=re.M)                                    # lines left with only ** after that
 lines = [norm_table_line(l) for l in md.split("\n")]
 
 STAR = "\x01"
@@ -95,7 +98,8 @@ while k < len(lines):
     if l.startswith("|"):
         rows = []
         while k < len(lines) and lines[k].startswith("|"):
-            if not re.match(r"^\|\s*:-:", lines[k]):
+            cells = [c.strip() for c in lines[k].strip().strip("|").split("|")]
+            if not all(re.fullmatch(r":?-+:?|", c) for c in cells):
                 rows.append(split_row(lines[k]))
             k += 1
         # drop the empty markdown header row
@@ -103,6 +107,7 @@ while k < len(lines):
             rows = rows[1:]
         blocks.append(("t", rows))
         continue
+    l = re.sub(r"\\([`_{}\[\]()#+\-.!=|>~<])", r"\1", l)
     m = re.match(r"^(#+)\s*(.*)$", l)
     if m:
         blocks.append(("h", len(m.group(1)), m.group(2).strip()))
@@ -444,28 +449,37 @@ def group_case():
 
 
 def pattern_table(rows):
-    """Satzbau-style: col0 = BOLD LABEL + formula, col1 = bold German + italic English.
-    A cell holding a heading (######) starts a new section."""
+    """Sentence-pattern tables (Satzbau): col0 = PATTERN NAME + formula, col1 = bold German + italic English.
+    A row with only an italic title (or ######) starts a new section; a bold-only row is a sub-group."""
     sub = ""
     for r in rows:
         if not r or not plain(r[0]):
             continue
         raw0 = r[0]
-        if "######" in raw0.replace("\\#", "#"):
-            new_topic(clean_title(raw0)); sub = ""; continue
-        rs = [(b, i, t.replace(NL, " ")) for b, i, t in runs(raw0) if t.strip()]
-        label = rs[0][2].strip() if rs and rs[0][0] else ""
-        formula = re.sub(r"\s+", " ", " ".join(t.strip() for b, i, t in rs[1:])).strip() if label else plain(raw0)
         c1 = r[1] if len(r) > 1 else ""
-        if not plain(c1) and not formula:
-            sub = label.title() if label else plain(raw0); continue
-        de = " ".join(t.replace(NL, " ").strip() for b, i, t in runs(c1) if b and not i and t.strip())
+        rs = [(b, i, t.replace(NL, " ")) for b, i, t in runs(raw0) if t.strip()]
+        if not plain(c1):
+            if "######" in raw0.replace("\\#", "#") or (rs and all(i and not b for b, i, t in rs)):
+                new_topic(clean_title(raw0)); sub = ""
+            else:
+                sub = plain(raw0).strip(" :")
+            continue
+        text = re.sub(r"\s+", " ", " ".join(t.strip() for b, i, t in rs)).strip()
+        words, label = text.split(" "), []
+        while words and not re.search(r"[a-zäöüß]", words[0]):
+            label.append(words.pop(0))
+        label = " ".join(label).strip(" —-")
+        formula = " ".join(words)
+        de = " ".join(t.replace(NL, " ").strip() for b, i, t in runs(c1)
+                      if not i and t.strip() and (b or re.fullmatch(r"[\s/·,;]+", t)))
         en = " ".join(t.replace(NL, " ").strip() for b, i, t in runs(c1) if i and t.strip()).strip(" ·")
-        en = re.sub(r"\s*·\s*·\s*", " · ", en)
-        de = re.sub(r"\s+([.?!,])", r"\1", de)
-        it = {"t": (label.capitalize() if label else plain(raw0)), "en": formula,
-              "sp": [["de", de], ["en", en]] if de else [["en", formula]], "ex": [plain(c1)] if plain(c1) else [],
-              "info": [["Group", sub]] if sub else []}
+        de = re.sub(r"\s+([.?!,])", r"\1", re.sub(r"\s*/\s*", " / ", de)).strip(" ·/")
+        en = re.sub(r"\s*·\s*(·\s*)+", " · ", en)
+        name = (label[:1] + label[1:].lower()) if label else formula
+        it = {"t": name, "en": formula if label else "", "sp": [["de", de]] + ([["en", en]] if en else []),
+              "info": ([["Group", sub]] if sub else []) + ([["Example", plain(c1)]] if not de else [])}
+        if de: it["ex"] = [de + (" — " + en if en and not en.startswith("was ") else "")]
+        if en.startswith("was "): it["info"].append(["Question words", en])
         topic()["items"].append(it)
 
 
@@ -488,7 +502,11 @@ def generic_table(rows):
         de, en = c[0], c[1]
         if "→" in de and "→" in en:          # "Du hast ein Auto. → Hast du ein Auto?"
             pass
-        it = {"t": de, "en": en, "sp": [["de", clean_de(de) if len(de) < 60 else de], ["en", en]]}
+        if "→" in de:      # "Du hast ein Auto. → Hast du ein Auto?" : read as two sentences
+            say_de, say_en = re.sub(r"\s*→\s*", " ", de), re.sub(r"\s*→\s*", " ", en)
+        else:
+            say_de, say_en = (clean_de(de) if len(de) < 60 else de), en
+        it = {"t": de, "en": en, "sp": [["de", say_de], ["en", say_en]]}
         info = []
         for k in range(2, width):
             if c[k]:
@@ -523,7 +541,8 @@ for bi, blk in enumerate(blocks):
         if any(low.startswith(k) for k in KEEP_TOPIC_LINES):
             new_topic(next(v for k, v in KEEP_TOPIC_LINES.items() if low.startswith(k)))
             topic()["notes"].append(md_inline(txt.replace("\\*", "*"))); continue
-        if (BOLD_LINE.match(txt) or re.match(r"^[A-Z][\w ()\-–,/]{2,60}$", pl)) and nxt and nxt[0] == "t" and len(pl) < 70 \
+        is_list = bool(re.match(r"^\s*([*+\-•]|\d+[.)])\s+", txt)) and not BOLD_LINE.match(re.sub(r"^\s*[*+\-•]\s+", "", txt))
+        if not is_list and (BOLD_LINE.match(txt) or re.match(r"^[A-Z][\w ()\-–,/]{2,60}$", pl)) and nxt and nxt[0] == "t" and len(pl) < 70 \
                 and cur_group is not None:
             new_topic(re.sub(r"^\d+\.\s*", "", pl.rstrip(":"))); continue
         topic()["notes"].append(md_inline(txt.replace("\\*", "*")))
@@ -606,7 +625,8 @@ for bi, blk in enumerate(blocks):
         simple_rows(rows[1:], lambda c, r: {"t": c[0], "en": c[1], "sp": [["de", clean_de(c[0])], ["en", c[1].replace("…", ",")]], "ex": [c[2]]})
     elif h0[:2] == ["Words", "Difference"]:
         simple_rows(rows[1:], lambda c, r: {"t": c[0], "en": "", "sp": [["de", clean_de(c[0])]], "info": [["Difference", c[1]]]})
-    elif any("######" in (r[0] if r else "").replace("\\#", "#") for r in rows):
+    elif any("######" in (r[0] if r else "").replace("\\#", "#") for r in rows) or \
+            ("satzbau" in gname and len(rows[0]) == 2 and any(re.match(r"^[A-ZÄÖÜ/ —+\-]{6,}\s", plain(r[0])) for r in rows)):
         pattern_table(rows)
     else:
         generic_table(rows)
