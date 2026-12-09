@@ -1653,7 +1653,9 @@ Nnnnnnnnn
 | **Was seht ihr in diesem Zimmer?** | ihr | seht | Was | in diesem Zimmer *in \+ Dat (wo? \= where)* |   |   | *What do you see in this room?* |
 | **Wir sehen Tische, Stühle, Pflanzen, und einen Mülleimer.** | Wir | sehen | Tische, Stühle … ein**en** Kopfhörer … ein**en** Mülleimer *everything you see \= Akk · only masculine shows it (einen)* |   |   |   |  |
 
-![][image20]![][image21]![][image22]![][image23]![][image24]
+![][image20]![][image21]![][image22]![][image23]![][image24]![][image25]![][image26]
+
+
 
 
 
