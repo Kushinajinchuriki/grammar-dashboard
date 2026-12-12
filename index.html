@@ -528,7 +528,7 @@ route();
 fetch("data.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{G=Array.isArray(d)?d:d.groups;
   if(d.alias){let moved=0;for(const k of ["piles","last"])for(const id of Object.keys(S[k]||{})){const n=d.alias[id];if(n){if(!(n in S[k]))S[k][n]=S[k][id];delete S[k][id];moved++}}
     if(moved)save()}
-  if(d.updated)$("#sync").textContent="Doc checked "+new Date(d.updated).toLocaleString([], {dateStyle:"medium",timeStyle:"short"})+" · progress saved on this device";const L="ABCDEFGHIJ";
+  if(d.updated)$("#sync").textContent="Doc checked "+new Date(d.updated).toLocaleString([], {dateStyle:"medium",timeStyle:"short"})+" · progress saved on this device";const L="ABCDEFGHIJKLMNOPQRSTUVWXYZ";
   G.forEach((g,gi)=>g.topics.forEach(t=>{t.g=gi;t.letter=L[gi];t.key=g.name+"|"+t.title;t.idx=TOP.length;TOP.push(t);t.items.forEach(i=>{ITEM[i.id]=i;ITEM_T[i.id]=t})}));
   $("#pGrp").innerHTML=`<option value="all">All groups (${Object.keys(ITEM).length})</option>`+G.map((g,i)=>`<option value="${i}">${L[i]} · ${esc(g.name)} (${g.topics.reduce((a,t)=>a+t.items.length,0)})</option>`).join("");
   if(CFG.rate<=.75){$("#hSlow").classList.add("on");$("#hNorm").classList.remove("on")}

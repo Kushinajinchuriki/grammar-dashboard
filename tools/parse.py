@@ -178,7 +178,36 @@ def to_en(e):
     return e
 
 
+def norm_case(c):
+    """'+ D + AKK' -> 'Dat + Akk', '+ NOM' -> 'Nom', 'nil' / 'no object' -> 'no object'."""
+    c = c.strip().lstrip("+").strip()
+    if not c: return ""
+    if re.fullmatch(r"(nil|no object)", c, flags=re.I): return "no object"
+    c = re.sub(r"\bNOM\b", "Nom", c); c = re.sub(r"\bAKK\b", "Akk", c)
+    c = re.sub(r"\b(DAT|D)\b", "Dat", c); c = re.sub(r"\bGEN\b", "Gen", c)
+    c = re.sub(r"\bnil\b", "no object", c)
+    return re.sub(r"\s*\+\s*", " + ", c).strip()
+
+
 def parse_head(cell):
+    rs = [(b, i, t.replace(NL, " ")) for b, i, t in runs(cell) if t.strip()]
+    if any(i for b, i, t in rs):
+        # new style:  sein *to be* + NOM  /  arbeiten *to work* nil  /  wollen *to want* Modal
+        en = " ".join(t.strip() for b, i, t in rs if i).strip()
+        before, after, seen_i = [], [], False
+        for b, i, t in rs:
+            if i: seen_i = True
+            elif seen_i: after.append(t)
+            else: before.append(t)
+        name = re.sub(r"\s+", " ", " ".join(before)).replace("⚠️", "").strip()
+        rest = re.sub(r"\s+", " ", " ".join(after)).strip()
+        hint = ""
+        m = re.search(r"\(([^)]*)\)", rest)
+        if m:
+            hint = m.group(1).strip(); rest = (rest[:m.start()] + rest[m.end():]).strip()
+        case = "Modal" if re.fullmatch(r"modal", rest, flags=re.I) else norm_case(rest)
+        if hint and re.search(r"[A-Z]{3}|=", hint): hint = "also: " + norm_case(hint)
+        return name, en, case, hint
     t = plain(cell)
     en = ""
     m = re.search(r"\(([^)]*)\)", t)
@@ -246,6 +275,9 @@ def split_form(cell):
 def conj_table(rows):
     head = rows[0]
     body = [r for r in rows[1:] if any(plain(c) for c in r)]
+    EXROW = ("beispiel", "beispiele", "example", "examples", "")
+    exrows = [r for r in body if plain(r[0]).lower().strip(" :") in EXROW]
+    body = [r for r in body if r not in exrows]
     ex_col = None
     for ci, h in enumerate(head):
         if plain(h).lower() == "example": ex_col = ci
@@ -272,8 +304,10 @@ def conj_table(rows):
         it["forms"] = forms
         info = []
         if case: info.append(["Case", case])
-        if hint: info.append(["Say it", hint])
+        if hint: info.append(["Say it" if not hint.startswith("also:") else "Note", hint])
         if info: it["info"] = info
+        exs = [plain(r[ci]) for r in exrows if ci < len(r) and plain(r[ci])]
+        if exs: it["ex"] = exs
         topic()["items"].append(it)
     if ex_col is not None:
         exs = [plain(r[ex_col]) for r in body if ex_col < len(r) and plain(r[ex_col])]
@@ -543,7 +577,7 @@ for bi, blk in enumerate(blocks):
             new_topic(next(v for k, v in KEEP_TOPIC_LINES.items() if low.startswith(k)))
             topic()["notes"].append(md_inline(txt.replace("\\*", "*"))); continue
         is_list = bool(re.match(r"^\s*([*+\-•]|\d+[.)])\s+", txt)) and not BOLD_LINE.match(re.sub(r"^\s*[*+\-•]\s+", "", txt))
-        if not is_list and (BOLD_LINE.match(txt) or re.match(r"^[A-Z][\w ()\-–,/]{2,60}$", pl)) and nxt and nxt[0] == "t" and len(pl) < 70 \
+        if not is_list and (BOLD_LINE.match(txt) or re.match(r"^[A-ZÄÖÜa-zäöü][\w ()\-–,/]{2,60}$", pl)) and nxt and nxt[0] == "t" and len(pl) < 70 \
                 and cur_group is not None:
             new_topic(re.sub(r"^\d+\.\s*", "", pl.rstrip(":"))); continue
         topic()["notes"].append(md_inline(txt.replace("\\*", "*")))
