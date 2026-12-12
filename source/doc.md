@@ -3,7 +3,7 @@
 | Nominativ | Akkusativ | Dativ | Genitiv |
 | :---: | :---: | :---: | :---: |
 
-# **1\. The four cases**
+# **four cases**
 
 The case shows the job a word does in the sentence. Articles, pronouns and possessives all change with the case.
 
@@ -15,11 +15,11 @@ The case shows the job a word does in the sentence. Articles, pronouns and posse
 | **Dat** indirect object |  | Wem? | If you can say “to” someone in English (I give the book to him), it’s usually Dativ. |
 | **Gen** | possession | Wessen? | “of” / ’s (the car of the man \= the man’s car). |
 
-# **2\. Gender and articles**
+# **Gender and articles**
 
 **Every noun has a grammatical gender:  DER is HE.   DIE is SHE.   DAS is IT.**
 
-## **Overview: der / ein / kein**
+## **der / ein / kein**
 
 | Case | Masculine (der) | Feminine (die) | Neuter (das) | Plural (die) |
 | :---- | :---: | :---: | :---: | :---: |
@@ -59,7 +59,7 @@ The case shows the job a word does in the sentence. Articles, pronouns and posse
 
 ## **Rule: no article**
 
-With training, lessons, work and feelings like hunger, there is no article:
+With **training, lessons, work and feelings** like hunger, there is no article:
 
 •    Ich habe Hunger.
 
@@ -67,7 +67,7 @@ With training, lessons, work and feelings like hunger, there is no article:
 
 •    Sie hat Deutschunterricht. (She has German class.)
 
-# **3\. Pronouns**
+# **Pronouns**
 
 •	Personal pronoun: replaces a noun (person, place, animal, thing) so you don’t repeat it.
 
@@ -92,7 +92,7 @@ With training, lessons, work and feelings like hunger, there is no article:
 | 3rd | **sie** *they* | **sie** *them* | **ihnen** *(to) them* | **sich** *themselves* | **sich** *(to) themselves* | **ihr** *their* | they – people or things |
 | formal | **Sie** *you* | **Sie** *you* | **Ihnen** *(to) you* | **sich** *yourself* | **sich** *(to) yourself* | **Ihr** *your* | you – formal, 1 or more people |
 
-## **Remember**
+**Remember**
 
 •	Reflexive \= normal pronoun for ich, du, wir, ihr. Only the 3rd person and formal Sie change to sich.
 
@@ -104,7 +104,7 @@ With training, lessons, work and feelings like hunger, there is no article:
 
 •	Sie / Ihnen / Ihr with a capital letter in the middle of a sentence \= formal “you / your”.
 
-## **Informal vs. formal “you”**
+###### *Informal vs. formal “you”*
 
 du \= one person you know well · ihr \= several people you know well · Sie \= polite/formal, for one or more people.
 
@@ -115,7 +115,7 @@ du \= one person you know well · ihr \= several people you know well · Sie \= 
 | **Dativ** | **dir** | **euch** | **Ihnen** |
 | **Possessive (base)** | **dein** | **euer** | **Ihr** |
 
-# **4\. Possessive articles (mein, dein, sein…)**
+# **Possessive articles (mein, dein, sein…)**
 
 Possessives take the same endings as ein / kein. Feminine and plural add \-e in Nom/Akk.
 
@@ -123,7 +123,7 @@ Possessives take the same endings as ein / kein. Feminine and plural add \-e in 
 
 •	euer drops its middle e when an ending is added: euer → eure, euren, eurem…
 
-## **Which possessive? (Nominativ forms)**
+###### *Which possessive? (Nominativ forms)*
 
 | Person | English | Mask. *Nominativ* | Neut. *Nominativ* | Fem. *Nominativ* | Plural *Nominativ* | Hindi/Urdu hint |
 | :---- | :---- | :---: | :---: | :---: | :---: | :---- |
@@ -137,9 +137,7 @@ Possessives take the same endings as ein / kein. Feminine and plural add \-e in 
 | **sie** | their | **ihr** | **ihr** | **ihre** | **ihre** | unka |
 | **Sie** | your (formal) | **Ihr** | **Ihr** | **Ihre** | **Ihre** | aapka / aap logo ka |
 
- 
-
-## **Possessive articles – full tables**
+###### 
 
 |   | mein (my) |  |  |  |   | dein (your – informal) |  |  |  |
 | :---- | ----- | ----- | ----- | ----- | :---- | ----- | ----- | ----- | ----- |
@@ -169,7 +167,7 @@ Possessives take the same endings as ein / kein. Feminine and plural add \-e in 
 | **Dat** | **unserem** | **unserem** | **unserer** | **unseren** *\+ noun \-n* |   | **eurem** | **eurem** | **eurer** | **euren** *\+ noun \-n* |
 | **Gen** | **unseres** *\+ noun \-(e)s* | **unseres** *\+ noun \-(e)s* | **unserer** | **unserer** |   | **eures** *\+ noun \-(e)s* | **eures** *\+ noun \-(e)s* | **eurer** | **eurer** |
 
-# **5\. der-words: welch- and dies-**
+# **der-words: welch- and dies-**
 
 welch- and dies- copy the last letter of the definite article in every case.
 
@@ -183,7 +181,7 @@ welch- and dies- copy the last letter of the definite article in every case.
 
  
 
-# **6\. Relative pronouns (Relativpronomen)**
+# **Relative pronouns (Relativpronomen)**
 
 A relative pronoun starts a relative clause. It gives extra information about a noun (English: who / which / that / whose).
 
@@ -196,7 +194,7 @@ A relative pronoun starts a relative clause. It gives extra information about a 
 | **Dat** | **dem** | **dem** | **der** | **denen** *article: den* |
 | **Gen** | **dessen** *article: des* | **dessen** *article: des* | **deren** *article: der* | **deren** *article: der* |
 
-## **How to choose the right one**
+**How to choose the right one**
 
 •	Gender and number come from the noun it refers to (der Mann → masculine).
 
@@ -204,7 +202,7 @@ A relative pronoun starts a relative clause. It gives extra information about a 
 
 •	The relative clause is separated by a comma, and the verb goes to the end.
 
-## **Examples**
+**Examples**
 
 •    Der Mann, der dort steht, ist mein Lehrer.   (Nom – he stands)
 
@@ -216,7 +214,7 @@ A relative pronoun starts a relative clause. It gives extra information about a 
 
 •	Die Kinder, denen ich das Buch gebe, sind nett.   (Dat plural – I give to them)
 
-# **7\. Everything in Nominative**
+# **Everything in Nom/Akk**
 
 All the words that can stand in front of a noun in the Nominativ – one line per gender, like: er \= der / ein / mein / kein …
 
@@ -238,7 +236,7 @@ All the words that can stand in front of a noun in the Nominativ – one line pe
 
  
 
-## Verb Conjugations (Verbkonjugationen)
+# **Verb Conjugations (Verbkonjugationen)**
 
 A verb is a word, which shows action or position or being. The original form of a verb is called the “infinitive form”. This infinitive form is conjugated according to the subject of the sentence and is called conjugated form. The conjugation depends upon the number and person. 
 
@@ -246,18 +244,17 @@ A verb is a word, which shows action or position or being. The original form of 
 
 ###### *Irregular*
 
-These 3 verbs are used in **60% of German sentences**. 
+These 3 verbs are used in **60% of German sentences**. "Sie" (formal you) always takes the plural form.
 
-|   | Sein Nom (be) | Haben Akk (have) | Werden Nom  (become) | Wissen Akk (know) | Tun Akk (do) |
+|   | sein*to be* \+ NOM | haben*to have* \+ AKK | werden*to become* \+ NOM | wissen*to know* \+ AKK | tun*to do* \+ AKK |
 | :---- | :---- | :---- | :---- | :---- | :---- |
-| **ich** | **bin** (I am) | hab**e** (I have) | werd**e** (I become) | w**eiß** (I know) | tu**e** (I do) |
-| **du** | **bist** (you are) | ha**st** (you have) | w**irst** (you become) | w**eißt** (you know) | tu**st** (you do) |
-| **er/sie/es**  | **ist** (he/she/it is) | ha**t** (he/she/it has) | w**ird** (he/she/it becomes) | w**eiß** (he/she/it knows) | tu**t** (he/she/it does) |
-| **wir** | s**ind** (we are) | hab**en** (we have) | werd**en** (we become) | wiss**en** (we know) | tu**n** (we do) |
-| **ihr** | sei**d** (you all are) | hab**t** (you all have) | werd**et** (you all become) | wiss**t** (you all know) | tu**t** (you all do) |
-| **sie/Sie** | s**ind** (they / you (formal) are) | hab**en** (they / you (formal) have) | werd**en** (they / you (formal) become) | wiss**en** (they / you (formal) know) | tu**n** (they / you (formal) do) |
-
-"Sie" (formal you) always takes the plural form.
+| **ich** | **bin** | hab**e** | werd**e** | **weiß** | tu**e** |
+| **du** | **bist** | **hast** | w**i**r**st** | **weißt** | tu**st** |
+| **er/sie/es** | **ist** | **hat** | w**i**rd | **weiß** | tu**t** |
+| **wir** | **sind** | hab**en** | werd**en** | wiss**en** | tu**n** |
+| **ihr** | **seid** | hab**t** | werd**et** | wiss**t** | tu**t** |
+| **sie/Sie** | **sind** | hab**en** | werd**en** | wiss**en** | tu**n** |
+| **Beispiel** | *Er ist ein guter Lehrer.* | *Ich habe einen Bruder.* | *Sie wird eine gute Ärztin.* | *Ich weiß die Antwort.* | *Sie tut ihre Arbeit.* |
 
 ###### *Regular verbs e – st – t – en – t – en  OR* Present tense conjugation
 
@@ -272,14 +269,14 @@ These 3 verbs are used in **60% of German sentences**.
 | **ihr** | komm**t** (you all come) | geh**t** (you all go) | spiel**t** (you all play) | wohn**t** (you all live) | sag**t** (you all say) | bekomm**t** (you all receive) | häng**t** (you all hang) |
 | **sie/Sie** | komm**en** (they / you (formal) come) | geh**en** (they / you (formal) go) | spiel**en** (they / you (formal) play) | wohn**en** (they / you (formal) live) | sag**en** (they / you (formal) say) | bekomm**en** (they / you (formal) receive) | häng**en** (they / you (formal) hang) |
 
-| noun | danken Dat (to thank) | Gehören Dat (to belong) | Leben nil  (live) /alive | brauchen (to need) Akk | Suchen Akk |
+|  | danken Dat (to thank) | Gehören Dat (to belong) | Leben nil  (live) /alive | brauchen (to need) Akk | Suchen Akk |
 | :---- | :---- | :---- | :---- | :---- | :---- |
 | ich (I) | dank**e** | gehör**e** | leb**e** (I live) | brauche | suche |
 | du (you, singular) | dank**st** | gehör**st** | leb**st** (you live) | brauchst | suchst |
-| er/sie/es (he/she/it) | dank**t** | gehör**t** | leb**t** (he / she / it lives) | braucht | sucht |
+| er/sie/es (he/she/it) | dank**t** | gehör**t** | leb**t** ( lives) | braucht | sucht |
 | wir (we) | dank**en** | gehör**en** | leb**en** (we live) | brauchen | suchen |
 | ihr (you, plural) | dank**t** | gehör**t** | leb**t** (you all live) | braucht | sucht |
-| sie/Sie (they/formal you) | dank**en** | gehör**en** | leb**en** (they / you (formal) live) | brauchen | suchen |
+| sie/Sie | danken | gehören | leben | brauchen | suchen |
 
 |   | Stellen Akk (place) | Entschuldigen Akk (excuse) ent-SHOOL-di-gen | Stehen nil (stand) | Bringen Dat+Akk (bring) | Mitbringen Dat+Akk (bring along) | Schreiben Dat+Akk (write) |
 | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
@@ -301,147 +298,159 @@ These 3 verbs are used in **60% of German sentences**.
 
 ######  *Regular (extra \-e- rule) e – est – et – en – et – en* 
 
-With du, er/es/sie and ihr, After removing –en from the verb, if the verb ends with   
+With **du, er/es/sie and ihr**, After removing –en put an extra –e. if the verb ends with   
 –d …finden  
-–t, ….arbeiten  
+–t, ….arbeiten, artwoten  
 \-chn….  
-\-ffn   
-put an extra –e.
+\-ffn 
 
-|   | Finden  Akk (find) | Arbeiten  nil (work) | Antworten  Dat (answer) |
+|   | finden*to find* \+ AKK | arbeiten*to work* nil | Antworten *to answer* \+ D | \-chn | \-ffn  | stattfinden *to take place* nil |
+| :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| **ich** | find**e** | arbeit**e** | antwort**e** |  |  | find**e** … statt |
+| **du** | find**est** | arbeit**est** | antwort**est** |  |  | find**est** … statt |
+| **er/sie/es** | find**et** | arbeit**et** | antwort**et** |  |  | find**et** *statt* |
+| **wir** | find**en** | arbeit**en** | antwort**en** |  |  | find**en** … statt |
+| **ihr** | find**et** | arbeit**et** | antwort**et** |  |  | find**et** … statt |
+| **sie/Sie** | find**en** | arbeit**en** | antwort**en** |  |  | find**en** *statt* |
+| **Beispiel** | *Ich finde den Schlüssel nicht.* | *Er arbeitet in Berlin.* | *Sie antwortet dem Lehrer.* |  |  | *Die Party findet am Samstag statt.* |
+
+###### *Regular (Only \-t Rule): e – t – t – en – t – en* 
+
+verbs, which end with –s, \-ss, \-β, \-z, after removing –en, they take only –t ending with **du**.
+
+|  | heißen *to be called* \+ NOM | sitzen *to sit* nil | fressen |
 | :---- | :---- | :---- | :---- |
-| **ich** | find**e** (I find) | arbeit**e** (I work) | antwort**e** (I answer) |
-| **du** | find**est** (you find) | arbeit**est** (you work) | antwort**est** (you answer) |
-| **er/sie/es**  | find**et** (he/she/it finds) | arbeit**et** (he/she/it works) | antwort**et** (he/she/it answers) |
-| **wir** | find**en** (we find) | arbeit**en** (we work) | antwort**en** (we answer) |
-| **ihr** | find**et** (you all find) | arbeit**et** (you all work) | antwort**et** (you all answer) |
-| **sie/Sie** | find**en** (they / you (formal) find) | arbeit**en** (they / you (formal) work) | antwort**en** (they / you (formal) answer) |
+| ich | heiß**e** | sitz**e** |  |
+| du | heiß**t** | sitz**t** |  |
+| er/sie/es  | heiß**t** | sitz**t** |  |
+| wir | heiß**en** | sitz**en** |  |
+| ihr | heiß**t** | sitz**t** |  |
+| sie/Sie | heiß**en** | sitz**en** |  |
+|  | *Er heißt Peter.* | *Du sitzt auf dem Stuhl.* |  |
 
-######  *Regular (Only \-t Rule): e – t – t – en – t – en* 
+###### *(e → i / ie) Stem-changing verbs e – st – t – en – t – en* 
 
-verbs, which end with –s, \-ss, \-β, \-z, after removing –en, they take only –t ending with du.
-
-| Pronoun | Sitzen nil (to sit) | Heißen Nom (to be called) | Essen Akk (to eat) | Lesen Akk (to read) |
-| :---- | :---- | :---- | :---- | :---- |
-| ich | sitz**e** I sit | heiß**e** I am called | ess**e** I eat | les**e** I read |
-| du | sitz**t** you sit | heiß**t** you are called | iss**t** you eat | lies**t** you read |
-| er/sie/es  | sitz**t** he/she/it sits | heiß**t** he/she/it is called | iss**t** he/she/it eats | lies**t** he/she/it reads |
-| wir | sitz**en** we sit | heiß**en** we are called | ess**en** we eat | les**en** we read |
-| ihr | sitz**t** you all sit | heiß**t** you all are called | ess**t** you all eat | les**t** you all read |
-| sie/Sie | sitz**en** they/you (formal) sit | heiß**en** they/you (formal) are called | ess**en** they/you (formal) eat | les**en** they/you (formal) read |
-
-######  *(e → i / ie) Stem-changing verbs e – st – t – en – t – en* 
-
-|   | Helfen Dat (help) | Geben Dat+Akk (give) | Sprechen Akk (speak) | Werfen Akk (throw) | Essen Akk (eat) | Lesen Akk (read) |
-| :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| **ich** | helf**e** (I help) | geb**e** (I give) | sprech**e** (I speak) | werf**e** (I throw) | ess**e** (I eat) | les**e** (I read) |
-| **du** | h**ilfst** (you help) | g**ibst** (you give) | spr**ichst** (you speak) | w**irfst** (you throw) | **isst** (you eat) | l**iest** (you read) |
-| **er/sie/es**  | h**ilft** (he/she/it helps) | g**ibt** (he/she/it gives) | spr**icht** (he/she/it speaks) | w**irft** (he/she/it throws) | **isst** (he/she/it eats) | l**iest** (he/she/it reads) |
-| **wir** | helf**en** (we help) | geb**en** (we give) | sprech**en** (we speak) | werf**en** (we throw) | ess**en** (we eat) | les**en** (we read) |
-| **ihr** | helf**t** (you all help) | geb**t** (you all give) | sprech**t** (you all speak) | werf**t** (you all throw) | ess**t** (you all eat) | les**t** (you all read) |
-| **sie/Sie** | helf**en** (they / you (formal) help) | geb**en** (they / you (formal) give) | sprech**en** (they / you (formal) speak) | werf**en** (they / you (formal) throw) | ess**en** (they / you (formal) eat) | les**en** (they / you (formal) read) |
-
-|   | Nehmen Akk (take) | Mitnehmen Akk (take along) | Vergessen Akk (forget) | Brechen Akk (break) | Sehen Akk (see) | Aussehen Nom (look / appear) |
-| :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| **ich** | nehm**e** (I take) | nehm**e** ... mit (I take along) | vergess**e** (I forget) | brech**e** (I break) | seh**e** (I see) | seh**e** ... aus (I look / appear) |
-| **du** | n**immst** (you take) | n**immst** ... mit (you take along) | verg**isst** (you forget) | br**ichst** (you break) | s**iehst** (you see) | s**iehst** ... aus (you look / appear) |
-| **er/sie/es**  | n**immt** (he/she/it takes) | n**immt** ... mit (he/she/it take alongs) | verg**isst** (he/she/it forgets) | br**icht** (he/she/it breaks) | s**ieht** (he/she/it sees) | s**ieht** ... aus (he/she/it look / appears) |
-| **wir** | nehm**en** (we take) | nehm**en** ... mit (we take along) | vergess**en** (we forget) | brech**en** (we break) | seh**en** (we see) | seh**en** ... aus (we look / appear) |
-| **ihr** | nehm**t** (you all take) | nehm**t** ... mit (you all take along) | vergess**t** (you all forget) | brech**t** (you all break) | seh**t** (you all see) | seh**t** ... aus (you all look / appear) |
-| **sie/Sie** | nehm**en** (they / you (formal) take) | nehm**en** ... mit (they / you (formal) take along) | vergess**en** (they / you (formal) forget) | brech**en** (they / you (formal) break) | seh**en** (they / you (formal) see) | seh**en** ... aus (they / you (formal) look / appear) |
+|   | empfehlen *to recommend* \+ D \+ AKK | essen *to eat* \+ AKK | geben *to give* \+ D \+ AKK | fernsehen *to watch TV* no object | helfen *to help* \+ D | nehmen *to take* \+ AKK | mitnehmen *to take along* \+ AKK |
+| :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| **ich** | empfehl**e** | ess**e** | geb**e** | seh**e** *fern* | helf**e** | nehm**e** | nehm**e** *mit* |
+| **du** | empf**ie**hl**st** | **i**ss**t** | g**i**b**st** | s**ie**h**st** *fern* | h**i**lf**st** | n**immst** | n**immst** *mit* |
+| **er/sie/es** | empf**ie**hl**t** | **i**ss**t** | g**i**b**t** | s**ie**h**t** *fern* | h**i**lf**t** | n**immt** | n**immt** *mit* |
+| **wir** | empfehl**en** | ess**en** | geb**en** | seh**en** *fern* | helf**en** | nehm**en** | nehm**en** *mit* |
+| **ihr** | empfehl**t** | ess**t** | geb**t** | seh**t** *fern* | helf**t** | nehm**t** | nehm**t** *mit* |
+| **sie/Sie** | empfehl**en** | ess**en** | geb**en** | seh**en** *fern* | helf**en** | nehm**en** | nehm**en** *mit* |
+| **Beispiel** | *Ich empfehle dir den Film.* | *Er isst einen Apfel.* | *Sie gibt dem Kind das Buch.* | *Er sieht abends fern.* | *Ich helfe meiner Mutter.* | *Er nimmt den Bus.* | *Nimmst du den Schirm mit?* |
 
  
 
-|   | Treffen Akk (meet) | Fressen Akk (eat (animals)) | Sterben nil (die) | Gelten nil (be valid) | Treten nil (step) | Eintreten nil (step in) |
+|   | sprechen *to speak* \+ AKK  | vergessen *to forget* \+ AKK | werden *to become* \+ NOM | lesen *to read* \+ AKK | sehen *to see* \+ AKK | aussehen *to look (appear)* nil |
 | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| **ich** | treff**e** (I meet) | fress**e** (I eat (animals)) | sterb**e** (I die) | gelt**e** (I am valid) | tret**e** (I step) | tret**e** ... ein (I step in) |
-| **du** | tr**iffst** (you meet) | fr**isst** (you eat (animals)) | st**irbst** (you die) | g**iltst** (you are valid) | tr**ittst** (you step) | tr**ittst** ... ein (you step in) |
-| **er/sie/es**  | tr**ifft** (he/she/it meets) | fr**isst** (he/she/it eat (animals)s) | st**irbt** (he/she/it dies) | g**ilt** (he/she/it is valid) | tr**itt** (he/she/it steps) | tr**itt** ... ein (he/she/it step ins) |
-| **wir** | treff**en** (we meet) | fress**en** (we eat (animals)) | sterb**en** (we die) | gelt**en** (we are valid) | tret**en** (we step) | tret**en** ... ein (we step in) |
-| **ihr** | treff**t** (you all meet) | fress**t** (you all eat (animals)) | sterb**t** (you all die) | gelt**et** (you all are valid) | tret**et** (you all step) | tret**et** ... ein (you all step in) |
-| **sie/Sie** | treff**en** (they / you (formal) meet) | fress**en** (they / you (formal) eat (animals)) | sterb**en** (they / you (formal) die) | gelt**en** (they / you (formal) are valid) | tret**en** (they / you (formal) step) | tret**en** ... ein (they / you (formal) step in) |
+| **ich** | sprech**e** | vergess**e** | werd**e** | les**e** | seh**e** | seh**e** *aus* |
+| **du** | spr**i**ch**st** | verg**i**ss**t** | w**i**r**st** | l**ie**s**t** | s**ie**h**st** | s**ie**h**st** *aus* |
+| **er/sie/es** | spr**i**ch**t** | verg**i**ss**t** | w**i**rd | l**ie**s**t** | s**ie**h**t** | s**ie**h**t** *aus* |
+| **wir** | sprech**en** | vergess**en** | werd**en** | les**en** | seh**en** | seh**en** *aus* |
+| **ihr** | sprech**t** | vergess**t** | werd**et** | les**t** | seh**t** | seh**t** *aus* |
+| **sie/Sie** | sprech**en** | vergess**en** | werd**en** | les**en** | seh**en** | seh**en** *aus* |
+| **Beispiel** | *Sie spricht Deutsch.* | *Er vergisst den Termin.* | *Er wird ein guter Arzt.* | *Sie liest den Roman.* | *Siehst du den Hund?* | *Du siehst müde aus.* |
 
  
+
+|   | fressen *to eat (animals)* \+ AKK | sterben *to die* nil | gelten *to be valid* nil | treten *to step* nil (AKK \= kick) | eintreten *to step in, enter* nil | stehlen *to steal* \+ AKK (+ D) |
+| :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| **ich** | fress**e** | sterb**e** | gelt**e** | tret**e** | tret**e** *ein* | stehl**e** |
+| **du** | fr**i**ss**t** | st**i**rb**st** | g**i**lt**st** | tr**ittst** | tr**ittst** *ein* | st**ie**hl**st** |
+| **er/sie/es** | fr**i**ss**t** | st**i**rb**t** | g**i**lt | tr**itt** | tr**itt** *ein* | st**ie**hl**t** |
+| **wir** | fress**en** | sterb**en** | gelt**en** | tret**en** | tret**en** *ein* | stehl**en** |
+| **ihr** | fress**t** | sterb**t** | gelt**et** | tret**et** | tret**et** *ein* | stehl**t** |
+| **sie/Sie** | fress**en** | sterb**en** | gelt**en** | tret**en** | tret**en** *ein* | stehl**en** |
+| **Beispiel** | *Der Hund frisst das Fleisch.* | *Die Blume stirbt.* | *Der Pass gilt noch.* | *Er tritt zur Seite.* | *Bitte treten Sie ein\!* | *Er stiehlt das Geld.* |
+
+ 
+
+**Watch out:**
+
+*  fressen: du frisst (stem already ends in ss, so only \-t).   
+* gelten: er gilt, no extra t.  
+*  treten/eintreten: the stem also doubles the t (du trittst, er tritt).
+
+
+|   | nachsehen *to check, look up* \+ AKK | brechen *to break* \+ AKK | treffen *to meet* \+ AKK |  |
+| :---- | :---- | :---- | :---- | ----- |
+| **ich** | seh**e** *nach* | brech**e** | treff**e** |  |
+| **du** | s**ie**h**st** *nach* | br**i**ch**st** | tr**i**ff**st** |  |
+| **er/sie/es** | s**ie**h**t** *nach* | br**i**ch**t** | tr**i**ff**t** |  |
+| **wir** | seh**en** *nach* | brech**en** | treff**en** |  |
+| **ihr** | seh**t** *nach* | brech**t** | treff**t** |  |
+| **sie/Sie** | seh**en** *nach* | brech**en** | treff**en** |  |
+| **Beispiel** | *Er sieht das Wort nach.* | *Er bricht das Brot.* | *Sie trifft ihren Freund.* |  |
 
 ###### *(a → ä) Stem-changing verbs e – st – t – en – t – en* 
 
-|   | Fahren nil (drive / travel) | Laufen nil (run) | Fallen nil (fall) | Schlafen nil (sleep) | Schlagen Akk (hit) | Abfahren nil (depart) |
+|   | fallen *to fall* nil | schlagen *to hit* \+ AKK | halten *to hold* \+ AKK | fangen *to catch* \+ AKK | anfangen *to begin* \+ AKK (optional) |
+| :---- | :---- | :---- | :---- | :---- | :---- |
+| **ich** | fall**e** | schlag**e** | halt**e** | fang**e** | fang**e** *an* |
+| **du** | f**ä**ll**st** | schl**ä**g**st** | h**ä**lt**st** | f**ä**ng**st** | f**ä**ng**st** *an* |
+| **er/sie/es** | f**ä**ll**t** | schl**ä**g**t** | h**ä**lt | f**ä**ng**t** | f**ä**ng**t** *an* |
+| **wir** | fall**en** | schlag**en** | halt**en** | fang**en** | fang**en** *an* |
+| **ihr** | fall**t** | schlag**t** | halt**et** | fang**t** | fang**t** *an* |
+| **sie/Sie** | fall**en** | schlag**en** | halt**en** | fang**en** | fang**en** *an* |
+| **Beispiel** | *Das Glas fällt auf den Boden.* | *Er schlägt den Ball.* | *Sie hält das Baby.* | *Die Katze fängt eine Maus.* | *Der Kurs fängt um 9 an.* |
+
+**halten**: er hält, no extra t because the stem already ends in t.
+
+|   | laden *to load, charge* \+ AKK | abfahren *to depart* no object | einladen *to invite* \+ AKK | einschlafen *to fall asleep* no object | fahren *to drive / go* no object (AKK: ein Auto fahren) | gefallen *to please / be liked* \+ D |
 | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| **ich** | fahr**e** (I drive / travel) | lauf**e** (I run) | fall**e** (I fall) | schlaf**e** (I sleep) | schlag**e** (I hit) | fahr**e** ... ab (I depart) |
-| **du** | f**ährst** (you drive / travel) | l**äufst** (you run) | f**ällst** (you fall) | schl**äfst** (you sleep) | schl**ägst** (you hit) | f**ährst** ... ab (you depart) |
-| **er/sie/es**  | f**ährt** (he/she/it drive / travels) | l**äuft** (he/she/it runs) | f**ällt** (he/she/it falls) | schl**äft** (he/she/it sleeps) | schl**ägt** (he/she/it hits) | f**ährt** ... ab (he/she/it departs) |
-| **wir** | fahr**en** (we drive / travel) | lauf**en** (we run) | fall**en** (we fall) | schlaf**en** (we sleep) | schlag**en** (we hit) | fahr**en** ... ab (we depart) |
-| **ihr** | fahr**t** (you all drive / travel) | lauf**t** (you all run) | fall**t** (you all fall) | schlaf**t** (you all sleep) | schlag**t** (you all hit) | fahr**t** ... ab (you all depart) |
-| **sie/Sie** | fahr**en** (they / you (formal) drive / travel) | lauf**en** (they / you (formal) run) | fall**en** (they / you (formal) fall) | schlaf**en** (they / you (formal) sleep) | schlag**en** (they / you (formal) hit) | fahr**en** ... ab (they / you (formal) depart) |
+| **ich** | lad**e** | fahr**e** *ab* | lad**e** *ein* | schlaf**e** *ein* | fahr**e** | gefall**e** |
+| **du** | l**ä**d**st** | f**ä**hr**st** *ab* | l**ä**d**st** *ein* | schl**ä**f**st** *ein* | f**ä**hr**st** | gef**ä**ll**st** |
+| **er/sie/es** | l**ä**d**t** | f**ä**hr**t** *ab* | l**ä**d**t** *ein* | schl**ä**f**t** *ein* | f**ä**hr**t** | gef**ä**ll**t** |
+| **wir** | lad**en** | fahr**en** *ab* | lad**en** *ein* | schlaf**en** *ein* | fahr**en** | gefall**en** |
+| **ihr** | lad**et** | fahr**t** *ab* | lad**et** *ein* | schlaf**t** *ein* | fahr**t** | gefall**t** |
+| **sie/Sie** | lad**en** | fahr**en** *ab* | lad**en** *ein* | schlaf**en** *ein* | fahr**en** | gefall**en** |
+| **Beispiel** | *Er lädt das Handy.* | *Der Zug fährt um 8 Uhr ab.* | *Ich lade meinen Freund ein.* | *Das Baby schläft ein.* | *Er fährt nach Berlin.* | *Das Kleid gefällt mir.* |
 
- 
+laden: ihr ladet (extra e because the stem ends in d).
 
-|   | Waschen Akk (wash) | Tragen Akk (carry) | Halten Akk (hold) | Fangen Akk (catch) | Anfangen Akk (begin) |
-| :---- | :---- | :---- | :---- | :---- | :---- |
-| **ich** | wasch**e** (I wash) | trag**e** (I carry) | halt**e** (I hold) | fang**e** (I catch) | fang**e** ... an (I begin) |
-| **du** | w**äschst** (you wash) | tr**ägst** (you carry) | h**ältst** (you hold) | f**ängst** (you catch) | f**ängst** ... an (you begin) |
-| **er/sie/es**  | w**äscht** (he/she/it washes) | tr**ägt** (he/she/it carrys) | h**ält** (he/she/it holds) | f**ängt** (he/she/it catches) | f**ängt** ... an (he/she/it begins) |
-| **wir** | wasch**en** (we wash) | trag**en** (we carry) | halt**en** (we hold) | fang**en** (we catch) | fang**en** ... an (we begin) |
-| **ihr** | wasch**t** (you all wash) | trag**t** (you all carry) | halt**et** (you all hold) | fang**t** (you all catch) | fang**t** ... an (you all begin) |
-| **sie/Sie** | wasch**en** (they / you (formal) wash) | trag**en** (they / you (formal) carry) | halt**en** (they / you (formal) hold) | fang**en** (they / you (formal) catch) | fang**en** ... an (they / you (formal) begin) |
-
-###### 
-
-|   | Sprechen Akk (speak) | Essen Akk (eat) | Geben Dat+Akk (give) | Nehmen Akk (take) | Treffen Akk (meet) |
-| :---- | :---- | :---- | :---- | :---- | :---- |
-| **ich** | sprech**e** (I speak) | ess**e** (I eat) | geb**e** (I give) | nehm**e** (I take) | treff**e** (I meet) |
-| **du** | sprich**st** (you speak) | iss**t** (you eat) | gib**st** (you give) | nimm**st** (you take) | triff**st** (you meet) |
-| **er/sie/es**  | sprich**t** (he/she/it speak) | iss**t** (he/she/it eat) | gib**t** (he/she/it give) | nimm**t** (he/she/it take) | triff**t** (he/she/it meet) |
-| **wir** | sprech**en** (we speak) | ess**en** (we eat) | geb**en** (we give) | nehm**en** (we take) | treff**en** (we meet) |
-| **ihr** | sprech**t** (you all speak) | ess**t** (you all eat) | geb**t** (you all give) | nehm**t** (you all take) | treff**t** (you all meet) |
-| **sie/Sie** | sprech**en** (they / you (formal) speak) | ess**en** (they / you (formal) eat) | geb**en** (they / you (formal) give) | nehm**en** (they / you (formal) take) | treff**en** (they / you (formal) meet) |
-
-
-|   | Sehen Akk (see) | Lesen Akk (read) | Empfehlen Dat+Akk (recommend) | Stehlen Dat+Akk (steal) |
+|   | laufen *to run / walk* no object | schlafen *to sleep* no object | tragen *to carry / wear* \+ AKK | waschen *to wash* \+ AKK |
 | :---- | :---- | :---- | :---- | :---- |
-| **ich** | seh**e** (I see) | les**e** (I read) | empfehl**e** (I recommend) | stehl**e** (I steal) |
-| **du** | sieh**st** (you see) | lies**t** (you read) | empfiehl**st** (you recommend) | stiehl**st** (you steal) |
-| **er/sie/es**  | sieh**t** (he/she/it see) | lies**t** (he/she/it read) | empfiehl**t** (he/she/it recommend) | stiehl**t** (he/she/it steal) |
-| **wir** | seh**en** (we see) | les**en** (we read) | empfehl**en** (we recommend) | stehl**en** (we steal) |
-| **ihr** | seh**t** (you all see) | les**t** (you all read) | empfehl**t** (you all recommend) | stehl**t** (you all steal) |
-| **sie/Sie** | seh**en** (they / you (formal) see) | les**en** (they / you (formal) read) | empfehl**en** (they / you (formal) recommend) | stehl**en** (they / you (formal) steal) |
-
-|   | Laden Akk (load) | Einladen Akk (invite) | Gefallen Dat(to please / to be liked) |
-| :---- | :---- | :---- | :---- |
-| **ich** | lad**e** (I load) | lad**e** ... ein (I invite) | gefall**e** |
-| **du** | l**ädst** (you load) | l**ädst** ... ein (you invite) | gef**ä**ll**st** |
-| **er/sie/es**  | l**ädt** (he/she/it loads) | l**ädt** ... ein (he/she/it invites) | gef**ä**ll**t** |
-| **wir** | lad**en** (we load) | lad**en** ... ein (we invite) | gefall**en** |
-| **ihr** | lad**et** (you all load) | lad**et** ... ein (you all invite) | gefall**t** |
-| **sie/Sie** | lad**en** (they / you (formal) load) | lad**en** ... ein (they / you (formal) invite) | gefall**en** |
+| **ich** | lauf**e** | schlaf**e** | trag**e** | wasch**e** |
+| **du** | l**äu**f**st** | schl**ä**f**st** | tr**ä**g**st** | w**ä**sch**st** |
+| **er/sie/es** | l**äu**f**t** | schl**ä**f**t** | tr**ä**g**t** | w**ä**sch**t** |
+| **wir** | lauf**en** | schlaf**en** | trag**en** | wasch**en** |
+| **ihr** | lauf**t** | schlaf**t** | trag**t** | wasch**t** |
+| **sie/Sie** | lauf**en** | schlaf**en** | trag**en** | wasch**en** |
+| **Beispiel** | *Sie läuft jeden Morgen.* | *Er schläft lange.* | *Sie trägt einen Mantel.* | *Er wäscht das Auto.* |
 
 ###### *Modal verbs*
 
-comes at 2nd place in conjugated form and the main verb goes at the end in its infinitive form, 
+Ø – st – Ø – en – t – en  
+Exception: möchten: e – est – e – en – et –  er möchte ends in \-e, not \-t.
 
-Ø – st – Ø – en – t – en                                  Exception: möchten: e – est – e – en – et – en
-
-|   | Wollen Modal (want wish , desire) | Sollen Modal (should) | Können Modal (can) | Dürfen Modal (may / be allowed) | Müssen Modal (must, have to) | Mögen Akk (like) | Möchten Akk (polite) (would like) |
+|   | wollen *to want* Modal | sollen *should* Modal | können *can* Modal | dürfen *may, be allowed* Modal | müssen *must, have to* Modal | mögen *to like* \+ AKK | möchten *would like* \+ AKK |
 | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| **ich** | w**ill** (I want) | soll (I should) | k**ann** (I can) | d**arf** (I may / be allowed) | m**uss** (I must) | m**ag** (I like) | möcht**e** (I would like) |
-| **du** | w**illst** (you want) | soll**st** (you should) | k**annst** (you can) | d**arfst** (you may / be allowed) | m**usst** (you must) | m**agst** (you like) | möcht**est** (you would like) |
-| **er/es/sie** | w**ill** (he/she/it wants) | soll (he/she/it should) | k**ann** (he/she/it can) | d**arf** (he/she/it may) |   (he/she/it must) | m**ag** (he/she/it likes) | möcht**e** (he/she/it would like) |
-| **wir** | woll**en** (we want) | soll**en** (we should) | könn**en** (we can) | dürf**en** (we may / be allowed) | müss**en** (we must) | mög**en** (we like) | möcht**en** (we would like) |
-| **ihr** | woll**t** (you all want) | soll**t** (you all should) | könn**t** (you all can) | dürf**t** (you all may / be allowed) | müss**t** (you all must) | mög**t** (you all like) | möcht**et** (you all would like) |
-| **sie/Sie** | woll**en** (they / you (formal) want) | soll**en** (they / you (formal) should) | könn**en** (they / you (formal) can) | dürf**en** (they / you (formal) may / be allowed) | müss**en** (they / you (formal) must) | mög**en** (they / you (formal) like) | möcht**en** (they / you (formal) would like) |
+| **ich** | **will** | **soll** | **kann** | **darf** | **muss** | **mag** | **möchte** |
+| **du** | **willst** | soll**st** | **kannst** | **darfst** | **musst** | **magst** | **möchtest** |
+| **er/sie/es** | **will** | **soll** | **kann** | **darf** | **muss** | **mag** | **möchte** |
+| **wir** | woll**en** | soll**en** | könn**en** | dürf**en** | müss**en** | mög**en** | möcht**en** |
+| **ihr** | woll**t** | soll**t** | könn**t** | dürf**t** | müss**t** | mög**t** | möcht**et** |
+| **sie/Sie** | woll**en** | soll**en** | könn**en** | dürf**en** | müss**en** | mög**en** | möcht**en** |
+| **Beispiel** | *Ich will Deutsch lernen.* | *Du sollst mehr schlafen.* | *Er kann gut schwimmen.* | *Hier darf man nicht rauchen.* | *Ich muss jetzt gehen.* | *Ich mag den Winter.* | *Ich möchte einen Kaffee.* |
 
-###### *trennbare Verben (separable verbs)*
+**Watch out:** 
 
-|  | mit\|machen (to take part) nil | nach\|sehen ⚠️ (to check, look up) Akk | statt\|finden (to take place) nil | zusammen\|gehören (to belong together) nil |
-| ----- | ----- | ----- | ----- | ----- |
-| **ich** | mache … mit | sehe … nach | finde … statt | gehöre … zusammen |
-| **du** | machst … mit | siehst … nach | findest … statt | gehörst … zusammen |
-| **er/sie/es** | macht … mit | sieht … nach | findet … statt | gehört … zusammen |
-| **wir** | machen … mit | sehen … nach | finden … statt | gehören … zusammen |
-| **ihr** | macht … mit | seht … nach | findet … statt | gehört … zusammen |
-| **sie/Sie** | machen … mit | sehen … nach | finden … statt | gehören … zusammen |
+* ich and er/sie/es look the same and have no ending (ich kann, er kann).   
+*  The second verb goes to the end as an infinitive: Ich kann gut schwimmen. 
 
-**⚠️ *nach\|sehen* changes its vowel from e to ie in the du and er/sie/es forms (*siehst*, *sieht*).**
+     
+trennbare Verben (separable verbs)
+
+|   | mitmachen *to take part* nil | zusammengehören *to belong together* nil |
+| :---- | :---- | :---- |
+| **ich** | mach**e** *mit* | gehör**e** *zusammen* |
+| **du** | mach**st** *mit* | gehör**st** *zusammen* |
+| **er/sie/es** | mach**t** *mit* | gehör**t** *zusammen* |
+| **wir** | mach**en** *mit* | gehör**en** *zusammen* |
+| **ihr** | mach**t** *mit* | gehör**t** *zusammen* |
+| **sie/Sie** | mach**en** *mit* | gehör**en** *zusammen* |
+| **Beispiel** | *Machst du beim Kurs mit?* | *Die Schuhe gehören zusammen.* |
 
 ###### *replacing nouns with personal pronouns (Personalpronomen).* 
 
