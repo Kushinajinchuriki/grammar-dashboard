@@ -5,8 +5,6 @@
 
 # **four cases**
 
-The case shows the job a word does in the sentence. Articles, pronouns and possessives all change with the case.
-
 | Case | Job in the sentence | Question |  |
 | :---- | :---- | :---- | :---- |
 | **Nom** subject (who or what does the action. ) |  | Wer? Was? |  |
@@ -318,7 +316,7 @@ With **du, er/es/sie and ihr**, After removing –en put an extra –e. if the v
 
 verbs, which end with –s, \-ss, \-β, \-z, after removing –en, they take only –t ending with **du**.
 
-|  | heißen *to be called* \+ NOM | sitzen *to sit* nil | fressen |
+|  | heißen *to be called* \+ NOM | sitzen *to sit* nil | fressen,s |
 | :---- | :---- | :---- | :---- |
 | ich | heiß**e** | sitz**e** |  |
 | du | heiß**t** | sitz**t** |  |
@@ -330,39 +328,39 @@ verbs, which end with –s, \-ss, \-β, \-z, after removing –en, they take onl
 
 ###### *(e → i / ie) Stem-changing verbs e – st – t – en – t – en* 
 
-|   | empfehlen *to recommend* \+ D \+ AKK | essen *to eat* \+ AKK | geben *to give* \+ D \+ AKK | fernsehen *to watch TV* no object | helfen *to help* \+ D | nehmen *to take* \+ AKK | mitnehmen *to take along* \+ AKK |
-| :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| **ich** | empfehl**e** | ess**e** | geb**e** | seh**e** *fern* | helf**e** | nehm**e** | nehm**e** *mit* |
-| **du** | empf**ie**hl**st** | **i**ss**t** | g**i**b**st** | s**ie**h**st** *fern* | h**i**lf**st** | n**immst** | n**immst** *mit* |
-| **er/sie/es** | empf**ie**hl**t** | **i**ss**t** | g**i**b**t** | s**ie**h**t** *fern* | h**i**lf**t** | n**immt** | n**immt** *mit* |
-| **wir** | empfehl**en** | ess**en** | geb**en** | seh**en** *fern* | helf**en** | nehm**en** | nehm**en** *mit* |
-| **ihr** | empfehl**t** | ess**t** | geb**t** | seh**t** *fern* | helf**t** | nehm**t** | nehm**t** *mit* |
-| **sie/Sie** | empfehl**en** | ess**en** | geb**en** | seh**en** *fern* | helf**en** | nehm**en** | nehm**en** *mit* |
-| **Beispiel** | *Ich empfehle dir den Film.* | *Er isst einen Apfel.* | *Sie gibt dem Kind das Buch.* | *Er sieht abends fern.* | *Ich helfe meiner Mutter.* | *Er nimmt den Bus.* | *Nimmst du den Schirm mit?* |
+|   | geben *to give* \+ D \+ AKK | helfen *to help* \+ D | sprechen *to speak* \+ AKK  | vergessen *to forget* \+ AKK | werden *to become* \+ NOM | essen *to eat* \+ AKK | fressen *to eat (animals)* \+ AKK | sterben *to die* nil | gelten *to be valid* nil | brechen *to break* \+ AKK | treffen *to meet* \+ AKK |
+| :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| **ich** | geb**e** | helf**e** | sprech**e** | vergess**e** | werd**e** | ess**e** | fress**e** | sterb**e** | gelt**e** | brech**e** | treff**e** |
+| **du** | g**i**b**st** | h**i**lf**st** | spr**i**ch**st** | verg**i**ss**t** | w**i**r**st** | **i**ss**t** | fr**i**ss**t** | st**i**rb**st** | g**i**lt**st** | br**i**ch**st** | tr**i**ff**st** |
+| **er/sie/es** | g**i**b**t** | h**i**lf**t** | spr**i**ch**t** | verg**i**ss**t** | w**i**rd | **i**ss**t** | fr**i**ss**t** | st**i**rb**t** | g**i**lt | br**i**ch**t** | tr**i**ff**t** |
+| **wir** | geb**en** | helf**en** | sprech**en** | vergess**en** | werd**en** | ess**en** | fress**en** | sterb**en** | gelt**en** | brech**en** | treff**en** |
+| **ihr** | geb**t** | helf**t** | sprech**t** | vergess**t** | werd**et** | ess**t** | fress**t** | sterb**t** | gelt**et** | brech**t** | treff**t** |
+| **sie/Sie** | geb**en** | helf**en** | sprech**en** | vergess**en** | werd**en** | ess**en** | fress**en** | sterb**en** | gelt**en** | brech**en** | treff**en** |
+| **Beispiel** | *Sie gibt dem Kind das Buch.* | *Ich helfe meiner Mutter.* | *Sie spricht Deutsch.* | *Er vergisst den Termin.* | *Er wird ein guter Arzt.* | *Er isst einen Apfel.* | *Der Hund frisst das Fleisch.* | *Die Blume stirbt.* | *Der Pass gilt noch.* | *Er bricht das Brot.* | *Sie trifft ihren Freund.* |
 
  
 
-|   | sprechen *to speak* \+ AKK  | vergessen *to forget* \+ AKK | werden *to become* \+ NOM | lesen *to read* \+ AKK | sehen *to see* \+ AKK | aussehen *to look (appear)* nil |
-| :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| **ich** | sprech**e** | vergess**e** | werd**e** | les**e** | seh**e** | seh**e** *aus* |
-| **du** | spr**i**ch**st** | verg**i**ss**t** | w**i**r**st** | l**ie**s**t** | s**ie**h**st** | s**ie**h**st** *aus* |
-| **er/sie/es** | spr**i**ch**t** | verg**i**ss**t** | w**i**rd | l**ie**s**t** | s**ie**h**t** | s**ie**h**t** *aus* |
-| **wir** | sprech**en** | vergess**en** | werd**en** | les**en** | seh**en** | seh**en** *aus* |
-| **ihr** | sprech**t** | vergess**t** | werd**et** | les**t** | seh**t** | seh**t** *aus* |
-| **sie/Sie** | sprech**en** | vergess**en** | werd**en** | les**en** | seh**en** | seh**en** *aus* |
-| **Beispiel** | *Sie spricht Deutsch.* | *Er vergisst den Termin.* | *Er wird ein guter Arzt.* | *Sie liest den Roman.* | *Siehst du den Hund?* | *Du siehst müde aus.* |
+|   | empfehlen *recommend* \+ D \+ AKK | lesen *to read* \+ AKK | fernsehen *to watch TV* no  | sehen *to see* \+ AKK | aussehen *to look (appear)* nil | nachsehen *to check, look up* \+ AKK | stehlen *to steal* \+ AKK (+ D) | werfen |
+| :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| **ich** | empfehl**e** | les**e** | seh**e** *fern* | seh**e** | seh**e** *aus* | seh**e** *nach* | stehl**e** |  |
+| **du** | empf**ie**hl**st** | l**ie**s**t** | s**ie**h**st** *fern* | s**ie**h**st** | s**ie**h**st** *aus* | s**ie**h**st** *nach* | st**ie**hl**st** |  |
+| **er/sie/es** | empf**ie**hl**t** | l**ie**s**t** | s**ie**h**t** *fern* | s**ie**h**t** | s**ie**h**t** *aus* | s**ie**h**t** *nach* | st**ie**hl**t** |  |
+| **wir** | empfehl**en** | les**en** | seh**en** *fern* | seh**en** | seh**en** *aus* | seh**en** *nach* | stehl**en** |  |
+| **ihr** | empfehl**t** | les**t** | seh**t** *fern* | seh**t** | seh**t** *aus* | seh**t** *nach* | stehl**t** |  |
+| **sie/Sie** | empfehl**en** | les**en** | seh**en** *fern* | seh**en** | seh**en** *aus* | seh**en** *nach* | stehl**en** |  |
+| **Beispiel** | *Ich empfehle dir den Film.* | *Sie liest den Roman.* | *Er sieht abends fern.* | *Siehst du den Hund?* | *Du siehst müde aus.* | *Er sieht das Wort nach.* | *Er stiehlt das Geld.* |  |
 
  
 
-|   | fressen *to eat (animals)* \+ AKK | sterben *to die* nil | gelten *to be valid* nil | treten *to step* nil (AKK \= kick) | eintreten *to step in, enter* nil | stehlen *to steal* \+ AKK (+ D) |
-| :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| **ich** | fress**e** | sterb**e** | gelt**e** | tret**e** | tret**e** *ein* | stehl**e** |
-| **du** | fr**i**ss**t** | st**i**rb**st** | g**i**lt**st** | tr**ittst** | tr**ittst** *ein* | st**ie**hl**st** |
-| **er/sie/es** | fr**i**ss**t** | st**i**rb**t** | g**i**lt | tr**itt** | tr**itt** *ein* | st**ie**hl**t** |
-| **wir** | fress**en** | sterb**en** | gelt**en** | tret**en** | tret**en** *ein* | stehl**en** |
-| **ihr** | fress**t** | sterb**t** | gelt**et** | tret**et** | tret**et** *ein* | stehl**t** |
-| **sie/Sie** | fress**en** | sterb**en** | gelt**en** | tret**en** | tret**en** *ein* | stehl**en** |
-| **Beispiel** | *Der Hund frisst das Fleisch.* | *Die Blume stirbt.* | *Der Pass gilt noch.* | *Er tritt zur Seite.* | *Bitte treten Sie ein\!* | *Er stiehlt das Geld.* |
+|   | nehmen *to take* \+ AKK | mitnehmen *to take along* \+ AKK | treten *to step* nil (AKK \= kick) | eintreten *to step in, enter* nil |
+| :---- | :---- | :---- | :---- | :---- |
+| **ich** | nehm**e** | nehm**e** *mit* | tret**e** | tret**e** *ein* |
+| **du** | n**immst** | n**immst** *mit* | tr**ittst** | tr**ittst** *ein* |
+| **er/sie/es** | n**immt** | n**immt** *mit* | tr**itt** | tr**itt** *ein* |
+| **wir** | nehm**en** | nehm**en** *mit* | tret**en** | tret**en** *ein* |
+| **ihr** | nehm**t** | nehm**t** *mit* | tret**et** | tret**et** *ein* |
+| **sie/Sie** | nehm**en** | nehm**en** *mit* | tret**en** | tret**en** *ein* |
+| **Beispiel** | *Er nimmt den Bus.* | *Nimmst du den Schirm mit?* | *Er tritt zur Seite.* | *Bitte treten Sie ein\!* |
 
  
 
@@ -372,52 +370,31 @@ verbs, which end with –s, \-ss, \-β, \-z, after removing –en, they take onl
 * gelten: er gilt, no extra t.  
 *  treten/eintreten: the stem also doubles the t (du trittst, er tritt).
 
-
-|   | nachsehen *to check, look up* \+ AKK | brechen *to break* \+ AKK | treffen *to meet* \+ AKK |  |
-| :---- | :---- | :---- | :---- | ----- |
-| **ich** | seh**e** *nach* | brech**e** | treff**e** |  |
-| **du** | s**ie**h**st** *nach* | br**i**ch**st** | tr**i**ff**st** |  |
-| **er/sie/es** | s**ie**h**t** *nach* | br**i**ch**t** | tr**i**ff**t** |  |
-| **wir** | seh**en** *nach* | brech**en** | treff**en** |  |
-| **ihr** | seh**t** *nach* | brech**t** | treff**t** |  |
-| **sie/Sie** | seh**en** *nach* | brech**en** | treff**en** |  |
-| **Beispiel** | *Er sieht das Wort nach.* | *Er bricht das Brot.* | *Sie trifft ihren Freund.* |  |
-
 ###### *(a → ä) Stem-changing verbs e – st – t – en – t – en* 
 
-|   | fallen *to fall* nil | schlagen *to hit* \+ AKK | halten *to hold* \+ AKK | fangen *to catch* \+ AKK | anfangen *to begin* \+ AKK (optional) |
-| :---- | :---- | :---- | :---- | :---- | :---- |
-| **ich** | fall**e** | schlag**e** | halt**e** | fang**e** | fang**e** *an* |
-| **du** | f**ä**ll**st** | schl**ä**g**st** | h**ä**lt**st** | f**ä**ng**st** | f**ä**ng**st** *an* |
-| **er/sie/es** | f**ä**ll**t** | schl**ä**g**t** | h**ä**lt | f**ä**ng**t** | f**ä**ng**t** *an* |
-| **wir** | fall**en** | schlag**en** | halt**en** | fang**en** | fang**en** *an* |
-| **ihr** | fall**t** | schlag**t** | halt**et** | fang**t** | fang**t** *an* |
-| **sie/Sie** | fall**en** | schlag**en** | halt**en** | fang**en** | fang**en** *an* |
-| **Beispiel** | *Das Glas fällt auf den Boden.* | *Er schlägt den Ball.* | *Sie hält das Baby.* | *Die Katze fängt eine Maus.* | *Der Kurs fängt um 9 an.* |
+|   | fallen *to fall* nil | schlagen *to hit* \+ AKK | halten *to hold* \+ AKK | fangen *to catch* \+ AKK | anfangen *to begin* \+ AKK | Laden *to load, charge* \+ AKK | einladen *to invite* \+ AKK | fahren *to drive / go* | abfahren *to depart* no object |
+| :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| **ich** | fall**e** | schlag**e** | halt**e** | fang**e** | fang**e** *an* | lad**e** | lad**e** *ein* | fahr**e** | fahr**e** *ab* |
+| **du** | f**ä**ll**st** | schl**ä**g**st** | h**ä**lt**st** | f**ä**ng**st** | f**ä**ng**st** *an* | l**ä**d**st** | l**ä**d**st** *ein* | f**ä**hr**st** | f**ä**hr**st** *ab* |
+| **er/sie/es** | f**ä**ll**t** | schl**ä**g**t** | h**ä**lt | f**ä**ng**t** | f**ä**ng**t** *an* | l**ä**d**t** | l**ä**d**t** *ein* | f**ä**hr**t** | f**ä**hr**t** *ab* |
+| **wir** | fall**en** | schlag**en** | halt**en** | fang**en** | fang**en** *an* | lad**en** | lad**en** *ein* | fahr**en** | fahr**en** *ab* |
+| **ihr** | fall**t** | schlag**t** | halt**et** | fang**t** | fang**t** *an* | lad**et** | lad**et** *ein* | fahr**t** | fahr**t** *ab* |
+| **sie/Sie** | fall**en** | schlag**en** | halt**en** | fang**en** | fang**en** *an* | lad**en** | lad**en** *ein* | fahr**en** | fahr**en** *ab* |
+| **Beispiel** | *Das Glas fällt auf den Boden.* | *Er schlägt den Ball.* | *Sie hält das Baby.* | *Die Katze fängt eine Maus.* | *Der Kurs fängt um 9 an.* | *Er lädt das Handy.* | *Ich lade meinen Freund ein.* | *Er fährt nach Berlin.* | *Der Zug fährt um 8 Uhr ab.* |
 
 **halten**: er hält, no extra t because the stem already ends in t.
 
-|   | laden *to load, charge* \+ AKK | abfahren *to depart* no object | einladen *to invite* \+ AKK | einschlafen *to fall asleep* no object | fahren *to drive / go* no object (AKK: ein Auto fahren) | gefallen *to please / be liked* \+ D |
-| :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| **ich** | lad**e** | fahr**e** *ab* | lad**e** *ein* | schlaf**e** *ein* | fahr**e** | gefall**e** |
-| **du** | l**ä**d**st** | f**ä**hr**st** *ab* | l**ä**d**st** *ein* | schl**ä**f**st** *ein* | f**ä**hr**st** | gef**ä**ll**st** |
-| **er/sie/es** | l**ä**d**t** | f**ä**hr**t** *ab* | l**ä**d**t** *ein* | schl**ä**f**t** *ein* | f**ä**hr**t** | gef**ä**ll**t** |
-| **wir** | lad**en** | fahr**en** *ab* | lad**en** *ein* | schlaf**en** *ein* | fahr**en** | gefall**en** |
-| **ihr** | lad**et** | fahr**t** *ab* | lad**et** *ein* | schlaf**t** *ein* | fahr**t** | gefall**t** |
-| **sie/Sie** | lad**en** | fahr**en** *ab* | lad**en** *ein* | schlaf**en** *ein* | fahr**en** | gefall**en** |
-| **Beispiel** | *Er lädt das Handy.* | *Der Zug fährt um 8 Uhr ab.* | *Ich lade meinen Freund ein.* | *Das Baby schläft ein.* | *Er fährt nach Berlin.* | *Das Kleid gefällt mir.* |
-
 laden: ihr ladet (extra e because the stem ends in d).
 
-|   | laufen *to run / walk* no object | schlafen *to sleep* no object | tragen *to carry / wear* \+ AKK | waschen *to wash* \+ AKK |
-| :---- | :---- | :---- | :---- | :---- |
-| **ich** | lauf**e** | schlaf**e** | trag**e** | wasch**e** |
-| **du** | l**äu**f**st** | schl**ä**f**st** | tr**ä**g**st** | w**ä**sch**st** |
-| **er/sie/es** | l**äu**f**t** | schl**ä**f**t** | tr**ä**g**t** | w**ä**sch**t** |
-| **wir** | lauf**en** | schlaf**en** | trag**en** | wasch**en** |
-| **ihr** | lauf**t** | schlaf**t** | trag**t** | wasch**t** |
-| **sie/Sie** | lauf**en** | schlaf**en** | trag**en** | wasch**en** |
-| **Beispiel** | *Sie läuft jeden Morgen.* | *Er schläft lange.* | *Sie trägt einen Mantel.* | *Er wäscht das Auto.* |
+|   | schlafen *to sleep* no object | einschlafen *to fall asleep* no object | laufen *to run / walk* no object |  | tragen *to carry / wear* \+ AKK | waschen *to wash* \+ AKK | gefallen *to please / be liked* \+ D |
+| :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| **ich** | schlaf**e** | schlaf**e** *ein* | lauf**e** |  | trag**e** | wasch**e** | gefall**e** |
+| **du** | schl**ä**f**st** | schl**ä**f**st** *ein* | l**äu**f**st** |  | tr**ä**g**st** | w**ä**sch**st** | gef**ä**ll**st** |
+| **er/sie/es** | schl**ä**f**t** | schl**ä**f**t** *ein* | l**äu**f**t** |  | tr**ä**g**t** | w**ä**sch**t** | gef**ä**ll**t** |
+| **wir** | schlaf**en** | schlaf**en** *ein* | lauf**en** |  | trag**en** | wasch**en** | gefall**en** |
+| **ihr** | schlaf**t** | schlaf**t** *ein* | lauf**t** |  | trag**t** | wasch**t** | gefall**t** |
+| **sie/Sie** | schlaf**en** | schlaf**en** *ein* | lauf**en** |  | trag**en** | wasch**en** | gefall**en** |
+| **Beispiel** | *Er schläft lange.* | *Das Baby schläft ein.* | *Sie läuft jeden Morgen.* |  | *Sie trägt einen Mantel.* | *Er wäscht das Auto.* | *Das Kleid gefällt mir.* |
 
 ###### *Modal verbs*
 
@@ -772,7 +749,7 @@ Tips
 
 •      **Trennbar (separable):** the stress is on the prefix and ge- goes in the middle: ab\|holen → hat abgeholt, auf\|stehen → ist aufgestanden, ein\|kaufen → hat eingekauft, kennen\|lernen → hat kennengelernt, zurück\|rufen → hat zurückgerufen.
 
-###### *6\. Travel and transport verbs (L10)*
+###### *Travel and transport verbs (L10)*
 
 | Verb | Präteritum (er/sie) | Perfekt | Example | English | Case | Notes |
 | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
@@ -1514,26 +1491,9 @@ Not a connector: **wegen** \+ noun \= because of (**wegen** des Regens). It is a
 
 ## [Satzbau — German Sentence Structure](https://docs.google.com/document/d/1yWSdXSoxXLOGzLLSSRFhSQGrG10XOp2edDBRp7RDvyk/edit?tab=t.0#heading=h.y7qqglfplvx)
 
-**Subject \= who?**	
-
-**Verb (action, conj from) \= the action**	
-
-**Object \= what? / whom?**  
-
-**Negation \= not / no**	
-
-**End \= 2nd Verb (action, conj from) part**   
-
-**Extra \= when? where? how?**
-
 *  **conjugated Verb (action,**is always in position 2\.  
 * yes/no questions and commands put in position 1\.  
 * A second Verb (action, conj from) part always **end**
-
-Nominative: 1st case  
-Genitive: 2nd case  
-Dativ: 3rd case  
-Akkusative: 4th case
 
 | *Basic sentences* |  |
 | :---- | :---- |
