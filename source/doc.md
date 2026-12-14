@@ -401,7 +401,7 @@ laden: ihr ladet (extra e because the stem ends in d).
 Ø – st – Ø – en – t – en  
 Exception: möchten: e – est – e – en – et –  er möchte ends in \-e, not \-t.
 
-|   | wollen *to want* Modal | sollen *should* Modal | können *can* Modal | dürfen *may, be allowed* Modal | müssen *must, have to* Modal | mögen *to like* \+ AKK | möchten *would like* \+ AKK |
+|   | wollen *to want* Modal | sollen *should* Modal | können *I can, can you, can I* Modal | dürfen *may, be allowed* Modal | müssen *must, have to* Modal | mögen *to like* \+ AKK | möchten *would like* \+ AKK |
 | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
 | **ich** | **will** | **soll** | **kann** | **darf** | **muss** | **mag** | **möchte** |
 | **du** | **willst** | soll**st** | **kannst** | **darfst** | **musst** | **magst** | **möchtest** |
@@ -414,7 +414,11 @@ Exception: möchten: e – est – e – en – et –  er möchte ends in \-e, 
 **Watch out:** 
 
 * ich and er/sie/es look the same and have no ending (ich kann, er kann).   
-*  The second verb goes to the end as an infinitive: Ich kann gut schwimmen. 
+*  The second verb goes to the end as an infinitive: Ich kann gut schwimmen.   
+* Konnen:  
+  * a. Fähigkeit (ability) \+ Komplimente: Ich kann vier Sprachen sprechen oder Du kannst ja gut/ aber gut/ wirklich gut/ toll/ sehr gut/ super kochen\!   
+  * b. Möglichkeit (possibility)  Kannst du jetzt arbeiten?   
+  * c. Erlaubnis (permission): Kann ich morgen nicht arbeiten?    
 
      
 trennbare Verben (separable verbs)
@@ -1489,7 +1493,9 @@ Not a connector: **wegen** \+ noun \= because of (**wegen** des Regens). It is a
 
  
 
-## [Satzbau — German Sentence Structure](https://docs.google.com/document/d/1yWSdXSoxXLOGzLLSSRFhSQGrG10XOp2edDBRp7RDvyk/edit?tab=t.0#heading=h.y7qqglfplvx)
+Brea
+
+# [Satzbau — German Sentence Structure](https://docs.google.com/document/d/1yWSdXSoxXLOGzLLSSRFhSQGrG10XOp2edDBRp7RDvyk/edit?tab=t.0#heading=h.y7qqglfplvx)
 
 *  **conjugated Verb (action,**is always in position 2\.  
 * yes/no questions and commands put in position 1\.  
@@ -1500,88 +1506,53 @@ Not a connector: **wegen** \+ noun \= because of (**wegen** des Regens). It is a
 | **SIMPLE STATEMENT Subject (who?)** \+ **Verb  (action, conj from)**  \+ **Object (what?)** | **Ich** **esse** **einen Apfel.** *I eat an apple.* |
 | **Questions** |  |
 | **YES/NO QUESTION — VERB FIRST Verb  (action, conj from)**  \+ **Subject (who?)** \+ **rest** ? | **Hast** **du** **ein Auto?** *Do you have a car?* |
-| **W-QUESTION — VERB SECOND W-word (question)** \+ **Verb (action, conj from)**  \+ **Subject (who?)** \+ **rest** ? | **Wo** **wohnst** **du?** *· was (what) · **wer (who) ·** **wo (where)** · wann (when) · **wie (how) · warum (why) · woher (where from) · wohin (where to)*** |
+| **W-QUESTION — VERB SECOND W-word (question)** \+ **Verb (action, conj from)**  \+ **Subject (who?)** \+ **rest** ? | **Wo** **wohnst** **du?** *·* |
 | *Negation: nicht vs. kein* |  |
 | **NICHT \+ ADJECTIVE Subject (who?)** \+ **Verb  (action, conj from)**  \+ **nicht** \+ **adjective (how?)** | **Ich** **bin** **nicht** **müde.** *I am not tired.* |
-| **NICHT \+ ACTION — NICHT GOES TO THE END Subject (who?)** \+ **Verb  (action, conj from)**  \+ **(time)** \+ **nicht** | **Ich** **schlafe** **nicht.** · **Sie** **kommt** **heute** **nicht.** |
+| **NICHT \+ ACTION — NICHT GOES TO THE END Subject (who?)** \+ **Verb  (action, conj from)**  \+ **(time)** \+ **nicht** | **Ich** **schlafe** **nicht.** ·  **Sie** **kommt** **heute** **nicht.** |
 | **KEIN — NOUNS WITH EIN/EINE OR NO ARTICLE Subject (who?)** \+ **Verb  (action, conj from)**  \+ **keinen (der) / keine (die, plural) / kein (das)** \+ **noun (what?)** | **Ich** **habe** **keinen** **Hund** / **keine** **Katze** / **kein** **Auto. Ich** **bin** **kein** **Lehrer.** |
 
-|  | Subject \= Nom Person.thing doing action | Verb the action or state  | AKK \= Object thing the action directly hits  | DAT \= ind. Obj person who receives the thing or benefits from it  | GEN \= says whose it is. whose | Description |
-| :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-|  | **Wer? Was?  (who? what?)** | **conjugated** | **Wen? Was?  (whom? what?)** | **Wem?  (to whom?)** | **Wessen?  (whose?)** | **after sein / other** |
-| Der Tisch ist mein.  | Der Tisch | ist |  |  |  | mein |
-| Ich habe einen Tisch. | Ich | habe | Einen Tisch. |  |  |  |
-| Ist das deine Mama?  | Das S1 | Ist |  |  |  | Deine Mama. (also Nom, *ist* works like "=": *das* \= *deine Mama* S2 )  |
-| Der Tisch ist klein. | Der Tisch | ist |  |  |  | klein |
-| Der Tisch ist schön. | Der Tisch | ist |  |  |  | schön |
-| Ich habe einen Tisch. | Ich | habe | einen Tisch |  |  |  |
-| Ich liebe meine Mama. | Ich  | liebe | meine Mama *lieben \+ Akk · fem. \= no change*  |  |  |  |
-| Ich habe keine Hunde.  | Ich | habe | Keine hund. |  |  |  |
-| Ich habe keine Hund.  | Ich  | habe | Keine  Hund. |  |  |  |
-| Kein Hund ist hier | Kein Hund | Ist  |  |  |  | hier |
-| Kein hund zu haben ist langweilig | Kein hund zu haben | Ist  | Kein hund |  |  | langweilig |
-| Kein Sofa ist bequem. | Kein Sofa | ist |  |  |  | bequem |
-| Der Tisch ist weiß und dunkelbraun. | Der Tisch | Ist  | Weiss und dunkelbraun. |  |  |  |
-| **Mein Handy ist grau-gold. ✎** *grau-gold → Description (after ist), not Akk* | Mein Handy | ist |  |  |  | Grau gold. |
-| **Ruchis Tasche ist schwarz und lila. ✎** *Ruchis \= Gen · colours → Description · spelling: schwarz und* | Ruchi Tasche | ist |  |  | Ruchis  | Swarz unt lila |
-| **Sie hat viele Funktionen. ✓** | Sie | hat | Viele Funktionen.  |  |  |  |
-| **Sie funktioniert als Rucksack. ✎** *funktionieren has no object → als … \= Description* | Sie | funktioniert  |  |  |  |  als Rucksack |
-| **Ich habe zwei Schlüssel, einen für die Wohnung und einen für die Haustür. ✎** *der Schlüssel → einen, not eine* | Ich  | habe  | zwei Schlüssel, eine für die Wohnung und eine für die Haustür |  |  |  |
-| **Habt ihr einen Schlüsselanhänger? ✎** *write the German subject: ihr (not “You”)* | You | Habt  | einen Schlüsselanhänger? |  |  |  |
-| **Ich habe beides. ✓** | Ich  | habe | beides |  |  |  |
-| **Stanleys Cups sind schwer und sehr groß. ✎** *after sind → Description · Stanleys \= Gen* | Stanleys cups | sind  |  |  | Stanleys  | schwer und sehr groß. |
-| **Pink gibt Augenkrebs. ✓** | Pink  | gibt  | Augenkrebs |  |  |  |
-| **Du hast eine Brille. ✓** | Du  | hast  |  eine Brille. |  |  |  |
-| **Hast du Kontaktlinsen? ✎** *subject and verb were swapped* | Hast  | du  | Kontaktlinsen |  |  |  |
-| **Ich trage beides. ✓** | Ich  | trage  | beides |  |  |  |
-| **Ich trage meine Brille nicht. ✎** *nicht is not part of the object* | Ich  | trage  | meine Brille. |  |  | nicht |
-|  Negation with Nicht |  |  |  |  |  |  |
-| **Ich bin nicht glücklich. ✎** *bin \= sein → no Akk* | Ich  | bin  |  |  |  | nicht glücklich |
-| **Er ist nicht krank. ✎** *ist \= sein → no Akk* | Er  | ist  |  |  |  | nicht krank |
-| **Das Auto ist nicht teuer. ✎** *ist \= sein → no Akk* | Das Auto | ist  |  |  |  | nicht teuer |
-| **Sie kommt heute nicht. ✎** *kommen has no object* | Sie  | kommt  |  |  |  | heute nicht |
-| **Ich bin nicht müde. ✎** *bin \= sein → no Akk* | Ich  | bin  |  |  |  | nicht müde |
-| **Ich schlafe nicht. ✎** *schlafen has no object* | Ich  | schlafe  |  |  |  | nicht |
-| Negation with Kein |  |  |  |  |  |  |
-| Ich habe keinen Hund. | Ich  | habe  | keinen Hund.  |  |  | I don't have a dog. |
-| Ich habe keine Katze. | Ich  | habe  |  keine Katze.  |  |  | I don't have a cat. |
-| Ich habe kein Auto. | Ich  | habe  |  kein Auto. |  |  | I don't have a car. |
-| Ich habe keine Bücher. | Ich  | habe  | keine Bücher.  |  |  | I don't have any books. |
-| Ich bin kein Lehrer. *bin \= sein → Nominativ, that’s why kein (not keinen)*  | Ich  | bin |  |  |  |  kein Lehrer. |
-| Ich habe kein Auto. | Ich  | habe  |  kein Auto. |  |  | I don't have a car. |
-|  (Ja/Nein-Fragen) |  |  |  |  |  |  |
-| Du hast ein Auto. → Hast du ein Auto? | Du | hast  | ein Auto |  |  | You have a car. → Do you have a car? |
-| Er ist Student. → Ist er Student? *ist \= sein → Description, not Akk*  | Er  | ist  |  |  |  | Student *Nom (after sein)* |
-| Wir lernen Deutsch. → Lernen wir Deutsch? | Wir  | lernen  | Deutsch |  |  | We learn German. → Are we learning German? |
-| Sie trinkt Wasser. → Trinkt sie Wasser? | Sie  | trinkt  | Wasser |  |  | She drinks water. → Is she drinking water? |
-| 2\. W-Questions |  |  |  |  |  |  |
-| **Was machst du am Wochenende? ✎** *Was is the object (you do what?)* | du | machst | Was |   |   | am Wochenende |
-| **Wer ist das? ✎** *add Wer – also Nom* | das | ist |   |   |   | Wer *Nom (after sein)* |
-| **Wer ist deine Lehrerin? ✎** *subject \= the whole group deine Lehrerin* | deine Lehrerin | ist |   |   |   | Wer *Nom (after sein)* |
-| **Wo wohnst du? ✓** | du | wohnst |   |   |   | Wo |
-| **Wann beginnt der Film? ✎** *Description \= Wann (not der Film again)* | der Film | beginnt |   |   |   | Wann |
-| **Wie heißt du? ✓** | du | heißt |   |   |   | Wie |
-| **Warum lernst du Deutsch? ✎** *lernen \+ Akk → Deutsch is the object* | du | lernst | Deutsch |   |   | Warum |
-| **Woher kommst du? ✓** | du | kommst |   |   |   | Woher |
-| **Wohin fährst du im Sommer? ✓** | du | fährst |   |   |   | Wohin · im Sommer |
+Example Sentence formula:   
+Subject:**Wer oder Was?**  Person or thing doing the action  
+**Conjugated** Verb: Action  
+D Object: **Wen oder Was?** Per or thing receiving the action  
+Ind Object: **Wem oder Was?** Person or thing benefiting the action   
+Genitive:**Wessen?** Possasion
 
-Nnnnnnnnn
+**Exercise:**   
+**Ich gebe meine mutter heute ein bukh.**  
+**Ich** **esse** **einen Apfel.**
 
-| Sentence | Subject \= Nom | Verb | AKK \= Object | DAT \= ind. obj | GEN \= whose | Description / other | English |
+**Nominativ with sein & heißen (both sides Nominativ)**  
+Die Frau ist Lehrerin.  
+Ich heiße Anni.
+
+**Akkusativ with haben, brauchen, suchen, sehen**  
+Ich habe den / einen / keinen Schrank.  
+der Schrank (m)  
+Er braucht die / eine / keine Flasche.  
+die Flasche (f)  
+Wir suchen das / ein / kein Telefon.  
+das Telefon (n)  
+Der Mann hat einen Tisch und einen Stuhl.  
+Die Kinder suchen eine Tasche und ein Handy.  
+Hast du Stühle oder keine Stühle?  
+Der Vater hat ein Bild …  
+two subjects → two rows  
+… und das Kind hat zwei Bilder.
+
+|  | Die Frau | ist |   |   |   | Lehrerin *Nom too (after sein)* | *The woman is a teacher.* |
 | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-|   | **Wer? Was?  (who? what?)** | **conjugated** | **Wen? Was?  (whom? what?)** | **Wem?  (to whom?)** | **Wessen?  (whose?)** | **after sein · time · place · nicht** |   |
-| **Nominativ with sein & heißen (both sides Nominativ)** |  |  |  |  |  |  |  |
-| **Die Frau ist Lehrerin.** *Subjekt 1 ist Subjekt 2* | Die Frau | ist |   |   |   | Lehrerin *Nom too (after sein)* | *The woman is a teacher.* |
-| **Ich heiße Anni.** *heißen works like sein* | Ich | heiße |   |   |   | Anni *Nom too (after heißen)* | *My name is Anni.* |
-| **Akkusativ with haben, brauchen, suchen, sehen** |  |  |  |  |  |  |  |
-| **Ich habe den / einen / keinen Schrank.** *der Schrank (m)* | Ich | habe | de**n** / ein**en** / kein**en** Schrank *masc. → \-en* |   |   |   | *I have the / a / no wardrobe.* |
-| **Er braucht die / eine / keine Flasche.** *die Flasche (f)* | Er | braucht | die / eine / keine Flasche *fem. \= no change* |   |   |   | *He needs the / a / no bottle.* |
-| **Wir suchen das / ein / kein Telefon.** *das Telefon (n)* | Wir | suchen | das / ein / kein Telefon *neuter \= no change* |   |   |   | *We are looking for the / a / no phone.* |
-| **Der Mann hat einen Tisch und einen Stuhl.** | Der Mann | hat | ein**en** Tisch und ein**en** Stuhl |   |   |   | *The man has a table and a chair.* |
-| **Die Kinder suchen eine Tasche und ein Handy.** | Die Kinder | suchen | eine Tasche und ein Handy |   |   |   | *The children are looking for a bag and a phone.* |
-| **Hast du Stühle oder keine Stühle?** | du | Hast | Stühle oder keine Stühle *plural \= no change* |   |   |   | *Do you have chairs or no chairs?* |
-| **Der Vater hat ein Bild …** *two subjects → two rows* | Der Vater | hat | ein Bild |   |   |   | *The father has a picture …* |
-| **… und das Kind hat zwei Bilder.** | das Kind | hat | zwei Bilder |   |   |   | *… and the child has two pictures.* |
+|  | Ich | heiße |   |   |   | Anni *Nom too (after heißen)* | *My name is Anni.* |
+|  |  |  |  |  |  |  |  |
+|  | Ich | habe | de**n** / ein**en** / kein**en** Schrank *masc. → \-en* |   |   |   | *I have the / a / no wardrobe.* |
+|  | Er | braucht | die / eine / keine Flasche *fem. \= no change* |   |   |   | *He needs the / a / no bottle.* |
+|  | Wir | suchen | das / ein / kein Telefon *neuter \= no change* |   |   |   | *We are looking for the / a / no phone.* |
+|  | Der Mann | hat | ein**en** Tisch und ein**en** Stuhl |   |   |   | *The man has a table and a chair.* |
+|  | Die Kinder | suchen | eine Tasche und ein Handy |   |   |   | *The children are looking for a bag and a phone.* |
+|  | du | Hast | Stühle oder keine Stühle *plural \= no change* |   |   |   | *Do you have chairs or no chairs?* |
+|  | Der Vater | hat | ein Bild |   |   |   | *The father has a picture …* |
+|  | das Kind | hat | zwei Bilder |   |   |   | *… and the child has two pictures.* |
 | **der Drache (the dragon) – one sentence for each case** |  |  |  |  |  |  |  |
 | **Der Drache fliegt.** *NOM* | Der Drache | fliegt |   |   |   |   | *The dragon flies.* |
 | **Ich spiele mit dem Drachen.** *NOM \+ DAT (mit \+ Dativ)* | Ich | spiele |   | mit dem Drache**n** *mit \+ Dat* |   |   | *I play with the dragon.* |
@@ -1622,7 +1593,8 @@ Nnnnnnnnn
 | **Was seht ihr in diesem Zimmer?** | ihr | seht | Was | in diesem Zimmer *in \+ Dat (wo? \= where)* |   |   | *What do you see in this room?* |
 | **Wir sehen Tische, Stühle, Pflanzen, und einen Mülleimer.** | Wir | sehen | Tische, Stühle … ein**en** Kopfhörer … ein**en** Mülleimer *everything you see \= Akk · only masculine shows it (einen)* |   |   |   |  |
 
-![][image20]![][image21]![][image22]![][image23]![][image24]![][image25]![][image26]![][image27]![][image28]![][image29]
+![][image20]![][image21]![][image22]![][image23]![][image24]![][image25]![][image26]![][image27]  
+![][image28]![][image29]
 
 
 
