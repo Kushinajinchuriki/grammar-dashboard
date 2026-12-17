@@ -522,55 +522,135 @@ Past of Irregular / Strong verbs.
 | **ihr** | frag**tet** (you all asked) | **antwortetet** (you all answered) | k**amt** (you all came) | g**ingt** (you all went) |
 | **sie/Sie** | frag**ten** (they / you (formal) asked) | **antworteten** (they / you (formal) answered) | k**amen** (they / you (formal) came) | g**ingen** (they / you (formal) went) |
 
- 
+##### Perfekt
 
-###### *Perfekt*
-
-There are two types of verbs:  
- 1\. Regular or weak: fixed rule, takes helping (sein and haben).   
+ 1\. **Regular or weak:** fixed rule, takes helping (sein and haben).   
 	one perfect form and comes at the end of the sentence.   
 helping verb comes at 2nd place and conjugated according to the subject.   
 Very few verbs take ‘sein’ as a helping verb.   
-2\. Irregular or strong 
+2\. **Irregular or strong** 
 
-**Perfect of Regular or weak verbs**.  
- Take – ge as prefix – root or stem of the verb – t/et as suffix. 
+•       Ich **habe** gestern Hausaufgaben **ge**mach**t**.
 
-* ge- \+ stem \+ \-t/-et
+•       Er **ist** nach Spanien **ge**g**angen**.
 
-| Verb | Prefix | Stem | Suffix | Partizip II |
-| :---- | :---- | :---- | :---- | :---- |
-| **spielen** | ge- | spiel | \-t | gespielt |
-| **wohnen** | ge- | wohn | \-t | gewohnt |
-| **kaufen** | ge- | kauf | \-t | gekauft |
-| **arbeiten** | ge- | arbeit | \-et | gearbeitet |
-| **antworten** | ge- | antwort | \-et | geantwortet |
+| \# | Question | If YES … |
+| :---- | :---- | :---- |
+| 1 | Does the verb end in \-ieren? | no **ge**, ending **\-t**:  studier**t** |
+| 2 | Inseparable prefix (be-, ver-, er-, ent-, emp-, ge-, zer-, miss-)? | no **ge**:  **ver**kauf**t**, **be**komm**en** |
+| 3 | Separable prefix (an-, auf-, ein-, mit-, ab-, aus- …)? | **ge** in the middle:  **ange**ruf**en** |
+| 4 | Regular verb? | **ge** \+ stem \+ **t**:  **ge**mach**t** |
+| 5 | Irregular verb? | **ge** \+ stem (patterns a–g) \+ **en**:  **ge**f**u**nd**en** |
+| 6 | Mixed verb? | **ge** \+ new stem \+ **t**:  **ge**br**acht** |
+| → | Then always: choose the helper | movement / change of state / sein, bleiben → **sein**, otherwise **haben** |
+
+###### *2\. Perfect of Regular or weak verbs: Regelmäßige Verben (+ haben)*
+
+| ge \+ Stamm \+ t Endet der Stamm auf \-t oder \-d, kommt ein e dazu: arbeit-en → gearbeitet |
+| ----- |
 
  
 
-**Perfect of Irregular or strong verbs**
+| Infinitiv | Präsens (er/sie/es) | Perfekt | Beispiel |
+| :---- | :---- | :---- | :---- |
+| machen | macht | hat **ge**mach**t** | Ich habe Hausaufgaben gemacht. |
+| arbeiten | arbeit**et** | hat **ge**arbeit**et** | Er hat lange gearbeitet. |
+| wohnen | wohnt | hat **ge**wohn**t** | Wir haben in Berlin gewohnt. |
+| leben | lebt | hat **ge**leb**t** | Sie hat in Spanien gelebt. |
+| brauchen | braucht | hat **ge**brauch**t** | Ich habe Hilfe gebraucht. |
+| suchen | sucht | hat **ge**such**t** | Hast du den Schlüssel gesucht? |
+| kochen | kocht | hat **ge**koch**t** | Mama hat Suppe gekocht. |
+| spielen | spielt | hat **ge**spiel**t** | Wir haben Fußball gespielt. |
+| hören | hört | hat **ge**hör**t** | Ich habe Musik gehört. |
+| lernen | lernt | hat **ge**lern**t** | Sie hat Deutsch gelernt. |
+| backen | backt | hat **ge**back**en** | Oma hat einen Kuchen gebacken. |
+| kaufen | kauft | hat **ge**kauf**t** | Ich habe Brot gekauft. |
+| antworten | antwort | **ge**antwort**et** |   |
+| surfen | surft | **ist gesurft** | Er ist am Strand gesurft. |
 
-Irregular / strong verbs: often ge- \+ changed stem \+ \-en
+###### *3\. Verben auf \-ieren*
 
-| Verb | Prefix | Stem | Suffix | Partizip II |
-| :---- | :---- | :---- | :---- | :---- |
-| **kommen** | ge- | komm | \-en | gekommen |
-| **gehen** | ge- | gang | \-en | gegangen |
-| **fahren** | ge- | fahr | \-en | gefahren |
-| **schreiben** | ge- | schrieb | \-en | geschrieben |
-| **lesen** | ge- | les | \-en | gelesen |
+Stamm \+ **t** (ohne ge-)
 
-CLUES: 
+ 
 
-a) No change in root. 
+| Infinitiv | Präsens (er/sie/es) | Perfekt | Beispiel |
+| :---- | :---- | :---- | :---- |
+| telefonieren | telefoniert | hat telefonier**t** | Ich habe mit Anna telefoniert. |
+| fotografieren | fotografiert | hat fotografier**t** | Er hat den See fotografiert. |
+| passieren | es passiert | es **ist** passier**t** | Was ist passiert? |
 
-![][image3]
+###### ***Perfect of Irregular or strong verbs:  Unregelmäßige Verben (+haben/sein)***  
 
-###### 
+| ge \+ Stamm \+ en Common patterns:  ·  i → u (finden, singen, trinken) ·  e/i → o (sprechen, schwimmen, nehmen) ·  ei → ie (schreiben, steigen)   The vowel also often changes in the present tense (du/er): liest, sieht, isst, fährt, schläft. |
+| ----- |
 
-###### *![][image4]*
+###### *a) mit haben*
 
-###### *sein and haben in the past → war / hatte*
+| Infinitiv | Präsens (er/sie/es) | Perfekt | Beispiel |
+| :---- | :---- | :---- | :---- |
+| heißen | heißt | hat **ge**heiß**en** | Die Stadt hat früher anders geheißen. |
+| haben | hat | hat **ge**hab**t** | Ich habe keine Zeit gehabt. |
+| sprechen | spr**i**cht | hat **ge**spr**o**ch**en** | Wir haben Deutsch gesprochen. |
+| finden | findet | hat **ge**f**u**nd**en** | Ich habe mein Handy gefunden. |
+| können | k**a**nn | hat **ge**k**o**nn**t** | Ich habe die Aufgabe gekonnt. |
+| singen | singt | hat **ge**s**u**ng**en** | Das Kind hat ein Lied gesungen. |
+| lesen | l**ie**st | hat **ge**les**en** | Ich habe ein Buch gelesen. |
+| sehen | s**ie**ht | hat **ge**seh**en** | Hast du den Film gesehen? |
+| möchten | möchte | hat **ge**m**o**ch**t** | Ich habe Pizza gemocht. |
+| mögen | mag | hat **ge**m**ocht** | Er hat den Lehrer gemocht. |
+| essen | **i**sst | hat **geg**ess**en** | Wir haben Nudeln gegessen. |
+| trinken | trinkt | hat **ge**tr**u**nk**en** | Ich habe Kaffee getrunken. |
+| nehmen | n**imm**t | hat **ge**n**ommen** | Sie hat den Bus genommen. |
+| schreiben | schreibt | hat **ge**schr**ie**b**en** | Ich habe eine E-Mail geschrieben. |
+| schlafen | schl**ä**ft | hat **ge**schlaf**en** | Das Baby hat gut geschlafen. |
+
+###### *b) mit sein*
+
+| Wann sein? 1\. Movement from A to B: gehen, fahren, fliegen, kommen, schwimmen, surfen 2\. Change of state: aufstehen, einschlafen, passieren 3\. The verbs "sein" (to be) and "bleiben" (to stay/remain): Ich bin zu Hause geblieben. All other verbs (majority\!) form the perfect tense using "haben" (to have). |
+| :---- |
+
+ 
+
+| Infinitiv | Präsens (er/sie/es) | Perfekt | Beispiel |
+| :---- | :---- | :---- | :---- |
+| gehen | geht | **ist** **ge**g**angen** | Er ist nach Spanien gegangen. |
+| fliegen | fliegt | **ist** **ge**fl**o**g**en** | Wir sind nach Rom geflogen. |
+| fahren | f**ä**hrt | **ist** **ge**fahr**en** | Ich bin mit dem Zug gefahren. |
+| kommen | kommt | **ist** **ge**komm**en** | Sie ist spät gekommen. |
+| sein | **ist** | **ist** **gewesen** | Ich bin in Paris gewesen. |
+| schwimmen | schwimmt | **ist** **ge**schw**o**mm**en** | Wir sind im See geschwommen. |
+| surfen | surft | **ist** **ge**surf**t** | Er ist am Strand gesurft. |
+
+###### *5\. Trennbare Verben (+ haben / sein)*
+
+| Regel:  trennbare Vorsilbe \+ ge \+ Stamm \+ t / en Das ge steht IN DER MITTE, between the prefix and the stem: einkaufen → eingekauft  	anrufen → angerufen |
+| :---- |
+
+ 
+
+| Infinitiv | Präsens (er/sie/es) | Perfekt | Beispiel |
+| :---- | :---- | :---- | :---- |
+| einkaufen | kauft **ein** | hat **einge**kauf**t** | Ich habe im Supermarkt eingekauft. |
+| anrufen | ruft **an** | hat **ange**ruf**en** | Hast du Oma angerufen? |
+| fernsehen | sieht **fern** | hat **fernge**seh**en** | Wir haben am Abend ferngesehen. |
+| mitbringen | bringt **mit** | hat **mitge**br**acht** | Er hat Blumen mitgebracht. |
+| abholen | holt **ab** | hat **abge**hol**t** | Ich habe dich abgeholt. |
+| aufräumen | räumt **auf** | hat **aufge**räum**t** | Sie hat ihr Zimmer aufgeräumt. |
+| einsteigen | steigt **ein** | **ist** **einge**st**ie**g**en** | Ich bin in den Bus eingestiegen. |
+| umsteigen | steigt **um** | **ist** **umge**st**ie**g**en** | Wir sind in Köln umgestiegen. |
+| aussteigen | steigt **aus** | **ist** **ausge**st**ie**g**en** | Er ist am Bahnhof ausgestiegen. |
+| ankommen | kommt **an** | **ist** **ange**komm**en** | Der Zug ist pünktlich angekommen. |
+| abfahren | fährt **ab** | **ist** **abge**fahr**en** | Der Bus ist schon abgefahren.  |
+
+###### *6\. Perfekt mit Modalverben*
+
+| Modalverb allein (ohne zweites Verb):  hat \+ ge…t Ich kann Deutsch.  →  Ich habe Deutsch gekonnt.   Modalverb \+ anderes Verb:  hat \+ Infinitiv \+ Infinitiv (doppelter Infinitiv) Ich kann Deutsch sprechen.  →  Ich habe Deutsch sprechen können.                                                    (Infinitiv 1\)  (Infinitiv 2\) Ich kann machen.  →  Ich habe machen können. |
+| :---- |
+
+## 
+
+## sein and haben in the past → war / hatte
 
 | For sein and haben, Germans usually use the simple past (Präteritum), not the Perfekt. Ich war müde.  (more common than: Ich bin müde gewesen.) Ich hatte keine Zeit.  (more common than: Ich habe keine Zeit gehabt.) |
 | :---- |
@@ -629,7 +709,7 @@ What is it? The Perfekt is the normal past tense when you speak German: "I ate",
 
 How to learn this: 1 \= the formula · 2 \= haben / sein · 3 \= how to build the Partizip II · 4 \= haben or sein? · 5 \= sentence patterns · 6–8 \= verb list, A2 tip, mistakes.
 
- ![][image5]
+ ![][image3]
 
 1\. The big picture: the formula
 
@@ -1500,7 +1580,7 @@ Die Kirchen (Nominativ (subject, plural) )gefallen (Verb ) ihm (Dativ ).
 
 ## 
 
-  ![][image6]
+  ![][image4]
 
 ## 
 
@@ -1525,13 +1605,13 @@ Memory Trick: Von Zu S N A M B A G
 | beim | at the, while | bei \+ dem |  |  |
 | **beim** | bei \+ **dem** | at, with At a person's place or business  |  | **Dativ** |
 | G – gegenüber | opposite, opposite to, across from | gegenüber der Schule |  |  |
-| M – mit  |  doing something with someone![][image7] | Ich gehe mit meinem Freund ins Kino.  Ich spreche mit dem Mann. Ich spreche mit einem Mann. Ich spreche mit der Frau. Ich spreche mit einer Frau. |  |  |
+| M – mit  |  doing something with someone![][image5] | Ich gehe mit meinem Freund ins Kino.  Ich spreche mit dem Mann. Ich spreche mit einem Mann. Ich spreche mit der Frau. Ich spreche mit einer Frau. |  |  |
 |  | With (accompaniment) | Die Frau geht mit ihrem Mann. |  |  |
 |  | With (living together) | Er wohnt mit seinem Onkel. |  |  |
 |  | By (transport) | Sie kommen mit dem Zug. Ich fahre mit dem Auto. Ich fahre mit einem Auto. |  |  |
 | N – nach  | countries without articles  | nach Berlin,  Ich fahre nach Deutschland.  |  |  |
 |  | compass directions | Ich fahre nach Norden.  |  |  |
-|  | After (an event or activity)![][image8] | Ich gehe nach dem Kurs nach Hause.  Ich schlafe nach der Arbeit. Wir essen nach dem Gespräch. nach dem Termin nach der Arbeit nach dem Gespräch nach den Gesprächen |  |  |
+|  | After (an event or activity)![][image6] | Ich gehe nach dem Kurs nach Hause.  Ich schlafe nach der Arbeit. Wir essen nach dem Gespräch. nach dem Termin nach der Arbeit nach dem Gespräch nach den Gesprächen |  |  |
 |  | Past (telling time) | Es ist zehn nach zehn. | Dativ  |  |
 |  | According to | Nach ihm ist heute Sonntag. |  |  |
 |  | To (big places outside city) | Sie fliegt nach deutchland |  |  |
@@ -1572,7 +1652,7 @@ Memory Trick: F U D B O G E
 |  | Up to / as far as (destination) | Der Zug fährt bis Chandigarh. |  |
 |  | To (range) | Mein Sohn ist frech von Kopf bis Fuß. |  |
 |  | By (deadline) | Du musst die Hausaufgabe bis morgen machen. |  |
-| O – ohne | Without | Ich gehe ohne den Mann. Ich gehe ohne einen Mann. Ich fahre ohne das Auto. Ich gehe ohne die Tasche. Ich gehe ohne eine Tasche.![][image9] |  |
+| O – ohne | Without | Ich gehe ohne den Mann. Ich gehe ohne einen Mann. Ich fahre ohne das Auto. Ich gehe ohne die Tasche. Ich gehe ohne eine Tasche.![][image7] |  |
 | G – gegen  | Against (opposition) | Warum ist er gegen dich? |  |
 |  | Around (approximate time) | Ich komme gegen vier Uhr. |  |
 |  | Into (collision) | Das Auto ist gegen einen Bus gefahren. |  |
@@ -1583,13 +1663,13 @@ Memory Trick: F U D B O G E
 ## Wechsel präpositionen
 
 Memory Trick: A A H U U V I N Z  
-![][image10]
+![][image8]
 
 ■ **der (masculine)** 	■ **das (neuter)** 	■ **die (feminine)** 	■ **die (plural)** 	■ **no article** 
 
 |  | Mean | Akk | Dativ |  |
 | :---- | :---- | :---- | :---- | :---- |
-| In ![][image11]  | **Inside a room or container** into / inside *Ich gehe* **ins** *Wohnzimmer. → Ich bin* **im** *Wohnzimmer.* | **ins / in ein Wohnzimmer** *into the living room* **in die / in eine Küche** *into the kitchen* **in die / in eine Tasche** *into the bag* **in die / in eine Flasche** *into the bottle* | **im / in einem Wohnzimmer** *in the living room* **in der / in einer Küche** *in the kitchen* **in der / in einer Tasche** *in the bag* **in der / in einer Flasche** *in the bottle* | SDMA |
+| In ![][image9]  | **Inside a room or container** into / inside *Ich gehe* **ins** *Wohnzimmer. → Ich bin* **im** *Wohnzimmer.* | **ins / in ein Wohnzimmer** *into the living room* **in die / in eine Küche** *into the kitchen* **in die / in eine Tasche** *into the bag* **in die / in eine Flasche** *into the bottle* | **im / in einem Wohnzimmer** *in the living room* **in der / in einer Küche** *in the kitchen* **in der / in einer Tasche** *in the bag* **in der / in einer Flasche** *in the bottle* | SDMA |
 |  | **Into a building** to / at, inside it *Ich gehe* **ins** *Kino. → Ich bin* **im** *Kino.* | **in den / in einen Zoo** *to the zoo* **in den 2\. Stock** *up to the 2nd floor* **ins / in ein Kino** *to the cinema* **ins / in ein Theater** *to the theatre* **ins / in ein Hotel** *to the hotel* **ins / in ein Büro** *to the office* **ins / in ein Café** *to the café* **ins / in ein Restaurant** *to the restaurant* **in die / in eine Schule** *to school* | **im / in einem Zoo** *at the zoo* **im 2\. Stock** *on the 2nd floor* **im / in einem Kino** *at the cinema* **im / in einem Theater** *at the theatre* **im / in einem Hotel** *at the hotel* **im / in einem Büro** *at the office* **im / in einem Café** *at the café* **im / in einem Restaurant** *at the restaurant* **in der / in einer Schule** *at school* |  |
 |  | **Places in town and nature** park, city, forest, jungle, desert, mountains, water *Ich gehe* **in den** *Park. → Ich bin* **im** *Park.* | **in den / in einen Park** *to the park* **in den Wald** *into the forest* **in den / in einen Dschungel** *into the jungle* **ins Wasser** *into the water* **in die / in eine Stadt** *into the city* **in die / in eine Wüste** *into the desert* **in die Berge** *to the mountains* | **im / in einem Park** *in the park* **im Wald** *in the forest* **im / in einem Dschungel** *in the jungle* **im Wasser** *in the water* **in der / in einer Stadt** *in the city* **in der / in einer Wüste** *in the desert* **in den Bergen** *in the mountains* |  |
 |  | **Countries WITH an article** use in, never nach *Ich fliege* **in die** *Schweiz. → Ich wohne* **in der** *Schweiz.* | **in den Iran** *to Iran* **in die Schweiz** *to Switzerland* **in die Türkei** *to Turkey* **in die USA** *to the USA* | **im Iran** *in Iran* **in der Schweiz** *in Switzerland* **in der Türkei** *in Turkey* **in den USA** *in the USA* | SDMA,Dativ    |
@@ -1598,7 +1678,7 @@ Memory Trick: A A H U U V I N Z
 | **im** | **in \+ dem** | *in, inside: Location, months, seasons, years* | **Ich bin im Zimmer.** | **Dativ** |
 | **ins** | **in \+ das** | *into, to: Direction into a place* | **Ich gehe ins Kino.** | **Akkusativ** |
 |  | •     Short forms: in \+ das \= ins (Akk)  ·  in \+ dem \= im (Dat) • 	Most countries and cities have no article: nach for going, in for being there. •     Countries with an article (die Schweiz, die Türkei, der Iran, die USA) always take in \+ article, never nach. • 	Time is always Dativ: im \+ months, seasons, years. in \+ time span \= "from now". |  |  |  |
-| Auf ![][image12] | **Surfaces and objects** on / onto: table, chair, bed, floor, balcony  **Akk \+ Dativ** *Ich lege das Buch* **auf den** *Tisch. → Das Buch liegt* **auf dem** *Tisch. Tina legt die Bücher* **auf den** *Stuhl. → Die Bücher liegen* **auf dem** *Stuhl.* | **auf den / auf einen Tisch** *onto the table* **auf den Stuhl** *onto the chair* **auf den Boden** *onto the floor* **auf den Balkon** *onto the balcony* **auf das Bett** *onto the bed* **auf die Bank** *onto the bench* | **auf dem / auf einem Tisch** *on the table* **auf dem Stuhl** *on the chair* **auf dem Boden** *on the floor* **auf dem Balkon** *on the balcony* **auf dem Bett** *on the bed* **auf der Bank** *on the bench* | SDMA |
+| Auf ![][image10] | **Surfaces and objects** on / onto: table, chair, bed, floor, balcony  **Akk \+ Dativ** *Ich lege das Buch* **auf den** *Tisch. → Das Buch liegt* **auf dem** *Tisch. Tina legt die Bücher* **auf den** *Stuhl. → Die Bücher liegen* **auf dem** *Stuhl.* | **auf den / auf einen Tisch** *onto the table* **auf den Stuhl** *onto the chair* **auf den Boden** *onto the floor* **auf den Balkon** *onto the balcony* **auf das Bett** *onto the bed* **auf die Bank** *onto the bench* | **auf dem / auf einem Tisch** *on the table* **auf dem Stuhl** *on the chair* **auf dem Boden** *on the floor* **auf dem Balkon** *on the balcony* **auf dem Bett** *on the bed* **auf der Bank** *on the bench* | SDMA |
 |  | **Public places and open areas** at / to  **Akk \+ Dativ** *Ich gehe* **auf den** *Markt. → Ich bin* **auf dem** *Markt.* | **auf den Markt** *to the market* **auf den Spielplatz** *to the playground* **auf den Sportplatz** *to the sports field* **auf den Parkplatz** *to the car park* **auf die Straße** *onto the street* | **auf dem Markt** *at the market* **auf dem Spielplatz** *at the playground* **auf dem Sportplatz** *on the sports field* **auf dem Parkplatz** *in the car park* **auf der Straße** *on the street* |  |
 |  | **Events and activities** at / to  **Akk \+ Dativ** *Ich gehe* **auf eine** *Party. → Ich bin* **auf einer** *Party.* | **auf das / auf ein Konzert** *to the concert* **auf das / auf ein Festival** *to the festival* **auf die / auf eine Party** *to the party* **auf die / auf eine Hochzeit** *to the wedding* **auf die Messe** *to the trade fair* | **auf dem / auf einem Konzert** *at the concert* **auf dem / auf einem Festival** *at the festival* **auf der / auf einer Party** *at the party* **auf der / auf einer Hochzeit** *at the wedding* **auf der Messe** *at the trade fair* |  |
 |  | **Institutions** at / to  **Akk \+ Dativ** *Ich gehe* **auf die** *Post. → Ich bin* **auf der** *Post.* | **auf das Amt** *to the (public) office* **auf das Rathaus** *to the town hall* **auf die Post** *to the post office* **auf die Bank** *to the bank* **auf die Uni(versität)** *to university (spoken)* | **auf dem Amt** *at the office* **auf dem Rathaus** *at the town hall* **auf der Post** *at the post office* **auf der Bank** *at the bank* **auf der Uni** *at university (spoken)* |  |
@@ -1607,18 +1687,18 @@ Memory Trick: A A H U U V I N Z
 |  | **Languages** no article  **no case change** *Sagen Sie das* **auf** *Deutsch.* | **auf Deutsch · auf Englisch · auf Französisch · auf Spanisch** *in German · in English · in French · in Spanish* **Übersetzen Sie den Satz auf Englisch.** *Translate the sentence into English.* |  | Nil |
 |  | **Pictures and photos** on a picture (fixed)  **Dativ only Auf dem** *Bild sehe ich eine Familie.* | —   —   —   | **auf dem Bild** *in the picture* **auf dem Foto** *in the photo* **auf den Fotos** *in the photos* | Dativ |
 |  | • 	auf \= on top of a horizontal surface. Hanging on a wall is an, not auf. •     No short forms with auf: always auf den / auf dem / auf das. • 	die Bank \= bench (plural Bänke) and bank (plural Banken): same article, same Wo/Wohin forms. •     Fixed: warten auf \+ Akk,  auf dem Bild / Foto (Dativ),  auf Deutsch (no article). |  |  |  |
-|  Über ![][image13] | **Above / over** position without contact  **Akk \+ Dativ** *Ich hänge das Bild* **über mein** *Bett. → Das Bild hängt* **über meinem** *Bett. Die Lampe hängt* **über dem** *Tisch.* | **über den Tisch** *over the table* **über den Schreibtisch** *over the desk* **über das / über mein Bett** *over the / my bed* **über das Sofa** *over the sofa* **über die Tür** *over the door* | **über dem Tisch** *above the table* **über dem Schreibtisch** *above the desk* **über dem / über meinem Bett** *above the / my bed* **über dem Sofa** *above the sofa* **über der Tür** *above the door* | SDMA |
+|  Über ![][image11] | **Above / over** position without contact  **Akk \+ Dativ** *Ich hänge das Bild* **über mein** *Bett. → Das Bild hängt* **über meinem** *Bett. Die Lampe hängt* **über dem** *Tisch.* | **über den Tisch** *over the table* **über den Schreibtisch** *over the desk* **über das / über mein Bett** *over the / my bed* **über das Sofa** *over the sofa* **über die Tür** *over the door* | **über dem Tisch** *above the table* **über dem Schreibtisch** *above the desk* **über dem / über meinem Bett** *above the / my bed* **über dem Sofa** *above the sofa* **über der Tür** *above the door* | SDMA |
 |  | **Across** to the other side of  **Akk only** *Das Mädchen geht* **über die** *Straße.* | **über den Fluss** *across the river* **über den Platz** *across the square* **über die Straße** *across the street* **über die Brücke** *across the bridge* **über die Grenze** *across the border* | —   —   —   —   —   | AKK |
 |  | **About (a topic)** sprechen über, nachdenken über  **Akk only** *Wir sprechen* **über das** *Wetter. Ich denke* **über das** *Problem nach.* | **über den Urlaub sprechen** *talk about the holiday* **über den Plan nachdenken** *think about the plan* **über das Wetter sprechen** *talk about the weather* **über das Problem nachdenken** *think about the problem* **über das Leben nachdenken** *think about life* **über die Arbeit sprechen** *talk about work* **über die Familie sprechen** *talk about the family* **über die Prüfung nachdenken** *think about the exam* **über die Zukunft nachdenken** *think about the future* |  |  |
 |  | **More than** quantity, age, price, time  **no case change** *Das kostet* **über** *20 Euro.* | **über 20 Euro · über 100 Euro** *more than 20 / 100 euros* **über 18 Jahre alt** *over 18 years old* **über 50 Personen** *more than 50 people* **über zwei Stunden** *more than two hours* |  |  |
 |  | **Via / through** route or connection  **no case change** *Ich fahre* **über** *Berlin.* | **über Berlin · über München · über Frankfurt · über Hamburg · über Wien** *via Berlin, Munich, Frankfurt, Hamburg, Vienna* |  |  |
 |  | • 	Only "above / over" (position) uses both cases. All other meanings take **Akkusativ**. •     **über** \= above, no contact. **auf** \= on, with contact: die Lampe hängt über dem Tisch, das Buch liegt auf dem Tisch. •     Talking / thinking about something: **über \+ Akk** (sprechen über, nachdenken über). |  |  |  |
-| Unter ![][image14] | **Under / beneath** objects, furniture, buildings  **Akk \+ Dativ** *Die Katze läuft* **unter den** *Tisch. → Das Buch liegt* **unter dem** *Tisch.* | **unter den Tisch** *under the table* **unter den Stuhl** *under the chair* **unter den Baum** *under the tree* **unter den Balkon** *under the balcony* **unter das Bett** *under the bed* **unter das Sofa** *under the sofa* **unter das Dach** *under the roof* **unter die Decke** *under the blanket* **unter die Brücke** *under the bridge* | **unter dem Tisch** *under the table* **unter dem Stuhl** *under the chair* **unter dem Baum** *under the tree* **unter dem Balkon** *under the balcony* **unter dem Bett** *under the bed* **unter dem Sofa** *under the sofa* **unter dem Dach** *under the roof* **unter der Decke** *under the blanket* **unter der Brücke** *under the bridge* | SDMA |
+| Unter ![][image12] | **Under / beneath** objects, furniture, buildings  **Akk \+ Dativ** *Die Katze läuft* **unter den** *Tisch. → Das Buch liegt* **unter dem** *Tisch.* | **unter den Tisch** *under the table* **unter den Stuhl** *under the chair* **unter den Baum** *under the tree* **unter den Balkon** *under the balcony* **unter das Bett** *under the bed* **unter das Sofa** *under the sofa* **unter das Dach** *under the roof* **unter die Decke** *under the blanket* **unter die Brücke** *under the bridge* | **unter dem Tisch** *under the table* **unter dem Stuhl** *under the chair* **unter dem Baum** *under the tree* **unter dem Balkon** *under the balcony* **unter dem Bett** *under the bed* **unter dem Sofa** *under the sofa* **unter dem Dach** *under the roof* **unter der Decke** *under the blanket* **unter der Brücke** *under the bridge* | SDMA |
 |  | **Among / amongst** people, groups  **Akk \+ Dativ** *Ich setze mich* **unter die** *Leute. → Ich bin* **unter den** *Leuten.* | **unter die Leute** *among the people* **unter die Menschen** *among the people* **unter die Kinder** *among the children* **unter die Gäste** *among the guests* **unter die Freunde** *among the friends* | **unter den Leuten** *among the people* **unter den Menschen** *among the people* **unter den Kindern** *among the children* **unter den Gästen** *among the guests* **unter den Freunden** *among the friends* |  |
 |  | **Less than** age, price, quantity, time  **no case change** *Das kostet* **unter** *20 Euro.* | **unter 10 Euro · unter 20 Euro** *less than 10 / 20 euros* **unter 18 (Jahren)** *under 18 (years old)* **unter 100 Personen** *fewer than 100 people* **unter fünf Minuten** *less than five minutes* |  | Nil |
 |  | **Conditions, circumstances** under stress, pressure …  **Dativ only** *Ich arbeite* **unter** *Stress.* | —   —   —   —   —   | **unter Stress** *under stress* **unter Druck** *under pressure* **unter Kontrolle** *under control* **unter diesen Bedingungen** *under these conditions* **unter normalen Umständen** *under normal circumstances* | Dativ |
 |  | •     **unter** is the opposite of **über**: unter 18 ↔ über 18, unter dem Tisch ↔ über dem Tisch. • 	Among people is always plural, so watch the Dativ **\-n**: unter den Kinder**n**, Gäste**n**, Freunde**n**. •     Conditions are always **Dativ**: unter diese**n** Bedingungen, unter normale**n** Umständen.  |  |  |  |
-| An ![][image15] | **Next to objects and furniture** at / by / next to  **Akk \+ Dativ** *Ich setze mich* **an den** *Tisch. → Ich sitze* **am** *Tisch.* | **an den / an einen Tisch** *to the table* **an den Schreibtisch** *to the desk* **an die Theke** *to the counter* | **am / an einem Tisch** *at the table* **am Schreibtisch** *at the desk* **an der Theke** *at the counter* | SDMA  |
+| An ![][image13] | **Next to objects and furniture** at / by / next to  **Akk \+ Dativ** *Ich setze mich* **an den** *Tisch. → Ich sitze* **am** *Tisch.* | **an den / an einen Tisch** *to the table* **an den Schreibtisch** *to the desk* **an die Theke** *to the counter* | **am / an einem Tisch** *at the table* **am Schreibtisch** *at the desk* **an der Theke** *at the counter* | SDMA  |
 |  | **Vertical surfaces** on / against: walls, doors, windows, boards, mirrors  **Akk \+ Dativ** *Ich hänge das Bild* **an die** *Wand. → Das Bild hängt* **an der** *Wand.* | **an den Spiegel** *onto the mirror* **ans Fenster** *to the window* **an die Wand** *onto the wall* **an die Tür** *to the door* **an die Tafel** *onto the board* | **am Spiegel** *on the mirror* **am Fenster** *at the window* **an der Wand** *on the wall* **an der Tür** *at the door* **an der Tafel** *on the board* |  |
 |  | **Water and coast** at the edge: sea, lake, river, beach, coast  **Akk \+ Dativ** *Ich fahre* **ans** *Meer. → Ich bin* **am** *Meer.* | **an den / an einen Strand** *to the beach* **an den / an einen Fluss** *to the river* **an den See** *to the lake* **ans Meer** *to the sea* **an die Küste** *to the coast* | **am / an einem Strand** *at the beach* **am / an einem Fluss** *at the river* **am See** *at the lake* **am Meer** *at the sea* **an der Küste** *on the coast* |  |
 |  | **Certain places and institutions** at / to  **Akk \+ Dativ** *Ich gehe* **an die** *Universität. → Ich studiere* **an der** *Universität.* | **an den Bahnhof** *to the station* **an die Universität** *to university* **an die Haltestelle** *to the bus stop* **an die Grenze** *to the border* **an die Kasse** *to the checkout* **an die / an eine Ampel** *to the traffic light* | **am Bahnhof** *at the station* **an der Universität** *at university* **an der Haltestelle** *at the bus stop* **an der Grenze** *at the border* **an der Kasse** *at the checkout* **an der / an einer Ampel** *at the traffic light* |  |
@@ -1629,20 +1709,20 @@ Memory Trick: A A H U U V I N Z
 | **am** | **an \+ dem** | at, on, by : Location, days, dates, parts of the day | **Ich sitze am Tisch.** Montag/ Dienstag/ Mittwoch/ Donnerstag/ Freitag/ Samstag/ Sonntag (der) Wochenende (das) Morgen/ Vormittag/ Mittag/ Nachmittag/ Abend (der) **\! in der Nacht (die)** | **Dativ** |
 | **ans** | **an \+ das** | to, onto, up to: Direction towards a place or surface | **Ich gehe ans Fenster.** | **Akkusativ** |
 |  | •     Short forms: an \+ das \= ans (Akk)  ·  an \+ dem \= am (Dat) • 	an \= touching the side or edge (wall, window, water). auf \= on top of a horizontal surface. • 	Days and parts of the day use am — except in der Nacht. •     Fixed verbs decide the case: denken an \+ Akk,  teilnehmen an \+ Dat. |  |  |  |
-| Vor ![][image16] | **In front of** buildings, places, people, objects  **Akk \+ Dativ** *Ich gehe* **vor das** *Haus. → Ich stehe* **vor dem** *Haus.* | **vor den / vor einen Baum** *(to) in front of the tree* **vor den Supermarkt** *(to) in front of the supermarket* **vor den Tisch** *(to) in front of the table* **vor den Stuhl** *(to) in front of the chair* **vor das Haus** *(to) in front of the house* **vor das Kino** *(to) in front of the cinema* **vor das / vor ein Kaufhaus** *(to) in front of the store* **vor das Auto** *(to) in front of the car* **vor die Schule** *(to) in front of the school* **vor die Tür** *(to) in front of the door* **vor die Kamera** *(to) in front of the camera* **vor die Bäume** *(to) in front of the trees* | **vor dem / vor einem Baum** *in front of the tree* **vor dem Supermarkt** *in front of the supermarket* **vor dem Tisch** *in front of the table* **vor dem Stuhl** *in front of the chair* **vor dem Haus** *in front of the house* **vor dem Kino** *in front of the cinema* **vor dem / vor einem Kaufhaus** *in front of the store* **vor dem Auto** *in front of the car* **vor der Schule** *in front of the school* **vor der Tür** *in front of the door* **vor der Kamera** *in front of the camera* **vor den Bäumen** *in front of the trees* | SDMA |
+| Vor ![][image14] | **In front of** buildings, places, people, objects  **Akk \+ Dativ** *Ich gehe* **vor das** *Haus. → Ich stehe* **vor dem** *Haus.* | **vor den / vor einen Baum** *(to) in front of the tree* **vor den Supermarkt** *(to) in front of the supermarket* **vor den Tisch** *(to) in front of the table* **vor den Stuhl** *(to) in front of the chair* **vor das Haus** *(to) in front of the house* **vor das Kino** *(to) in front of the cinema* **vor das / vor ein Kaufhaus** *(to) in front of the store* **vor das Auto** *(to) in front of the car* **vor die Schule** *(to) in front of the school* **vor die Tür** *(to) in front of the door* **vor die Kamera** *(to) in front of the camera* **vor die Bäume** *(to) in front of the trees* | **vor dem / vor einem Baum** *in front of the tree* **vor dem Supermarkt** *in front of the supermarket* **vor dem Tisch** *in front of the table* **vor dem Stuhl** *in front of the chair* **vor dem Haus** *in front of the house* **vor dem Kino** *in front of the cinema* **vor dem / vor einem Kaufhaus** *in front of the store* **vor dem Auto** *in front of the car* **vor der Schule** *in front of the school* **vor der Tür** *in front of the door* **vor der Kamera** *in front of the camera* **vor den Bäumen** *in front of the trees* | SDMA |
 |  | **Time: before** vor \+ event \= before it  **Dativ only** *Ich esse* **vor dem** *Kurs. Ich lerne* **vor der** *Prüfung. Ich trinke Kaffee* **vor dem** *Gespräch.* | —   —   —   —   —   —   —   —   —   —   | **vor dem Kurs** *before the class* **vor dem Unterricht** *before the lesson* **vor dem Termin** *before the appointment* **vor dem Gespräch** *before the conversation* **vor dem Essen** *before eating / the meal* **vor dem Schlafen** *before sleeping* **vor der Arbeit** *before work* **vor der Schule** *before school* **vor der Prüfung** *before the exam* **vor den Gesprächen** *before the conversations*   | Dativ  |
 |  | **Time: ago** vor \+ time span \= ago  **Dativ only** *Ich war* **vor einem** *Jahr in Berlin.* | —   —   —   —   | **vor einem Monat** *a month ago* **vor einem Jahr** *a year ago* **vor einer Stunde** *an hour ago* **vor drei Wochen** *three weeks ago* |  |
 |  | **Because of a feeling** reason for a reaction, no article  **Dativ only** *Ich zittere* **vor** *Angst.* | —   —   —   —   —   | **vor Angst zittern** *shake with fear* **vor Freude lachen** *laugh with joy* **vor Kälte zittern** *shiver with cold* **vor Hunger sterben** *die of hunger* **vor Müdigkeit einschlafen** *fall asleep from tiredness* |  |
 |  | **Fixed verbs: fear, protection** Angst haben vor, sich fürchten vor, sich schützen vor  **Dativ only** *Ich habe Angst* **vor der** *Prüfung.* | —   —   —   —   | **sich vor dem Hund fürchten** *be afraid of the dog* **sich vor dem Regen schützen** *protect yourself from the rain* **Angst vor der Prüfung haben** *be afraid of the exam* **Angst vor der Dunkelheit haben** *be afraid of the dark* |  |
 | **vom** | **von \+ dem** | from, of Coming from a place  | **Ich komme vom Bahnhof.** | **Dativ** |
 |  | • 	Only "in front of" (place) uses both cases. Time, feelings and fixed verbs are always **Dativ**. •     **vor \+ event** \= before (vor dem Essen).  **vor \+ time span** \= ago (vor einer Stunde). •     **nach** (after) works the same way for time and is always Dativ: nach dem Termin, nach dem Gespräch, nach der Arbeit, nach den Gesprächen. |  |  |  |
-|  Hinter![][image17] | **Behind** buildings, objects, people, nature  **Akk \+ Dativ** *Ich gehe* **hinter das** *Haus. → Ich bin* **hinter dem** *Haus.* | **hinter den Supermarkt** *behind the supermarket* **hinter den Tisch** *behind the table* **hinter den Schrank** *behind the wardrobe* **hinter den Bus** *behind the bus* **hinter den Berg** *behind the mountain* **hinter den Zaun** *behind the fence* **hinter das Haus** *behind the house* **hinter das Kino** *behind the cinema* **hinter das Sofa** *behind the sofa* **hinter das Auto** *behind the car* **hinter die Schule** *behind the school* **hinter die Kirche** *behind the church* **hinter die Tür** *behind the door* **hinter die Frau** *behind the woman* **hinter die Mauer** *behind the wall* **hinter die Hecke** *behind the hedge* **hinter die Kinder** *behind the children* | **hinter dem Supermarkt** *behind the supermarket* **hinter dem Tisch** *behind the table* **hinter dem Schrank** *behind the wardrobe* **hinter dem Bus** *behind the bus* **hinter dem Berg** *behind the mountain* **hinter dem Zaun** *behind the fence* **hinter dem Haus** *behind the house* **hinter dem Kino** *behind the cinema* **hinter dem Sofa** *behind the sofa* **hinter dem Auto** *behind the car* **hinter der Schule** *behind the school* **hinter der Kirche** *behind the church* **hinter der Tür** *behind the door* **hinter der Frau** *behind the woman* **hinter der Mauer** *behind the wall* **hinter der Hecke** *behind the hedge* **hinter den Kindern** *behind the children* |  |
+|  Hinter![][image15] | **Behind** buildings, objects, people, nature  **Akk \+ Dativ** *Ich gehe* **hinter das** *Haus. → Ich bin* **hinter dem** *Haus.* | **hinter den Supermarkt** *behind the supermarket* **hinter den Tisch** *behind the table* **hinter den Schrank** *behind the wardrobe* **hinter den Bus** *behind the bus* **hinter den Berg** *behind the mountain* **hinter den Zaun** *behind the fence* **hinter das Haus** *behind the house* **hinter das Kino** *behind the cinema* **hinter das Sofa** *behind the sofa* **hinter das Auto** *behind the car* **hinter die Schule** *behind the school* **hinter die Kirche** *behind the church* **hinter die Tür** *behind the door* **hinter die Frau** *behind the woman* **hinter die Mauer** *behind the wall* **hinter die Hecke** *behind the hedge* **hinter die Kinder** *behind the children* | **hinter dem Supermarkt** *behind the supermarket* **hinter dem Tisch** *behind the table* **hinter dem Schrank** *behind the wardrobe* **hinter dem Bus** *behind the bus* **hinter dem Berg** *behind the mountain* **hinter dem Zaun** *behind the fence* **hinter dem Haus** *behind the house* **hinter dem Kino** *behind the cinema* **hinter dem Sofa** *behind the sofa* **hinter dem Auto** *behind the car* **hinter der Schule** *behind the school* **hinter der Kirche** *behind the church* **hinter der Tür** *behind the door* **hinter der Frau** *behind the woman* **hinter der Mauer** *behind the wall* **hinter der Hecke** *behind the hedge* **hinter den Kindern** *behind the children* |  |
 |  | **Supporting someone or something** hinter jemandem stehen  **Dativ only** *Ich stehe* **hinter** *dir.* | —   —   | **hinter dir / mir / ihm / ihr stehen** *support you / me / him / her* **hinter einer Entscheidung stehen** *support a decision* |  |
 |  | •     **hinter** is the opposite of **vor**: vor dem Haus ↔ hinter dem Haus. •     "Supporting" uses Dativ pronouns: **mir, dir, ihm, ihr**. |  |  |  |
-| Neben ![][image18] | **Next to** furniture, buildings, people, vehicles  **Akk \+ Dativ** *Ich stelle die Tasche* **neben den** *Tisch. → Die Tasche steht* **neben dem** *Tisch.* | **neben den / neben einen Baum** *next to the tree* **neben den Tisch** *next to the table* **neben den Stuhl** *next to the chair* **neben den Schrank** *next to the wardrobe* **neben den Supermarkt** *next to the supermarket* **neben den Lehrer** *next to the teacher* **neben den Bus** *next to the bus* **neben das Bett** *next to the bed* **neben das Sofa** *next to the sofa* **neben das Kino** *next to the cinema* **neben das / neben ein Kaufhaus** *next to the store* **neben das Kind** *next to the child* **neben das Fahrrad** *next to the bike* **neben die Schule** *next to the school* **neben die Kirche** *next to the church* **neben die Frau** *next to the woman* **neben die Bank** *next to the bench / bank* **neben die Kinder** *next to the children* | **neben dem / neben einem Baum** *next to the tree* **neben dem Tisch** *next to the table* **neben dem Stuhl** *next to the chair* **neben dem Schrank** *next to the wardrobe* **neben dem Supermarkt** *next to the supermarket* **neben dem Lehrer** *next to the teacher* **neben dem Bus** *next to the bus* **neben dem Bett** *next to the bed* **neben dem Sofa** *next to the sofa* **neben dem Kino** *next to the cinema* **neben dem / neben einem Kaufhaus** *next to the store* **neben dem Kind** *next to the child* **neben dem Fahrrad** *next to the bike* **neben der Schule** *next to the school* **neben der Kirche** *next to the church* **neben der Frau** *next to the woman* **neben der Bank** *next to the bench / bank* **neben den Kindern** *next to the children* | SDMA |
+| Neben ![][image16] | **Next to** furniture, buildings, people, vehicles  **Akk \+ Dativ** *Ich stelle die Tasche* **neben den** *Tisch. → Die Tasche steht* **neben dem** *Tisch.* | **neben den / neben einen Baum** *next to the tree* **neben den Tisch** *next to the table* **neben den Stuhl** *next to the chair* **neben den Schrank** *next to the wardrobe* **neben den Supermarkt** *next to the supermarket* **neben den Lehrer** *next to the teacher* **neben den Bus** *next to the bus* **neben das Bett** *next to the bed* **neben das Sofa** *next to the sofa* **neben das Kino** *next to the cinema* **neben das / neben ein Kaufhaus** *next to the store* **neben das Kind** *next to the child* **neben das Fahrrad** *next to the bike* **neben die Schule** *next to the school* **neben die Kirche** *next to the church* **neben die Frau** *next to the woman* **neben die Bank** *next to the bench / bank* **neben die Kinder** *next to the children* | **neben dem / neben einem Baum** *next to the tree* **neben dem Tisch** *next to the table* **neben dem Stuhl** *next to the chair* **neben dem Schrank** *next to the wardrobe* **neben dem Supermarkt** *next to the supermarket* **neben dem Lehrer** *next to the teacher* **neben dem Bus** *next to the bus* **neben dem Bett** *next to the bed* **neben dem Sofa** *next to the sofa* **neben dem Kino** *next to the cinema* **neben dem / neben einem Kaufhaus** *next to the store* **neben dem Kind** *next to the child* **neben dem Fahrrad** *next to the bike* **neben der Schule** *next to the school* **neben der Kirche** *next to the church* **neben der Frau** *next to the woman* **neben der Bank** *next to the bench / bank* **neben den Kindern** *next to the children* | SDMA |
 |  | **In addition to** besides, as well as  **Dativ only Neben** *Deutsch lerne ich Englisch.* | —   —   —   —   —   | **neben Deutsch** *besides German* **neben dem Sport** *besides sport* **neben dem Studium** *besides studying* **neben der Arbeit** *besides work* **neben seiner Familie** *besides his family* | Dativ |
 |  | • 	**neben** \= next to (side by side). **an** \= touching the edge (am Fenster). •     "In addition to" is always **Dativ**: neben der Arbeit, neben dem Studium. |  |  |  |
-| Zwischen ![][image19] | **Between several things** plural nouns  **Akk \+ Dativ** *Ich stelle die Tasche* **zwischen die** *Stühle. → Die Tasche steht* **zwischen den** *Stühlen.* | **zwischen die Stühle** *between the chairs* **zwischen die Tische** *between the tables* **zwischen die Betten** *between the beds* **zwischen die Schränke** *between the wardrobes* **zwischen die Sofas** *between the sofas* **zwischen die Gebäude** *between the buildings* **zwischen die Bäume** *between the trees* **zwischen die Autos** *between the cars* **zwischen die Schulen** *between the schools* **zwischen die Freunde** *between the friends* **zwischen die Schüler** *between the pupils* **zwischen die Gäste** *between the guests* **zwischen die Eltern** *between the parents* | **zwischen den Stühlen** *between the chairs* **zwischen den Tischen** *between the tables* **zwischen den Betten** *between the beds* **zwischen den Schränken** *between the wardrobes* **zwischen den Sofas** *between the sofas* **zwischen den Gebäuden** *between the buildings* **zwischen den Bäumen** *between the trees* **zwischen den Autos** *between the cars* **zwischen den Schulen** *between the schools* **zwischen den Freunden** *between the friends* **zwischen den Schülern** *between the pupils* **zwischen den Gästen** *between the guests* **zwischen den Eltern** *between the parents* | Akk. / Dat. (SDMA) |
+| Zwischen ![][image17] | **Between several things** plural nouns  **Akk \+ Dativ** *Ich stelle die Tasche* **zwischen die** *Stühle. → Die Tasche steht* **zwischen den** *Stühlen.* | **zwischen die Stühle** *between the chairs* **zwischen die Tische** *between the tables* **zwischen die Betten** *between the beds* **zwischen die Schränke** *between the wardrobes* **zwischen die Sofas** *between the sofas* **zwischen die Gebäude** *between the buildings* **zwischen die Bäume** *between the trees* **zwischen die Autos** *between the cars* **zwischen die Schulen** *between the schools* **zwischen die Freunde** *between the friends* **zwischen die Schüler** *between the pupils* **zwischen die Gäste** *between the guests* **zwischen die Eltern** *between the parents* | **zwischen den Stühlen** *between the chairs* **zwischen den Tischen** *between the tables* **zwischen den Betten** *between the beds* **zwischen den Schränken** *between the wardrobes* **zwischen den Sofas** *between the sofas* **zwischen den Gebäuden** *between the buildings* **zwischen den Bäumen** *between the trees* **zwischen den Autos** *between the cars* **zwischen den Schulen** *between the schools* **zwischen den Freunden** *between the friends* **zwischen den Schülern** *between the pupils* **zwischen den Gästen** *between the guests* **zwischen den Eltern** *between the parents* | Akk. / Dat. (SDMA) |
 |  | **Between two different things** X und Y: each noun keeps its own gender  **Akk \+ Dativ** *Ich stelle den Stuhl* **zwischen den** *Schrank* **und die** *Tür.* | **zwischen den Schrank und die Tür** *between the wardrobe and the door* **zwischen das Sofa und den Tisch** *between the sofa and the table* **zwischen die Lampe und das Bett** *between the lamp and the bed* | **zwischen dem Schrank und der Tür** *between the wardrobe and the door* **zwischen dem Sofa und dem Tisch** *between the sofa and the table* **zwischen der Lampe und dem Bett** *between the lamp and the bed* | Dativ |
 |  | **Time periods** between two times, no article  **no case change** *Ich komme* **zwischen** *8 und 9 Uhr.* | **zwischen Montag und Freitag** *between Monday and Friday* **zwischen 10 und 11 Uhr** *between 10 and 11 o'clock* **zwischen Januar und März** *between January and March* **zwischen Weihnachten und Neujahr** *between Christmas and New Year* |  |  |
 |  | **Choices** wählen zwischen, sich entscheiden zwischen  **Dativ only** *Ich wähle* **zwischen zwei** *Kleidern.* | —   —   —   —   —   | **zwischen zwei Kleidern wählen** *choose between two dresses* **zwischen zwei Autos wählen** *choose between two cars* **zwischen zwei Farben wählen** *choose between two colours* **zwischen zwei Angeboten wählen** *choose between two offers* **sich zwischen zwei Möglichkeiten entscheiden** *decide between two options* |  |
@@ -1651,7 +1731,7 @@ Memory Trick: A A H U U V I N Z
 
 **Time Expression**
 
-**![][image20]**
+**![][image18]**
 
 | English | German | Dativ |
 | :---- | :---- | :---- |
@@ -1727,7 +1807,7 @@ Yes\! ✅ All three ALWAYS take Dativ. No exceptions in standard German.
 | ins | into the | Er geht ins Zimmer. | in \+ das (Akkusativ) |
 | zum | to the | Ich gehe zum Arzt. | zu \+ dem (Dativ) |
 
-![][image21]![][image22]![][image23]![][image24]
+![][image19]![][image20]![][image21]![][image22]
 
 Summary.
 
@@ -2001,7 +2081,7 @@ du-form table
 | **ihr kommt** | **Kommt\!** | **Kommt doch mal her\!** | *Come over here\!* |
 | **ihr macht … aus** | **Macht … aus\!** | **Macht bitte das Handy aus\!** | *Please turn off your phones\!* |
 
-du vs ihr — side by side![][image25]
+du vs ihr — side by side![][image23]
 
 | Verb | du (1 person) | Example (du) | ihr (2+ people) | Example (ihr) |
 | :---- | :---- | :---- | :---- | :---- |
@@ -2551,8 +2631,6 @@ Grammar rule: When something other than the subject comes first (for example, ti
 | Am Wochenende kaufen wir ein. | At the weekend, we go shopping. |
 | Nächstes Jahr wollen wir heiraten. | Next year, we want to get married. |
 | In Berlin wohnt meine Schwester. | My sister lives in Berlin. |
-
-
 
 
 
