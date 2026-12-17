@@ -288,15 +288,15 @@ These 3 verbs are used in **60% of German sentences**. "Sie" (formal you) always
 | **ihr** | komm**t** (you all come) | geh**t** (you all go) | spiel**t** (you all play) | wohn**t** (you all live) | sag**t** (you all say) | bekomm**t** (you all receive) | häng**t** (you all hang) |
 | **sie/Sie** | komm**en** (they / you (formal) come) | geh**en** (they / you (formal) go) | spiel**en** (they / you (formal) play) | wohn**en** (they / you (formal) live) | sag**en** (they / you (formal) say) | bekomm**en** (they / you (formal) receive) | häng**en** (they / you (formal) hang) |
 
-|  | danken Dat (to thank) | Gehören Dat (to belong) | Leben nil  (live) /alive | brauchen (to need) Akk | Suchen Akk | malen *to paint / draw* \+ AKK | hören *to hear / listen* \+ AKK |
-| :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| ich (I) | dank**e** | gehör**e** | leb**e** (I live) | brauche | suche | mal**e** | hör**e** |
-| du (you, singular) | dank**st** | gehör**st** | leb**st** (you live) | brauchst | suchst | mal**st** | hör**st** |
-| er/sie/es (he/she/it) | dank**t** | gehör**t** | leb**t** ( lives) | braucht | sucht | mal**t** | hör**t** |
-| wir (we) | dank**en** | gehör**en** | leb**en** (we live) | brauchen | suchen | mal**en** | hör**en** |
-| ihr (you, plural) | dank**t** | gehör**t** | leb**t** (you all live) | braucht | sucht | mal**t** | hör**t** |
-| sie/Sie | danken | gehören | leben | brauchen | suchen | mal**en** | hör**en** |
-|  |  |  |  |  |  | *Ihr malt ein Bild.* | *Sie hört gern Musik.* |
+|  | danken Dat (to thank) | Gehören Dat (to belong) | Leben nil  (live) /alive | brauchen (to need) Akk | Suchen Akk | malen *to paint / draw* \+ AKK | hören *to hear / listen* \+ AKK | aufräumen *to clean up, tidy up* \+ Akk |
+| :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| ich (I) | dank**e** | gehör**e** | leb**e** (I live) | brauche | suche | mal**e** | hör**e** | räum**e** … **auf** |
+| du (you, singular) | dank**st** | gehör**st** | leb**st** (you live) | brauchst | suchst | mal**st** | hör**st** | räum**st** … **auf** |
+| er/sie/es (he/she/it) | dank**t** | gehör**t** | leb**t** ( lives) | braucht | sucht | mal**t** | hör**t** | räum**t** … **auf** |
+| wir (we) | dank**en** | gehör**en** | leb**en** (we live) | brauchen | suchen | mal**en** | hör**en** | räum**en** … **auf** |
+| ihr (you, plural) | dank**t** | gehör**t** | leb**t** (you all live) | braucht | sucht | mal**t** | hör**t** | räum**t** … **auf** |
+| sie/Sie | danken | gehören | leben | brauchen | suchen | mal**en** | hör**en** | räum**en** … **auf** |
+|  |  |  |  |  |  | *Ihr malt ein Bild.* | *Sie hört gern Musik.* | *Ich räume mein Zimmer auf. (I tidy up my room.)* |
 
 |   | Stellen Akk (place) | Entschuldigen Akk (excuse) ent-SHOOL-di-gen | Stehen nil (stand) | Bringen Dat+Akk (bring) | Mitbringen Dat+Akk (bring along) | Schreiben Dat+Akk (write) | surfen *to surf* |
 | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
@@ -1508,7 +1508,7 @@ Die Kirchen (Nominativ (subject, plural) )gefallen (Verb ) ihm (Dativ ).
 
 Memory Trick: Von Zu S N A M B A G
 
-| A – ab | starting from, onwards | ab morgen | Dativ  |  |
+| A – ab,(wann?) | starting from, onwards | ab morgen Ab wann? (nur für Präsens/ Futur) Ab Freitag ist Wochenende\! Ich arbeite ab 9 Uhr. Ab Mai ist das Wetter schön. Ab 21 Uhr sind die Kinder müde.  | Dativ  |  |
 | :---- | :---- | :---- | :---- | :---- |
 | A – aus  | From (place of origin) | Ich komme aus Neu-Delhi./ aus Österreich/aus Deutschland. aus **der** Türkei  aus **der** Schweiz  aus **den** USA  |  |  |
 |  | Out of (an enclosed place) | Das Kind kommt aus dem Haus. |  |  |
@@ -1537,13 +1537,14 @@ Memory Trick: Von Zu S N A M B A G
 |  | To (big places outside city) | Sie fliegt nach deutchland |  |  |
 |  | To (cities and most countries) | Ich fahre nach Berlin. |  |  |
 | nach Hause | To home (direction) | Er geht nach Hause. | Fixed  |  |
-| S – seit | since, for | seit einem Jahr | Dativ  |  |
+| S – seit (wann?) | since, for | seit einem Jahr Seit wann? (nur für Vergangenheit) Seit 2010 lerne ich Deutsch. Seit 12 Uhr haben wir den Kurs. Seit Januar mache ich Sport.  | Dativ  |  |
 | vom | from the | von \+ dem |  |  |
-| von | From (a place or person, not necessarily origin) | Er kommt von Neu-Delhi. |  |  |
+| Von (wann) | From (a place or person, not necessarily origin) | Er kommt von Neu-Delhi. |  |  |
 |  | From (a person) | Ich habe ein Geschenk von meiner Schwester bekommen. |  |  |
 |  | Off / from | Bettina fällt vom Stuhl. |  |  |
 |  | By (passive voice) | Dieses Buch wird von mir gelesen. |  |  |
 |  | Of (possessive) | Er ist ein Freund von mir. |  |  |
+|  | From (time) | Wir haben von Montag bis Donnerstag Deutschkurs. Von 9 Uhr bis 11:45 ist der Unterricht. Von 2023 bis 2025 habe ich Urlaub gemacht. Wo bist du von August bis September? |  |  |
 | von zu Hause | From home (origin) | Er kommt von zu Hause. | Fixed  |  |
 | Z – zu  | To (smaller places within a city) | Wir gehen zum Markt. | Dativ  |  |
 |  | To (persons, for visiting or meeting) | Er geht zu seinen Großeltern. |  |  |
@@ -1565,9 +1566,9 @@ Memory Trick: F U D B O G E
 | F – für  | For (intended recipient) | Das Geschenk ist für meinen Vater. | Akkusativ  |
 |  | By (step by step) | Schritt für Schritt. |  |
 | U – um | Around | Die Familie sitzt um den Tisch. |  |
-|  | At (specific time) | Der Lehrer kommt um 4 Uhr. |  |
+|  | At (specific time) | Der Lehrer kommt um 4 Uhr. **Um wie viel Uhr machen wir Sport?** |  |
 | D – durch | Through | Der Mann geht durch den Garten. |  |
-| B – bis  | Till / until (time) | Er wohnt in Delhi bis nächsten Monat. |  |
+| B – bis (wann)  | Till / until (time) | Er wohnt in Delhi bis nächsten Monat. Wir haben von Montag bis Donnerstag Deutschkurs. Von 9 Uhr bis 11:45 ist der Unterricht. Von 2023 bis 2025 habe ich Urlaub gemacht. Wo bist du von August bis September? |  |
 |  | Up to / as far as (destination) | Der Zug fährt bis Chandigarh. |  |
 |  | To (range) | Mein Sohn ist frech von Kopf bis Fuß. |  |
 |  | By (deadline) | Du musst die Hausaufgabe bis morgen machen. |  |
@@ -1593,7 +1594,7 @@ Memory Trick: A A H U U V I N Z
 |  | **Places in town and nature** park, city, forest, jungle, desert, mountains, water *Ich gehe* **in den** *Park. → Ich bin* **im** *Park.* | **in den / in einen Park** *to the park* **in den Wald** *into the forest* **in den / in einen Dschungel** *into the jungle* **ins Wasser** *into the water* **in die / in eine Stadt** *into the city* **in die / in eine Wüste** *into the desert* **in die Berge** *to the mountains* | **im / in einem Park** *in the park* **im Wald** *in the forest* **im / in einem Dschungel** *in the jungle* **im Wasser** *in the water* **in der / in einer Stadt** *in the city* **in der / in einer Wüste** *in the desert* **in den Bergen** *in the mountains* |  |
 |  | **Countries WITH an article** use in, never nach *Ich fliege* **in die** *Schweiz. → Ich wohne* **in der** *Schweiz.* | **in den Iran** *to Iran* **in die Schweiz** *to Switzerland* **in die Türkei** *to Turkey* **in die USA** *to the USA* | **im Iran** *in Iran* **in der Schweiz** *in Switzerland* **in der Türkei** *in Turkey* **in den USA** *in the USA* | SDMA,Dativ    |
 |  | **Countries and cities WITHOUT an article nach (to) → in (in) *Ich fahre* nach *Berlin. → Ich wohne* in *Berlin.*** | **nach Berlin, nach München *to Berlin, to Munich* nach Deutschland, nach Frankreich, nach Italien *to Germany, France, Italy*** | **in Berlin, in München *in Berlin, in Munich* in Deutschland, in Frankreich, in Italien *in Germany, France, Italy*** |  |
-|  | **Time** always Dativ, no Wohin? *Ich komme* **in einer** *Stunde.* |   | **im Sommer** *in summer* **im Januar** *in January* **in einem Monat** *in a month (from now)* **im Jahr 2026** *in (the year) 2026* **in einem Jahr** *in a year (from now)* **in einer Minute** *in a minute* **in einer Stunde** *in an hour* **in zwei Tagen** *in two days* **in drei Stunden** *in three hours* | Dativ  |
+|  | **Time (**Wann?**)** always Dativ, no Wohin? *Ich komme* **in einer** *Stunde.* |   |  **im Jahr 2026** *im Januar, Februar, März, April, Mai, Juni, Juli, August, September, Oktober, November, Dezember (der) im Frühling, Sommer, Herbst, Winter (der) —\> die Jahreszeit in zwei Jahren / in einem Jahr/ einem Monat/ einer Wochein einer Minute in a minute in einer Stunde in an hour in zwei Tagen in two days in drei Stunden in three hours*   | Dativ  |
 | **im** | **in \+ dem** | *in, inside: Location, months, seasons, years* | **Ich bin im Zimmer.** | **Dativ** |
 | **ins** | **in \+ das** | *into, to: Direction into a place* | **Ich gehe ins Kino.** | **Akkusativ** |
 |  | •     Short forms: in \+ das \= ins (Akk)  ·  in \+ dem \= im (Dat) • 	Most countries and cities have no article: nach for going, in for being there. •     Countries with an article (die Schweiz, die Türkei, der Iran, die USA) always take in \+ article, never nach. • 	Time is always Dativ: im \+ months, seasons, years. in \+ time span \= "from now". |  |  |  |
@@ -1625,7 +1626,7 @@ Memory Trick: A A H U U V I N Z
 |  | **Time** days, dates, parts of the day  **Dativ only** *Ich komme* **am** *Montag.* | —   —   —   —   —   —   —   —   | **am Montag / Dienstag / Freitag** *on Monday / Tuesday / Friday* **am 1\. Mai** *on the 1st of May* **am Vormittag** *in the late morning* **am Mittag** *at midday* **am Nachmittag** *in the afternoon* **am Abend** *in the evening* **am Wochenende** *at the weekend* **but: in der Nacht** *at night (exception\!)* | Dativ  |
 |  | **Fixed verbs: thinking, remembering** denken an, sich erinnern an  **Akk only** *Ich denke* **an** *dich.* | **an dich denken** *think of you* **an den Urlaub denken** *think of the holiday* **an meine Familie denken** *think of my family* **an die Prüfung denken** *think of the exam* **sich an den Film erinnern** *remember the film* | —   —   —   —   —   | Akk |
 |  | **Fixed verbs: taking part, working on** teilnehmen an, arbeiten an  **Dativ only** *Ich nehme* **an einem** *Kurs teil.* | —   —   —   —   —   | **an einem Kurs teilnehmen** *take part in a course* **an einem Projekt arbeiten** *work on a project* **an einem Meeting teilnehmen** *take part in a meeting* **an einer Prüfung teilnehmen** *take an exam* **an einer Aufgabe arbeiten** *work on a task* | Dativ |
-| **am** | **an \+ dem** | at, on, by : Location, days, dates, parts of the day | **Ich sitze am Tisch.** | **Dativ** |
+| **am** | **an \+ dem** | at, on, by : Location, days, dates, parts of the day | **Ich sitze am Tisch.** Montag/ Dienstag/ Mittwoch/ Donnerstag/ Freitag/ Samstag/ Sonntag (der) Wochenende (das) Morgen/ Vormittag/ Mittag/ Nachmittag/ Abend (der) **\! in der Nacht (die)** | **Dativ** |
 | **ans** | **an \+ das** | to, onto, up to: Direction towards a place or surface | **Ich gehe ans Fenster.** | **Akkusativ** |
 |  | •     Short forms: an \+ das \= ans (Akk)  ·  an \+ dem \= am (Dat) • 	an \= touching the side or edge (wall, window, water). auf \= on top of a horizontal surface. • 	Days and parts of the day use am — except in der Nacht. •     Fixed verbs decide the case: denken an \+ Akk,  teilnehmen an \+ Dat. |  |  |  |
 | Vor ![][image16] | **In front of** buildings, places, people, objects  **Akk \+ Dativ** *Ich gehe* **vor das** *Haus. → Ich stehe* **vor dem** *Haus.* | **vor den / vor einen Baum** *(to) in front of the tree* **vor den Supermarkt** *(to) in front of the supermarket* **vor den Tisch** *(to) in front of the table* **vor den Stuhl** *(to) in front of the chair* **vor das Haus** *(to) in front of the house* **vor das Kino** *(to) in front of the cinema* **vor das / vor ein Kaufhaus** *(to) in front of the store* **vor das Auto** *(to) in front of the car* **vor die Schule** *(to) in front of the school* **vor die Tür** *(to) in front of the door* **vor die Kamera** *(to) in front of the camera* **vor die Bäume** *(to) in front of the trees* | **vor dem / vor einem Baum** *in front of the tree* **vor dem Supermarkt** *in front of the supermarket* **vor dem Tisch** *in front of the table* **vor dem Stuhl** *in front of the chair* **vor dem Haus** *in front of the house* **vor dem Kino** *in front of the cinema* **vor dem / vor einem Kaufhaus** *in front of the store* **vor dem Auto** *in front of the car* **vor der Schule** *in front of the school* **vor der Tür** *in front of the door* **vor der Kamera** *in front of the camera* **vor den Bäumen** *in front of the trees* | SDMA |
