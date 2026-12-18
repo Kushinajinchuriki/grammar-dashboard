@@ -555,7 +555,7 @@ Very few verbs take ‘sein’ as a helping verb.
 | lernen | lernt | hat **ge**lern**t** | Sie hat Deutsch gelernt. |
 | backen | backt | hat **ge**back**en** | Oma hat einen Kuchen gebacken. |
 | kaufen | kauft | hat **ge**kauf**t** | Ich habe Brot gekauft. |
-| antworten | antwort | **ge**antwort**et** |   |
+| antworten | antwort | hat **ge**antwort**et** |  Sie hat heute geantwortet. |
 | surfen | surft | **ist gesurft** | Er ist am Strand gesurft. |
 
 ###### *3\. Verben auf \-ieren*
