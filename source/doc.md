@@ -534,17 +534,7 @@ Very few verbs take ‘sein’ as a helping verb.
 
 •       Er **ist** nach Spanien **ge**g**angen**.
 
-| \# | Question | If YES … |
-| :---- | :---- | :---- |
-| 1 | Does the verb end in \-ieren? | no **ge**, ending **\-t**:  studier**t** |
-| 2 | Inseparable prefix (be-, ver-, er-, ent-, emp-, ge-, zer-, miss-)? | no **ge**:  **ver**kauf**t**, **be**komm**en** |
-| 3 | Separable prefix (an-, auf-, ein-, mit-, ab-, aus- …)? | **ge** in the middle:  **ange**ruf**en** |
-| 4 | Regular verb? | **ge** \+ stem \+ **t**:  **ge**mach**t** |
-| 5 | Irregular verb? | **ge** \+ stem (patterns a–g) \+ **en**:  **ge**f**u**nd**en** |
-| 6 | Mixed verb? | **ge** \+ new stem \+ **t**:  **ge**br**acht** |
-| → | Then always: choose the helper | movement / change of state / sein, bleiben → **sein**, otherwise **haben** |
-
-###### *2\. Perfect of Regular or weak verbs: Regelmäßige Verben (+ haben)*
+###### *Perfect of Regular or weak verbs: Regelmäßige Verben (+ haben)*
 
 | ge \+ Stamm \+ t Endet der Stamm auf \-t oder \-d, kommt ein e dazu: arbeit-en → gearbeitet |
 | ----- |
