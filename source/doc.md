@@ -595,7 +595,7 @@ Stamm \+ **t** (ohne ge-)
 | schreiben | schreibt | hat **ge**schr**ie**b**en** | Ich habe eine E-Mail geschrieben. |
 | schlafen | schl**ä**ft | hat **ge**schlaf**en** | Das Baby hat gut geschlafen. |
 
-###### *b) mit sein*
+###### *b)*  
 
 | Wann sein? 1\. Movement from A to B: gehen, fahren, fliegen, kommen, schwimmen, surfen 2\. Change of state: aufstehen, einschlafen, passieren 3\. The verbs "sein" (to be) and "bleiben" (to stay/remain): Ich bin zu Hause geblieben. All other verbs (majority\!) form the perfect tense using "haben" (to have). |
 | :---- |
@@ -610,7 +610,7 @@ Stamm \+ **t** (ohne ge-)
 | kommen | kommt | **ist** **ge**komm**en** | Sie ist spät gekommen. |
 | sein | **ist** | **ist** **gewesen** | Ich bin in Paris gewesen. |
 | schwimmen | schwimmt | **ist** **ge**schw**o**mm**en** | Wir sind im See geschwommen. |
-| surfen | surft | **ist** **ge**surf**t** | Er ist am Strand gesurft. |
+| Surfen On water, use sein. On the internet, use haben. | surft | **ist** **ge**surf**t** | Er ist am Strand gesurft. |
 
 ###### *5\. Trennbare Verben (+ haben / sein)*
 
