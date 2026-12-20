@@ -2085,6 +2085,9 @@ Grammar rule: When something other than the subject comes first (for example, ti
 | Nächstes Jahr wollen wir heiraten. | Next year, we want to get married. |
 | In Berlin wohnt meine Schwester. | My sister lives in Berlin. |
 
+![][image29]
+
+
 
 
 
