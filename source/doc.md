@@ -265,15 +265,15 @@ A verb is a word, which shows action or position or being. The original form of 
 
 These 3 verbs are used in **60% of German sentences**. "Sie" (formal you) always takes the plural form.
 
-|   | sein*to be* \+ NOM | haben*to have* \+ AKK | werden*to become* \+ NOM | wissen*to know* \+ AKK | tun*to do* \+ AKK |
-| :---- | :---- | :---- | :---- | :---- | :---- |
-| **ich** | **bin** | hab**e** | werd**e** | **weiß** | tu**e** |
-| **du** | **bist** | **hast** | w**i**r**st** | **weißt** | tu**st** |
-| **er/sie/es** | **ist** | **hat** | w**i**rd | **weiß** | tu**t** |
-| **wir** | **sind** | hab**en** | werd**en** | wiss**en** | tu**n** |
-| **ihr** | **seid** | hab**t** | werd**et** | wiss**t** | tu**t** |
-| **sie/Sie** | **sind** | hab**en** | werd**en** | wiss**en** | tu**n** |
-| **Beispiel** | *Er ist ein guter Lehrer.* | *Ich habe einen Bruder.* | *Sie wird eine gute Ärztin.* | *Ich weiß die Antwort.* | *Sie tut ihre Arbeit.* |
+|   | sein*to be* \+ NOM | sein → war (PAST) | haben*to have* \+ AKK | haben → hatte (PAST) | werden*to become* \+ NOM | wissen*to know* \+ AKK | tun*to do* \+ AKK |
+| :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| **ich** | **bin** | **war** | hab**e** | **hatte** | werd**e** | **weiß** | tu**e** |
+| **du** | **bist** | **warst** | **hast** | **hattest** | w**i**r**st** | **weißt** | tu**st** |
+| **er/sie/es** | **ist** | **war** | **hat** | **hatte** | w**i**rd | **weiß** | tu**t** |
+| **wir** | **sind** | **waren** | hab**en** | **hatten** | werd**en** | wiss**en** | tu**n** |
+| **ihr** | **seid** | **wart** | hab**t** | **hattet** | werd**et** | wiss**t** | tu**t** |
+| **sie/Sie** | **sind** | **waren** | hab**en** | **hatten** | werd**en** | wiss**en** | tu**n** |
+| **Beispiel** | *Er ist ein guter Lehrer.* |  | *Ich habe einen Bruder.* |  | *Sie wird eine gute Ärztin.* | *Ich weiß die Antwort.* | *Sie tut ihre Arbeit.* |
 
 ###### *Regular verbs e – st – t – en – t – en  OR* Present tense conjugation
 
@@ -640,21 +640,21 @@ Stamm \+ **t** (ohne ge-)
 
 ## 
 
-## sein and haben in the past → war / hatte
+## sein and haben in the → war / hatte
 
 | For sein and haben, Germans usually use the simple past (Präteritum), not the Perfekt. Ich war müde.  (more common than: Ich bin müde gewesen.) Ich hatte keine Zeit.  (more common than: Ich habe keine Zeit gehabt.) |
 | :---- |
 
  
 
-| Person | sein → war | haben → hatte | Example |
-| :---- | :---- | :---- | :---- |
-| **ich** | **war** | **hatte** | **Ich war gestern krank.** |
-| **du** | **warst** | **hattest** | **Wo warst du?** |
-| **er / sie / es** | **war** | **hatte** | **Sie hatte Kopfschmerzen.** |
-| **wir** | **waren** | **hatten** | **Wir waren im Urlaub.** |
-| **ihr** | **wart** | **hattet** | **Hattet ihr Spaß?** |
-| **sie / Sie** | **waren** | **hatten** | **Sie hatten kein Geld.** |
+| Person |  |  |
+| :---- | :---- | :---- |
+| **ich** |  |  |
+| **du** |  |  |
+| **er / sie / es** |  |  |
+| **wir** |  |  |
+| **ihr** |  |  |
+| **sie / Sie** |  |  |
 
 RB \- Conjugation – Present \- Past – Perfect
 
@@ -955,552 +955,6 @@ Case 6: Negative with kein
 | **gearbeitt** | **gearbeitet** | stem ends in \-t → \-et |
 | **Ich bin geschlafen.** | **Ich habe geschlafen.** | schlafen: no movement, no change |
 
-## German verbs
-
-German verbs
-
-**ist** \= Perfekt with sein (everything else uses hat).   ⚠ \= irregular / tricky form.   *Grey italic examples* were added because the original list had none.   **Brightly coloured rows** \= verbs already taught in class (yellow Nom · red Dat · green Akk · orange Dat \+ Akk).
-
-| Nom | nominative (yellow): only a subject, no object · der / ein / ich |
-| :---- | :---- |
-| **Gen** | genitive (pink): des / eines / meines |
-| **Dat** | dative (red): dem / einem / mir |
-| **Akk** | accusative (green): den / einen / mich |
-| **Dat \+ Akk** | mix: person in dative, thing in accusative (jdm etwas …) |
-| **Modal** | modal verb: no case of its own, the main verb decides |
-
- 
-
-###### *Everyday verbs*
-
-| lernen | lernte | hat gelernt | Miriam lernt Deutsch. | to learn | Akk |   |
-| :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| **machen** | machte | hat gemacht | Was macht ihr beruflich? | to make, do | **Akk** |   |
-| **studieren** | studierte | hat studiert | Ich studiere Medizin. | to study (at university) | **Akk** |   |
-| **sammeln** | sammelte | hat gesammelt | Sammeln Sie mehr Berufe. | to collect | **Akk** | ⚠ ich sammle |
-| **sprechen** | sprach | hat gesprochen | Welche Sprachen sprichst du? | to speak | **Akk** | ⚠ du sprichst, er spricht |
-| **kosten** | kostete | hat gekostet | Der Stuhl kostet nur 59 Euro. | to cost | **Akk** | ⚠ es kostet |
-| **kennen** | kannte | hat gekannt | Kennen Sie noch mehr Möbel? | to know (people, places, things) | **Akk** |   |
-| **planen** | plante | hat geplant | Sie planen ein Familienfest. Wer kommt? | to plan | **Akk** |   |
-| **zeichnen** | zeichnete | hat gezeichnet | Was zeichnet Lara? | to draw | **Akk** |   |
-| **sehen** | sah | hat gesehen | Ich sehe etwas\! Siehst du es auch? | to see | **Akk** | du siehst, er sieht |
-| **hören** | hörte | hat gehört | *Ich höre gern Musik.* | to hear, listen | **Akk** |   |
-| **fragen** | fragte | hat gefragt | Maja fragt: „Ist es aus Plastik?“ | to ask (a question) | **Akk** | jdn fragen (Ich frage dich.) |
-| **weiter\|fragen** | fragte weiter | hat weitergefragt | *Frag doch weiter\!* | to keep asking, ask further | **Akk** |   |
-| **nennen** | nannte | hat genannt | Wörter nennen: das Taschentuch | to name, call | **Akk** |   |
-| **notieren** | notierte | hat notiert | Dann suchen Sie einen Stift und notieren Sie. | to note down | **Akk** | ich notiere |
-| **lesen** | las | hat gelesen | Ich lese manchmal ein Buch. | to read | **Akk** | du liest, er liest |
-| **verstehen** | verstand | hat verstanden | (Ich) verstehe. | to understand | **Akk** | no ge-: prefix ver- |
-| **meinen** | meinte | hat gemeint | Also ich meine: Man darf im Garten grillen. | to think, reckon | **Akk** |   |
-| **wissen** | wusste | hat gewusst | Das weiß ich noch nicht. | to know (facts) | **Akk** | ich weiß, du weißt, er weiß |
-| **finden** | fand | hat gefunden | Ich finde den Garten schön. | to find; to think (opinion) | **Akk** | ⚠ du findest, er findet |
-| **vergessen** | vergaß | hat vergessen | Vergiss bitte nicht: Du musst heute noch die Wäsche waschen. | to forget | **Akk** | du vergisst |
-| **bestellen** | bestellte | hat bestellt | Ich bestelle online. | to order | **Akk** |   |
-| **zurück\|rufen** | rief zurück | hat zurückgerufen | Herr Martens hat angerufen. Ruf ihn doch bitte zurück. | to call back | **Akk** |   |
-| **an\|rufen** | rief an | hat angerufen | Ruf mich an\! · Rufst du mich aus Amsterdam noch mal an? | to call (on the phone) | **Akk** | \+ accusative |
-| **brauchen** | brauchte | hat gebraucht | Ich brauche einen Stift. · Jan braucht einen Kaffee. | to need | **Akk** | \+ accusative |
-| **packen** | packte | hat gepackt | in die Tasche packen · Ich packe den Laptop in die Tasche. · Ich packe einen Laptop in meine Tasche. | to pack, put | **Akk** | in \+ accusative (movement) |
-| **treffen** | traf | hat getroffen | *Ich treffe heute meine Freunde.* | to meet | **Akk** | du triffst, er trifft |
-| **lieben** | liebte | hat geliebt | Ich liebe Kickboxen. | to love | **Akk** |   |
-| **nerven** | nervte | hat genervt | Das nervt\! | to get on someone’s nerves | **Akk** | jdn nerven (Du nervst mich\!) |
-| **rauchen** | rauchte | hat geraucht | Bitte rauch nicht so viel\! | to smoke | **Akk** |   |
-| **an\|machen / aus\|machen** | machte an / machte aus | hat angemacht / hat ausgemacht | Mach doch bitte das Licht an. · Hast du das Licht ausgemacht? | to turn on / to turn off | **Akk** | er macht aus · aus\|machen also \= to arrange: Machen wir einen Termin aus? |
-| **versuchen / probieren** | versuchte / probierte | hat versucht / hat probiert | Ihr Start-up braucht Hilfe? Probieren Sie es aus\! · Ich versuche es. | to try | **Akk** | versucht: no ge- (prefix ver-) |
-| **verlieren** | verlor | hat verloren | Gestern habe ich mein Handy im Bus verloren. | to lose | **Akk** |   |
-| **legen** | legte | hat gelegt | *Ich lege das Buch auf den Tisch.* | to put, lay down | **Akk** |   |
-| **teilen** | teilte | hat geteilt | Berlin war bis 1989 in Ost- und Westberlin geteilt. | to divide, share | **Akk** |   |
-| **vermeiden** | vermied | hat vermieden | Das Ziel von Small Talk ist: Konflikte vermeiden. | to avoid | **Akk** | no ge-: prefix ver- · du vermeidest |
-| **beschreiben** | beschrieb | hat beschrieben | Eine Person beschreibt ein Bild. | to describe | **Akk** | no ge-: prefix be- |
-| **bedeuten** | bedeutete | hat bedeutet | Zu wenig Bewegung bedeutet für viele Menschen: Rückenschmerzen. | to mean | **Akk** | du bedeutest |
-| **benutzen** | benutzte | hat benutzt | Benutzen Sie immer die Treppe und nie den Aufzug\! | to use (= nutzen) | **Akk** | du benutzt |
-| **bezahlen** | bezahlte | hat bezahlt | Wir bezahlen alle nur 350 € Miete. | to pay | **Akk** | no ge-: prefix be- |
-| **öffnen** | öffnete | hat geöffnet | Ich kann die Datei nicht öffnen. | to open | **Akk** | du öffnest, er öffnet |
-| **reparieren** | reparierte | hat repariert | Kein Problem\! Das kann ich reparieren. | to repair | **Akk** |   |
-| **verschieben** | verschob | hat verschoben | Können wir den Termin verschieben? | to postpone | **Akk** |   |
-| **putzen** | putzte | hat geputzt | Putz bitte das Bad\! | to clean | **Akk** | du putzt |
-| **wischen** | wischte | hat gewischt | Wisch bitte den Boden\! | to wipe, mop | **Akk** |   |
-| **verwenden** | verwendete | hat verwendet | Verwenden Sie beim Small Talk oft „W-Fragen“\! | to use | **Akk** | no ge-: prefix ver- |
-| **stören** | störte | hat gestört | Das stört mich nicht. · Grillen auf dem Balkon: Das stört sehr. | to disturb | **Akk** |   |
-| **kaufen** | kaufte | hat gekauft | Ich habe eine Sonnenbrille gekauft. | to buy | **Akk** | regular · also jdm etwas kaufen (Dat \+ Akk) |
-| **waschen** | wusch | hat gewaschen | Am Sonntag habe ich die Wäsche gewaschen. | to wash | **Akk** | ⚠ du wäschst, er wäscht · sich die Hände waschen \= Dat \+ Akk (Ich wasche mir die Hände.) |
-| **ein\|laden** | lud ein | hat eingeladen | Gestern habe ich Freunde eingeladen. | to invite | **Akk** | ⚠ du lädst ein, er lädt ein |
-| **auf\|räumen** | räumte auf | hat aufgeräumt | Ich habe gestern den Schreibtisch aufgeräumt. | to tidy up | **Akk** | räumt auf |
-| **ab\|waschen** | wusch ab | hat abgewaschen | Ich habe gekocht, gegessen und abgewaschen. | to wash up, do the dishes | **Akk** | irregular · ⚠ du wäschst ab, er wäscht ab |
-| **gründen** | gründete | hat gegründet | eine Firma gründen | to found, establish | **Akk** |   |
-| **heiraten** | heiratete | hat geheiratet | *Er heiratet seine Freundin.* | to marry, get married | **Akk** | du heiratest, er heiratet |
-| **gewinnen** | gewann | hat gewonnen | einen Preis gewinnen · Gewinnen Sie ein „Anti-Sitz“-Bewegungs-Frisbee\! | to win | **Akk** |   |
-| **haben** | hatte | hat gehabt | *Ich habe einen Bruder.* | to have | **Akk** | du hast, er hat |
-| **nehmen** | nahm | hat genommen | *Ich nehme den Bus.* | to take | **Akk** | du nimmst, er nimmt |
-| **suchen** | suchte | hat gesucht | *Ich suche eine Wohnung.* | to search, look for | **Akk** |   |
-| **spielen** | spielte | hat gespielt | *Die Kinder spielen Fußball.* | to play | **Akk** | also without object |
-| **bekommen** | bekam | hat bekommen | *Ich habe einen Brief bekommen.* | to receive, get | **Akk** | ⚠ not "to become" (= werden) · no ge-: prefix be- |
-| **bauen** | baute | hat gebaut | *Sie bauen ein Haus.* | to build | **Akk** |   |
-| **erwarten** | erwartete | hat erwartet | *Ich erwarte einen Anruf.* | to expect | **Akk** | no ge-: prefix er- · du erwartest |
-| **erkennen** | erkannte | hat erkannt | *Ich habe dich nicht erkannt\!* | to recognise | **Akk** | no ge-: prefix er- · ⚠ mixed verb (like kennen → kannte) |
-| **holen** | holte | hat geholt | *Ich hole schnell Brot.* | to fetch, get | **Akk** |   |
-| **kriegen** | kriegte | hat gekriegt | *Ich habe eine E-Mail gekriegt.* | to get (informal \= bekommen) | **Akk** |   |
-| **entscheiden** | entschied | hat entschieden | *Ich kann mich nicht entscheiden.* | to decide | **Akk** | no ge-: prefix ent- · sich entscheiden für \+ Akk |
-| **rufen** | rief | hat gerufen | *Die Mutter ruft die Kinder.* | to call | **Akk** |   |
-| **schlagen** | schlug | hat geschlagen | *Man darf andere nicht schlagen.* | to hit | **Akk** | du schlägst, er schlägt |
-| **tun** | tat | hat getan | *Was kann ich für Sie tun?* | to do | **Akk** | ich tue, du tust, er tut |
-| **wählen** | wählte | hat gewählt | *Wir wählen einen neuen Präsidenten. · Wählen Sie eine Nummer.* | to choose; to vote; to dial | **Akk** |   |
-| **erinnern** | erinnerte | hat erinnert | *Erinnerst du mich morgen an den Termin? · Ich erinnere mich an dich.* | to remind; sich erinnern \= to remember | **Akk  (an \+ Akk)** | no ge-: prefix er- |
-| **bitten** | bat | hat gebeten | um Wiederholung bitten: Noch einmal, bitte. | to ask for, request | **Akk  (um \+ Akk)** | ⚠ du bittest, er bittet · jdn um etwas bitten |
-| **sich freuen (auf)** | freute sich | hat sich gefreut | Ich freue mich auf den Urlaub. · Ich freue mich auf dich\! | to look forward (to) | **Akk (sich)  \+ auf \+ Akk** |   |
-| **sich bedanken** | bedankte sich | hat sich bedankt | *Ich bedanke mich bei dir.* | to say thank you | **Akk (sich)  \+ bei \+ Dat** |   |
-| **reagieren auf** | reagierte | hat reagiert | *Er reagiert nicht auf meine E-Mail.* | to react to | **auf \+ Akk** |   |
-| **Verb** | **Präteritum (er/sie)** | **Perfekt** | **Example** | **English** | **Case** | **Notes** |
-| **antworten** | antwortete | hat geantwortet | Tom antwortet: „Nein.“ | to answer | **Dat** | ⚠ du antwortest, er antwortet · jdm antworten |
-| **helfen** | half | hat geholfen | Dein Blog hilft mir sehr. | to help | **Dat** | du hilfst, er hilft |
-| **gehören** | gehörte | hat gehört | Das ist mein Fahrrad. Es gehört mir. | to belong to | **Dat** | er gehört |
-| **fehlen** | fehlte | hat gefehlt | Leider gibt es kein Café. Das fehlt mir. | to be missing; to miss | **Dat** | er fehlt |
-| **folgen** | folgte | **ist** gefolgt | *Folgen Sie mir bitte\!* | to follow | **Dat** | ⚠ Perfekt with sein |
-| **dienen** | diente | hat gedient | *Das Geld dient einem guten Zweck.* | to serve | **Dat** |   |
-| **gelingen** | gelang | **ist** gelungen | *Der Kuchen ist mir gut gelungen.* | to succeed | **Dat** | ⚠ Perfekt with sein · usually es gelingt mir |
-| **raten** | riet | hat geraten | *Ich rate dir, mehr zu schlafen.* | to advise | **Dat** | du rätst, er rät |
-| **glauben** | glaubte | hat geglaubt | Ich glaube, Dorothea ist Jans Mutter. | to believe, think | **Dat \+ Akk** | jdm glauben (Ich glaube dir.) · etwas glauben (Ich glaube das.) |
-| **sagen** | sagte | hat gesagt | Tom sagt zu Maja: „Ich sehe etwas\!“ | to say | **Dat \+ Akk** | jdm etwas sagen |
-| **schreiben** | schrieb | hat geschrieben | *Ich schreibe meiner Freundin einen Brief.* | to write, spell | **Dat \+ Akk** |   |
-| **vor\|lesen** | las vor | hat vorgelesen | *Ich lese dem Kind eine Geschichte vor.* | to read aloud | **Dat \+ Akk** |   |
-| **schicken / senden** | schickte / sandte (also sendete) | hat geschickt / hat gesendet | Schicken Sie uns eine E-Mail mit Ihrer Idee\! | to send | **Dat \+ Akk** |   |
-| **zeigen** | zeigte | hat gezeigt | Ich möchte euch „mein“ Berlin zeigen. | to show | **Dat \+ Akk** |   |
-| **erklären** | erklärte | hat erklärt | Die Kundin erklärt das Problem. | to explain | **Dat \+ Akk** | no ge-: prefix er- · jdm etwas erklären |
-| **geben** | gab | hat gegeben | *Gib mir bitte das Buch.* | to give | **Dat \+ Akk** | du gibst, er gibt |
-| **bringen** | brachte | hat gebracht | *Bringst du mir einen Kaffee?* | to bring | **Dat \+ Akk** |   |
-| **leihen** | lieh | hat geliehen | *Kannst du mir dein Fahrrad leihen?* | to lend | **Dat \+ Akk** |   |
-| **lassen** | ließ | hat gelassen | *Lass mir bitte ein Stück Kuchen.* | to let; to leave (for someone) | **Dat \+ Akk** | du lässt, er lässt · often only Akk: Lass mich in Ruhe\! |
-| **erlauben** | erlaubte | hat erlaubt | *Meine Eltern erlauben mir das nicht.* | to allow | **Dat \+ Akk** | no ge-: prefix er- · jdm etwas erlauben |
-| **telefonieren mit** | telefonierte mit | hat telefoniert | Andrea telefoniert mit Jonas Klein. | to talk on the phone with | **mit \+ Dat** | mit \+ dative: mit dem Lehrer |
-| **zusammen\|leben** | lebte zusammen | hat zusammengelebt | Ja, wir leben zusammen. | to live together | **Nom** |   |
-| **arbeiten** | arbeitete | hat gearbeitet | Ich arbeite als Friseurin. | to work | **Nom** | ⚠ du arbeitest, er arbeitet |
-| **gehen** | ging | **ist** gegangen | Er kann nicht richtig gehen. | to go, walk | **Nom** |   |
-| **her\|kommen** | kam her | **ist** hergekommen | Komm doch mal her und hilf mir\! | to come here | **Nom** |   |
-| **fahren** | fuhr | **ist** gefahren | Er fährt gern Ski. | to drive, go (by vehicle) | **Nom** | ⚠ Sie fahren \= you drive (formal) or they drive · ⚠ du fährst, er fährt |
-| **lachen** | lachte | hat gelacht | Ich finde, sie sieht sehr freundlich aus: Sie lacht viel. | to laugh | **Nom** |   |
-| **schauen** | schaute | hat geschaut | Schau mal\! | to look | **Nom** |   |
-| **fern\|sehen** | sah fern | hat ferngesehen | Wann seht ihr heute fern? | to watch TV | **Nom** | ⚠ du siehst fern, er sieht fern |
-| **schlafen** | schlief | hat geschlafen | *Das Baby schläft.* | to sleep | **Nom** | du schläfst · ⚠ er schläft |
-| **stehen** | stand | hat gestanden | Das Flugzeug nach Zürich steht am Ausgang B48. | to stand | **Nom** |   |
-| **beginnen** | begann | hat begonnen | *Der Kurs beginnt um neun Uhr.* | to start, begin | **Nom** | no ge- at the start · opposite: enden |
-| **enden** | endete | hat geendet | Die Busfahrt endet an der Turmstraße. | to end | **Nom** |   |
-| **dauern** | dauerte | hat gedauert | Wie lange dauert das? · Es dauert von Freitag bis Sonntag. | to last | **Nom** |   |
-| **funktionieren** | funktionierte | hat funktioniert | Der Aufzug funktioniert nicht. | to work, function | **Nom** |   |
-| **sitzen** | saß | hat gesessen | Büromenschen sitzen zehn Stunden jeden Tag\! | to sit | **Nom** | Austria / Switzerland: ist gesessen · du sitzt |
-| **auf\|stehen** | stand auf | **ist** aufgestanden | Stehen Sie manchmal kurz auf\! · Ich bin heute zu spät aufgestanden. | to get up, stand up | **Nom** | er steht auf · no object · ⚠ Perfekt with sein |
-| **blicken** | blickte | hat geblickt | *Sie blickt aus dem Fenster.* | to glance, look | **Nom** |   |
-| **leben** | lebte | hat gelebt | *Ich lebe seit drei Jahren in Deutschland.* | to live | **Nom** |   |
-| **telegrafieren** | telegrafierte | hat telegrafiert | *Früher hat man oft telegrafiert.* | to telegraph | **Nom** | no ge-: \-ieren |
-| **fliehen** | floh | **ist** geflohen | *Viele Menschen sind aus ihrem Land geflohen.* | to flee | **Nom** | ⚠ Perfekt with sein |
-| **klingen** | klang | hat geklungen | *Das klingt gut\!* | to sound | **Nom** |   |
-| **treten** | trat | **ist** getreten | *Bitte treten Sie ein\!* | to step; to kick | **Nom** | ⚠ step: ist getreten · kick (+ Akk): hat getreten · du trittst |
-| **geschehen** | geschah | **ist** geschehen | *Was ist geschehen?* | to happen | **Nom** | ⚠ Perfekt with sein · \= passieren · es geschieht |
-| **werden** | wurde | **ist** geworden | *Ich werde Ärztin.* | to become | **Nom  (+ Nom)** | du wirst, er wird |
-| **denken** | dachte | hat gedacht | Dann habe ich gedacht: „Pelikane? Gibt es die wirklich hier?“ | to think | **Nom  (an \+ Akk)** |   |
-| **klopfen** | klopfte | hat geklopft | *Es klopft an der Tür.* | to knock | **Nom  (an \+ Akk)** |   |
-| **warten** | wartete | hat gewartet | *Ich warte auf den Bus.* | to wait | **Nom  (auf \+ Akk)** | du wartest |
-| **steigen** | stieg | **ist** gestiegen | auf einen Berg steigen | to climb, rise | **Nom  (auf \+ Akk)** |   |
-| **achten** | achtete | hat geachtet | *Achte bitte auf den Verkehr\!* | to pay attention (to) | **Nom  (auf \+ Akk)** | du achtest, er achtet |
-| **kommen** | kam | **ist** gekommen | Ich komme aus Eritrea. | to come | **Nom  (aus \+ Dat)** |   |
-| **kämpfen** | kämpfte | hat gekämpft | *Sie kämpfen für eine saubere Umwelt.* | to fight | **Nom  (für \+ Akk)** |   |
-| **wohnen** | wohnte | hat gewohnt | Arno und Lydia wohnen in Berlin. | to live (somewhere) | **Nom  (in \+ Dat)** |   |
-| **passieren** | passierte | **ist** passiert | Was ist passiert? | to happen | **Nom  (jdm: Dat)** | ⚠ sein, and no ge- because of \-ieren |
-| **chatten** | chattete | hat gechattet | *Ich chatte mit meiner Schwester.* | to chat | **Nom  (mit \+ Dat)** | ⚠ du chattest, er chattet |
-| **auf\|hören** | hörte auf | hat aufgehört | *Hör bitte auf\! · Um 17 Uhr höre ich mit der Arbeit auf.* | to stop | **Nom  (mit \+ Dat)** | er hört auf |
-
-Tips
-
-•      **kennen or wissen?** kennen \= to know a person, place or thing (Ich kenne Berlin). wissen \= to know a fact (Ich weiß, wo er wohnt).
-
-•  	**⚠ Sie fahren** can mean "you drive" (formal Sie, capital S) or "they drive" (sie). At the start of a sentence you can't see the difference, so use the context.
-
-•      **Perfekt: hat or ist?** Use ist for a change of place (gehen, fahren, kommen, fliegen) or a change of state (werden, aufstehen, sterben), and hat for everything else. ⚠ bleiben (ist geblieben) and passieren (ist passiert) also take sein. No ge- with be-, ver-, er- verbs (verstanden, besucht) or \-ieren verbs (notiert). Separable verbs put ge- in the middle (aufgeräumt, angerufen).
-
-•      **Dativ \+ Akkusativ:** the person is in Dativ, the thing in Akkusativ: Ich gebe dem Kind (Dat) einen Ball (Akk).
-
-•  	**Separable verbs (marked with \|):** the prefix goes to the end in the present (Er biegt nach rechts ab.) and ge- goes in the middle in the Perfekt (abgebogen, aufgemacht).
-
-•  	**Corrections to your case list:** sitzen and auf\|stehen take no object (Nom), not Dativ \+ Akkusativ. sagen is Dativ \+ Akkusativ (jdm etwas sagen), not only Dativ. sollen is a modal verb. bekommen \= to get / receive, not "to become" (that is werden). benutzen, kennen and gewinnen were listed twice.
-
-•      **Weak (regular) verbs:** Präteritum \= stem \+ \-te (machte), Perfekt \= ge- \+ stem \+ \-t (gemacht). Stems ending in \-t / \-d add \-e-: arbeitete, gearbeitet.
-
-•  	**Corrections to your weak-verb list:** erkennen (erkannte), senden (sandte) and the modal verbs können, dürfen, mögen, müssen are mixed verbs: they take \-te but change the vowel or drop the umlaut, so they are not fully regular. hängen is only weak with an object (Ich hängte das Bild auf); without one it is irregular (Das Bild hing). nützen is added as a note under nutzen and verdienen is under Geld verdienen.
-
-•      **Corrections to your strong-verb list:** brennen, bringen, denken, kennen, nennen, senden, verbringen and wissen are mixed verbs (vowel change \+ \-te: brachte, dachte), not purely strong. sollen and wollen are actually regular (sollte, wollte). (sich) ausziehen: ist ausgezogen only means "moved out"; "undressed" is hat sich ausgezogen. umziehen \= to move house (ist umgezogen); sich umziehen \= to change clothes (hat sich umgezogen).
-
-•      **Nicht trennbar (inseparable):** be-, er-, ge-, ver- (also ent-, emp-, miss-, zer-) stay on the verb, the stress is on the stem and the Partizip II has no ge-: bekommen → hat bekommen, erfinden → hat erfunden, gefallen → hat gefallen, verbessern → hat verbessert, besuchen → hat besucht.
-
-•      **Trennbar (separable):** the stress is on the prefix and ge- goes in the middle: ab\|holen → hat abgeholt, auf\|stehen → ist aufgestanden, ein\|kaufen → hat eingekauft, kennen\|lernen → hat kennengelernt, zurück\|rufen → hat zurückgerufen.
-
-###### *Travel and transport verbs (L10)*
-
-| Verb | Präteritum (er/sie) | Perfekt | Example | English | Case | Notes |
-| :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| **ab\|fliegen** | flog ab | **ist** abgeflogen | Fabian fliegt um kurz nach sechs ab. | to depart (by plane) | **Nom** |   |
-| **starten** | startete | **ist** gestartet | Mein Flug startet um 21 Uhr 30\. | to take off | **Nom** | ⚠ du startest, er startet |
-| **landen** | landete | **ist** gelandet | Die Maschine landet um kurz nach sechs. | to land | **Nom** | ⚠ du landest, er landet |
-| **an\|kommen** | kam an | **ist** angekommen | Wann kommst du dort an? | to arrive | **Nom** |   |
-| **ab\|fahren** | fuhr ab | **ist** abgefahren | Wo fährt der Zug ab? | to depart | **Nom** |   |
-| **fahren (von Bahnsteig …)** | fuhr | **ist** gefahren | *Der Zug fährt von Bahnsteig 3\.* | to depart (from platform …) | **Nom  (von \+ Dat)** |   |
-| **ein\|fahren** | fuhr ein | **ist** eingefahren | Der Zug fährt an Gleis 5 ein. · Die U3 fährt an Gleis 2 ein. | to arrive (train) | **Nom** |   |
-| **ein\|steigen** | stieg ein | **ist** eingestiegen | Ich steige in Kiel ein. | to get on | **Nom** |   |
-| **um\|steigen** | stieg um | **ist** umgestiegen | Ich steige in Hamburg um. | to change (trains) | **Nom** |   |
-| **aus\|steigen** | stieg aus | **ist** ausgestiegen | Ich steige in Berlin aus. | to get off | **Nom** |   |
-| **zurück\|kommen** | kam zurück | **ist** zurückgekommen | Wann kommst du morgen zurück? | to come back | **Nom** | movement |
-| **laufen** | lief | **ist** gelaufen | Lea ist einen Marathon gelaufen. | to run; to walk | **Nom** | movement · du läufst · ⚠ er läuft |
-| **weiter\|fahren** | fuhr weiter | **ist** weitergefahren | Am Mittwoch ist Lea nach Bregenz weitergefahren. | to move on, drive on | **Nom** |   |
-| **zurück\|fahren** | fuhr zurück | **ist** zurückgefahren | Gestern bin ich wieder nach Berlin zurückgefahren. | to go back | **Nom** |   |
-| **wandern** | wanderte | **ist** gewandert | Bist du schon einmal gewandert? | to hike | **Nom** |   |
-| **segeln** | segelte | **ist** gesegelt | Ich bin gesegelt. | to sail | **Nom** | from A to B |
-| **springen** | sprang | **ist** gesprungen | Bist du schon einmal gesprungen? | to jump | **Nom** |   |
-| **reisen** | reiste | **ist** gereist | Emil reist gern nach Rom. | to travel | **Nom** |   |
-| **bleiben** | blieb | **ist** geblieben | Sie sind lange auf dem Fest geblieben. | to stay | **Nom** | ⚠ no movement, but still sein\! |
-| **besuchen** | besuchte | hat besucht | Dort hat sie Freunde besucht. | to visit | **Akk** | no ge-: prefix be- |
-| **mieten** | mietete | hat gemietet | Am See kann man Boote mieten. | to rent | **Akk** |   |
-| **ab\|holen** | holte ab | hat abgeholt | Kannst du mich abholen? · Natürlich hole ich dich ab\! | to pick up | **Akk** |   |
-| **verpassen** | verpasste | hat verpasst | Ich bin zu spät aufgestanden und habe die U-Bahn verpasst. | to miss (a bus, a chance) | **Akk** |   |
-| **mit\|nehmen** | nahm mit | hat mitgenommen | In Deutschland darf man Hunde oft in ein Lokal mitnehmen. | to take along | **Akk** | du nimmst mit |
-| **mit\|bringen** | brachte mit | hat mitgebracht | Mein Sohn geht in die Grundschule. Er darf kein Handy mitbringen. | to bring along | **Akk** | also jdm etwas mitbringen (Dat \+ Akk) |
-| **parken** | parkte | hat geparkt | Hier darf man parken. | to park | **Akk** |   |
-| **schieben** | schob | hat geschoben | das Fahrrad schieben · Man darf im Park nicht Fahrrad fahren. Man muss das Fahrrad schieben. | to push | **Akk** |   |
-| **ab\|biegen** | bog ab | **ist** abgebogen | Vor dem Kaufhaus biegen Sie nach rechts ab. | to turn (off) | **Nom** | er biegt ab |
-| **fliegen** | flog | **ist** geflogen | *Wir fliegen nach Spanien.* | to fly | **Nom** | ⚠ Perfekt with sein (movement) |
-| **zusammen\|stoßen** | stieß zusammen | **ist** zusammengestoßen | *Zwei Autos sind zusammengestoßen.* | to collide | **Nom** | ⚠ Perfekt with sein · er stößt zusammen |
-
-💡 **Travel words: an Gleis 5** \= at platform 5 · **der nächste Halt** \= the next stop (nächst- always needs an ending).
-
-###### *7\. Work verbs (L20, Fokus Beruf)*
-
-| Verb | Präteritum (er/sie) | Perfekt | Example | English | Case | Notes |
-| :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| **beraten** | beriet | hat beraten | SUPS berät und hilft Start-ups. | to advise | **Akk** | du berätst, er berät |
-| **managen** | managte | hat gemanagt | *Sie managt ein großes Team.* | to manage | **Akk** |   |
-| **organisieren** | organisierte | hat organisiert | Ich kann die Arbeit planen und ein Team organisieren. | to organise | **Akk** |   |
-| **verbessern** | verbesserte | hat verbessert | Ich zeige euch, wie man den Workflow verbessert. | to improve | **Akk** |   |
-| **mit\|arbeiten** | arbeitete mit | hat mitgearbeitet | Ich habe in mehreren Start-ups im Silicon Valley mitgearbeitet. | to work (on), collaborate | **Nom  (in / an \+ Dat)** |   |
-| **transportieren** | transportierte | hat transportiert | Ihr möchtet etwas ins Ausland transportieren? | to transport | **Akk** |   |
-| **bieten** | bot | hat geboten | *Die Firma bietet mir einen Job.* | to offer | **Dat \+ Akk** | jdm etwas bieten |
-| **erfinden** | erfand | hat erfunden | *Wer hat das Telefon erfunden?* | to invent | **Akk** |   |
-| **kommunizieren** | kommunizierte | hat kommuniziert | Achim ist kommunikativ. Er kommuniziert gern. | to communicate | **Nom** |   |
-| **lösen** | löste | hat gelöst | Ich habe Probleme mit einem Computerprogramm. Kannst du sie lösen? | to solve | **Akk** |   |
-| **übernehmen** | übernahm | hat übernommen | Wer kann diese Aufgabe übernehmen? – Ich übernehme sie. | to take on, take over | **Akk** | er übernimmt |
-| **unterstützen** | unterstützte | hat unterstützt | Wer kann Walter unterstützen? – Ich kann ihm helfen. | to support | **Akk** | du unterstützt · careful: helfen takes Dat (ihm) |
-| **sich (um etwas) kümmern** | kümmerte sich | hat sich gekümmert | Ich kümmere mich darum. · Wer kümmert sich um das Problem? | to take care (of something) | **Akk (sich)  \+ um \+ Akk** |   |
-| **betreuen** | betreute | hat betreut | Als Account Manager betreue ich Kunden. | to look after | **Akk** | no ge-: prefix be- |
-| **präsentieren** | präsentierte | hat präsentiert | Sie machen eine Präsentation. \= Sie präsentieren etwas. | to present | **Akk** |   |
-| **melden** | meldete | hat gemeldet | *Bitte melden Sie uns den Schaden.* | to report | **Dat \+ Akk** |   |
-| **an\|bieten** | bot an | hat angeboten | Kann ich Ihnen meine Hilfe anbieten? | to offer | **Dat \+ Akk** | du bietest an, er bietet an |
-| **vor\|schlagen** | schlug vor | hat vorgeschlagen | Ich schlage Frau Kubern einen neuen Termin vor. | to suggest, propose | **Dat \+ Akk** | du schlägst vor, er schlägt vor |
-| **ab\|sagen** | sagte ab | hat abgesagt | Ich kann leider nicht kommen. Ich sage den Termin ab. | to cancel | **Dat \+ Akk** | er sagt ab · also jdm etwas absagen (Dat \+ Akk) |
-| **ab\|lehnen** | lehnte ab | hat abgelehnt | *Die Firma hat meine Bewerbung abgelehnt.* | to refuse, reject | **Akk** | er lehnt ab |
-| **beschäftigen** | beschäftigte | hat beschäftigt | *Die Firma beschäftigt 50 Mitarbeiter.* | to employ, occupy | **Akk** | no ge-: prefix be- · sich mit etwas beschäftigen \= to deal with |
-| **führen** | führte | hat geführt | *Sie führt ein kleines Restaurant.* | to lead, run | **Akk** |   |
-| **handeln** | handelte | hat gehandelt | *Die Firma handelt mit Kaffee.* | to act; to trade | **Nom  (mit \+ Dat)** | ich handle · es handelt sich um … \= it is about |
-
-###### *8\. Outdoors and rules verbs (L21)*
-
-| Verb | Präteritum (er/sie) | Perfekt | Example | English | Case | Notes |
-| :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| **werfen** | warf | hat geworfen | Da haben Leute ihren Müll einfach in den Wald geworfen. | to throw | **Akk** | du wirfst · er wirft |
-| **weg\|werfen** | warf weg | hat weggeworfen | Im Park darf man den Müll nicht wegwerfen. | to throw away | **Akk** | du wirfst weg |
-| **ab\|laden** | lud ab | hat abgeladen | Müll abladen ist hier verboten. | to dump, unload | **Akk** | du lädst ab |
-| **grillen** | grillte | hat gegrillt | Du möchtest grillen? Dann musst du alle Nachbarn fragen. | to barbecue | **Nom** | also with Akk: Würstchen grillen |
-| **zelten** | zeltete | hat gezeltet | Zelten erlaubt\! | to camp | **Nom** |   |
-| **baden** | badete | hat gebadet | Hier darf man baden. | to bathe, swim | **Nom** |   |
-| **nutzen** | nutzte | hat genutzt | Das Handy beim Fahren nutzen: Das ist megagefährlich. | to use | **Akk** | du nutzt · also: nützen (nützte, hat genützt) |
-| **tragen** | trug | hat getragen | Achtung\! Man muss hier einen Helm tragen. | to wear; to carry | **Akk** | du trägst · er trägt |
-| **angeln** | angelte | hat geangelt | *Am Wochenende angelt mein Opa am See.* | to fish | **Nom** | er angelt |
-| **wachsen** | wuchs | **ist** gewachsen | *Im Garten wachsen Tomaten.* | to grow | **Nom** | ⚠ Perfekt with sein (change of state) · du wächst, er wächst |
-
-💡 erlaubt, verboten, gefährlich and the signs are in **Part 1, sections 10–11** and **Part 2, section 28**.
-
-###### *9\. Clothes and shopping verbs (L22)*
-
-| Verb | Präteritum (er/sie) | Perfekt | Example | English | Case | Notes |
-| :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| **an\|ziehen** | zog an | hat angezogen | Viele Kleidungsstücke ziehen wir nur einmal an. | to put on (clothes) | **Akk** |   |
-| **an\|haben** | hatte an | hat angehabt | Der Junge hat eine Jeans an. | to wear, have on (= tragen) | **Akk** | du hast an |
-| **tauschen** | tauschte | hat getauscht | Manchmal tauschen wir auch die Kleidung. | to swap | **Akk** |   |
-| **nähen** | nähte | hat genäht | Ich nähe meine Sachen gern selbst. | to sew | **Akk** |   |
-| **selber machen** | machte selber | hat selber gemacht | *Die Tasche habe ich selber gemacht.* | to do it yourself | **Akk** |   |
-| **shoppen / ein\|kaufen** | shoppte / kaufte ein | hat geshoppt / hat eingekauft | *Am Samstag kaufe ich im Supermarkt ein.* | to shop | **Nom** |   |
-| **zusammen\|passen** | passte zusammen | hat zusammengepasst | Die gelbe Bluse und der blaue Rock passen nicht zusammen. | to go together | **Nom** |   |
-| **sich halten** | hielt sich | hat sich gehalten | Die Qualitätshosen halten sich oft sehr lang. | to last, keep | **Akk (sich)** | du hältst dich, er hält sich |
-| **passen** | passte | hat gepasst | *Die Hose passt mir nicht. · Passt dir Montag?* | to fit; to suit | **Dat** |   |
-| **gefallen (gefällt)** | gefiel | hat gefallen | Der Tierpark Berlin ist toll. Er gefällt mir sehr. | to please, like | **Dat** | singular: Das Kleid gefällt mir. · plural: Die Schuhe gefallen mir. · du gefällst, er gefällt |
-| **verkaufen** | verkaufte | hat verkauft | *Er verkauft sein Auto.* | to sell | **Akk** | no ge-: prefix ver- · also jdm etwas verkaufen (Dat \+ Akk) |
-| **zahlen** | zahlte | hat gezahlt | *Ich zahle dir das Geld morgen.* | to pay | **Dat \+ Akk** | often only Akk: Ich zahle die Miete. |
-| **sparen** | sparte | hat gespart | *Ich spare Geld für ein neues Fahrrad.* | to save (money) | **Akk** |   |
-| **wechseln** | wechselte | hat gewechselt | *Ich möchte Geld wechseln.* | to change, exchange | **Akk** | ich wechsle |
-| **gelten** | galt | hat gegolten | *Das Angebot gilt nur bis Montag.* | to be valid | **Nom** | es gilt |
-
-💡 The thing you like is the **subject** with gefallen: **Der Rock** gefällt mir. (= I like the skirt.) Plural: **Die Schuhe** gefallen mir.
-
-###### *10\. Meeting people and relationships*
-
-| Verb | Präteritum (er/sie) | Perfekt | Example | English | Case | Notes |
-| :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| **sein** | war | **ist** gewesen | *Ich bin Lehrerin. · Er ist ein guter Freund.* | to be | **Nom** | ich bin, du bist, er ist · second noun also in Nom (ein guter Freund) |
-| **heißen** | hieß | hat geheißen | *Wie heißt du? – Ich heiße Anna.* | to be called | **Nom** | du heißt, er heißt |
-| **kennen\|lernen** | lernte kennen | hat kennengelernt | Ich möchte gern Greta Thunberg kennenlernen. | to get to know, meet | **Akk** | er lernt kennen |
-| **vor\|stellen** | stellte vor | hat vorgestellt | *Darf ich Ihnen meine Frau vorstellen?* | to introduce | **Dat \+ Akk** |   |
-| **begegnen** | begegnete | **ist** begegnet | *Gestern bin ich meinem Lehrer begegnet.* | to encounter, meet by chance | **Dat** | ⚠ Perfekt with sein · say: be-GAYG-nen |
-| **ähneln** | ähnelte | hat geähnelt | *Du ähnelst deiner Mutter.* | to resemble | **Dat** |   |
-| **vertrauen** | vertraute | hat vertraut | *Ich vertraue dir.* | to trust | **Dat** | no ge-: prefix ver- |
-| **aus\|sehen** | sah aus | hat ausgesehen | Lenas Foto sieht lustig aus. | to look (like) | **Nom** | du siehst aus, er sieht aus |
-| **zusammen\|gehören** | gehörte zusammen | hat zusammengehört | Menschen und Tiere gehören zusammen. | to belong together | **Nom** | er gehört zusammen |
-| **küssen** | küsste | hat geküsst | *Er küsst seine Frau.* | to kiss | **Akk** | du küsst |
-| **entschuldigen** | entschuldigte | hat entschuldigt | *Entschuldigen Sie bitte\! · Ich entschuldige mich bei dir.* | to excuse; sich entschuldigen \= to apologise | **Akk** | no ge-: prefix ent- |
-| **sich unterhalten** | unterhielt sich | hat sich unterhalten | *Wir unterhalten uns über den Urlaub.* | to converse, chat | **Akk (sich)  \+ über \+ Akk** | not separable, no ge- · du unterhältst dich |
-
-###### *11\. Food and drink*
-
-| Verb | Präteritum (er/sie) | Perfekt | Example | English | Case | Notes |
-| :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| **essen** | aß | hat gegessen | *Ich esse einen Apfel.* | to eat | **Akk** | du isst, er isst |
-| **trinken** | trank | hat getrunken | *Ich trinke einen Kaffee.* | to drink | **Akk** |   |
-| **schmecken** | schmeckte | hat geschmeckt | *Die Suppe schmeckt mir sehr gut.* | to taste (good) | **Dat** |   |
-| **kochen** | kochte | hat gekocht | *Ich koche heute Spaghetti.* | to cook | **Akk** |   |
-| **frühstücken** | frühstückte | hat gefrühstückt | *Wir frühstücken um acht Uhr.* | to eat breakfast | **Nom** | not separable |
-| **schneiden** | schnitt | hat geschnitten | *Ich schneide das Brot.* | to cut | **Akk** |   |
-| **fressen** | fraß | hat gefressen | *Der Hund frisst sein Futter.* | to eat (animals) | **Akk** | du frisst, er frisst |
-
-###### *12\. Health and feelings*
-
-| Verb | Präteritum (er/sie) | Perfekt | Example | English | Case | Notes |
-| :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| **es geht** | es ging | **ist** gegangen | *Wie geht es dir? – Mir geht es gut.* | how someone is doing ("it goes") | **Dat** | ⚠ Perfekt with sein |
-| **weh\|tun** | tat weh | hat wehgetan | Aua, meine Ohren tun (mir) so weh\! | to hurt | **Dat** | es tut weh |
-| **schaden** | schadete | hat geschadet | *Rauchen schadet der Gesundheit.* | to harm | **Dat** |   |
-| **atmen** | atmete | hat geatmet | *Bitte ruhig atmen\!* | to breathe | **Nom** | du atmest, er atmet |
-| **sich erkälten** | erkältete sich | hat sich erkältet | *Ich habe mich erkältet.* | to catch a cold | **Akk (sich)** | no ge-: prefix er- |
-| **schmerzen** | schmerzte | hat geschmerzt | *Mein Knie schmerzt.* | to hurt | **Nom** | also with Akk: Das schmerzt mich. |
-| **stürzen** | stürzte | **ist** gestürzt | *Er ist vom Fahrrad gestürzt.* | to fall | **Nom** | ⚠ Perfekt with sein (movement) |
-| **fühlen** | fühlte | hat gefühlt | *Ich fühle mich heute nicht gut.* | to feel | **Akk** | sich fühlen \= to feel (well / ill) |
-| **ärgern** | ärgerte | hat geärgert | *Das ärgert mich\! · Ich ärgere mich über den Stau.* | to annoy; sich ärgern \= to be annoyed | **Akk** | sich ärgern über \+ Akk |
-| **hassen** | hasste | hat gehasst | *Ich hasse Montage.* | to hate | **Akk** | du hasst |
-| **hoffen** | hoffte | hat gehofft | *Ich hoffe, es geht dir gut.* | to hope | **Nom  (auf \+ Akk)** |   |
-| **fürchten** | fürchtete | hat gefürchtet | *Ich fürchte, das ist zu teuer. · Sie fürchtet sich vor Hunden.* | to fear | **Akk** | sich fürchten vor \+ Dat · du fürchtest |
-| **träumen** | träumte | hat geträumt | *Ich träume von einem Haus am Meer.* | to dream | **Nom  (von \+ Dat)** |   |
-| **lächeln** | lächelte | hat gelächelt | *Das Baby lächelt.* | to smile | **Nom** | ich lächle |
-| **weinen** | weinte | hat geweint | *Das Kind weint.* | to cry | **Nom** |   |
-| **fallen** | fiel | **ist** gefallen | *Ich bin auf der Treppe gefallen.* | to fall | **Nom** | ⚠ Perfekt with sein · du fällst, er fällt |
-
-###### *13\. Celebrations and life events (L24)*
-
-| Verb | Präteritum (er/sie) | Perfekt | Example | English | Case | Notes |
-| :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| **feiern** | feierte | hat gefeiert | Dort hat sie mit ihren Eltern Weihnachten gefeiert. | to celebrate | **Akk** |   |
-| **wünschen** | wünschte | hat gewünscht | Wünschen Sie ihnen alles Gute zum Weltknuddeltag. · Guten Tag\! Sie wünschen? – Eine Tasse Kaffee, bitte. | to wish | **Dat \+ Akk** |   |
-| **schaffen** | schaffte | hat geschafft | Das war alles nicht einfach. Aber wir haben es geschafft\! | to manage (to do), accomplish | **Akk** |   |
-| **bestehen** | bestand | hat bestanden | Ich habe heute den Führerschein bestanden. | to pass (an exam) | **Akk** | no ge-: prefix be- |
-| **beachten** | beachtete | hat beachtet | „Wir beachten unsere Mitmenschen zu wenig\!“ | to pay attention to | **Akk** | no ge-: prefix be- · du beachtest |
-| **umarmen** | umarmte | hat umarmt | *Ich umarme meine Freundin.* | to hug | **Akk** | not separable, no ge- · er umarmt |
-| **fasten** | fastete | hat gefastet | Ich mache einen Handyfasten-Tag. | to fast | **Nom** |   |
-| **faulenzen** | faulenzte | hat gefaulenzt | Lieber würde ich jetzt faulenzen und einen Burger essen. | to laze about | **Nom** | du faulenzt |
-| **sterben** | starb | **ist** gestorben | Mein Hund ist bei einem Unfall fast gestorben. | to die | **Nom** | ⚠ change of state → sein · du stirbst, er stirbt |
-| **geboren (sein)** | wurde geboren | **ist** geboren | Ich bin 1990 geboren. | born | **Nom** | with sein: Ich bin … geboren. |
-| **schenken** | schenkte | hat geschenkt | *Ich schenke meiner Mutter Blumen.* | to give (as a gift) | **Dat \+ Akk** |   |
-| **gratulieren** | gratulierte | hat gratuliert | Ich gratuliere euch ganz herzlich zur Hochzeit. | to congratulate | **Dat** | er gratuliert · no ge-: \-ieren · occasion with zu \+ Dat |
-| **danken** | dankte | hat gedankt | Hey, ich danke dir, Sofia\! | to thank | **Dat** | er dankt |
-| **statt\|finden** | fand statt | hat stattgefunden | Der Tag findet immer am 21\. Januar statt. | to take place | **Nom** | er findet statt |
-| **mit\|machen** | machte mit | hat mitgemacht | Der nächste Tag der Tierfreundschaft ist am 31\. Juli. Machen Sie doch mal mit\! | to join in | **Nom** | er macht mit |
-| **überraschen** | überraschte | hat überrascht | *Wir überraschen sie mit einer Party.* | to surprise | **Akk** | not separable, no ge- · du überraschst |
-| **beten** | betete | hat gebetet | *Viele Menschen beten vor dem Essen.* | to pray | **Nom** | du betest, er betet |
-
-💡 alles Gute (zum Geburtstag) and the other good wishes are in **Part 4, section 17**.
-
-###### *14\. Learning and the classroom*
-
-| Verb | Präteritum (er/sie) | Perfekt | Example | English | Case | Notes |
-| :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| **an\|kreuzen** | kreuzte an | hat angekreuzt | *Kreuzen Sie die richtige Antwort an.* | to tick, check a box | **Akk** |   |
-| **buchstabieren** | buchstabierte | hat buchstabiert | *Können Sie Ihren Namen buchstabieren?* | to spell | **Akk** | no ge-: \-ieren |
-| **zu\|hören** | hörte zu | hat zugehört | Hör (mir) bitte zu\! Ich rede mit dir. | to listen (to) | **Dat** | er hört zu |
-| **ein\|fallen** | fiel ein | **ist** eingefallen | *Mir fällt das Wort nicht ein.* | to occur to, come to mind | **Dat** | ⚠ Perfekt with sein · es fällt mir ein |
-| **erzählen** | erzählte | hat erzählt | *Erzähl mir eine Geschichte\!* | to tell | **Dat \+ Akk** | no ge-: prefix er- |
-| **an\|fangen** | fing an | hat angefangen | Übermorgen fängt mein Semester an. | to begin, start | **Akk** | du fängst an, er fängt an · also with Akk: den Kurs anfangen |
-| **nach\|sehen** | sah nach | hat nachgesehen | Sieh doch mal im Internet nach: Wann ist der nächste Autofreitag? | to check, look up | **Akk** | du siehst nach, er sieht nach |
-| **ergänzen** | ergänzte | hat ergänzt | *Ergänzen Sie die Sätze.* | to complete, add | **Akk** | no ge-: prefix er- |
-| **üben** | übte | hat geübt | *Ich übe jeden Tag Deutsch.* | to practise | **Akk** |   |
-| **lehren** | lehrte | hat gelehrt | *Sie lehrt Mathematik an der Uni.* | to teach | **Akk** |   |
-| **loben** | lobte | hat gelobt | *Die Lehrerin lobt die Schüler.* | to praise | **Akk** |   |
-| **sich konzentrieren** | konzentrierte sich | hat sich konzentriert | *Ich kann mich nicht konzentrieren.* | to concentrate | **Akk (sich)  \+ auf \+ Akk** | no ge-: \-ieren |
-| **diskutieren** | diskutierte | hat diskutiert | *Wir diskutieren über das Thema.* | to discuss | **Nom  (über \+ Akk)** | no ge-: \-ieren |
-| **berichten** | berichtete | hat berichtet | *Die Zeitung berichtet über den Unfall.* | to report | **Nom  (über \+ Akk)** | no ge-: prefix be- · du berichtest |
-| **bilden** | bildete | hat gebildet | *Bilden Sie Sätze.* | to form | **Akk** | du bildest, er bildet |
-| **kürzen** | kürzte | hat gekürzt | *Kürzen Sie den Text.* | to shorten | **Akk** |   |
-| **wiederholen** | wiederholte | hat wiederholt | *Können Sie das bitte wiederholen?* | to repeat | **Akk** | not separable, no ge- |
-
-###### *15\. Home and housework*
-
-| Verb | Präteritum (er/sie) | Perfekt | Example | English | Case | Notes |
-| :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| **um\|ziehen** | zog um | **ist** umgezogen | Unsere neue Wohnung ist super. Morgen ziehen wir um. | to move house; sich umziehen \= to change clothes | **Nom** | er zieht um · sich umziehen: hat sich umgezogen |
-| **auf\|machen** | machte auf | hat aufgemacht | Habt ihr die Fenster aufgemacht? | to open | **Akk** | er macht auf |
-| **zu\|machen** | machte zu | hat zugemacht | *Mach bitte die Tür zu.* | to close | **Akk** | er macht zu · opposite: aufmachen |
-| **raus\|bringen** | brachte raus | hat rausgebracht | Am Samstag habe ich den Müll rausgebracht. | to take out | **Akk** | er bringt raus |
-| **aus\|räumen** | räumte aus | hat ausgeräumt | Räum bitte die Spülmaschine aus\! | to empty, unload | **Akk** | er räumt aus |
-| **hängen** | hängte | hat gehängt | *Ich hänge das Bild an die Wand.* | to hang (something) | **Akk  (an \+ Akk)** | ⚠ without an object it is irregular: Das Bild hing / hat gehangen. |
-| **stellen** | stellte | hat gestellt | *Stell die Flasche in den Kühlschrank.* | to put (standing) | **Akk** |   |
-| **stecken** | steckte | hat gesteckt | *Ich stecke den Schlüssel in die Tasche.* | to insert, put | **Akk** |   |
-| **kleben** | klebte | hat geklebt | *Kleb das Foto ins Heft.* | to stick, glue | **Akk** |   |
-| **füllen** | füllte | hat gefüllt | *Füll bitte die Flasche mit Wasser.* | to fill | **Akk** |   |
-| **kühlen** | kühlte | hat gekühlt | *Den Saft bitte kühlen.* | to cool | **Akk** |   |
-| **drücken** | drückte | hat gedrückt | *Drücken Sie den grünen Knopf.* | to press | **Akk** |   |
-| **ein\|ziehen** | zog ein | **ist** eingezogen | *Wir ziehen nächste Woche in die neue Wohnung ein.* | to move in | **Nom  (in \+ Akk)** | ⚠ Perfekt with sein · er zieht ein |
-| **aus\|ziehen** | zog aus | **ist** ausgezogen | *Ich bin letzten Monat ausgezogen. · Ich ziehe mich aus.* | to move out; sich ausziehen \= to undress | **Nom** | ⚠ move out: ist ausgezogen · undress: hat sich ausgezogen |
-| **brennen** | brannte | hat gebrannt | *Das Licht brennt noch. · Das Haus hat gebrannt.* | to burn | **Nom** | ⚠ mixed verb: brannte, gebrannt |
-| **schließen** | schloss | hat geschlossen | *Schließ bitte die Tür\!* | to close | **Akk** | du schließt |
-| **laden** | lud | hat geladen | *Ich lade mein Handy.* | to load; to charge | **Akk** | du lädst, er lädt |
-| **liegen** | lag | hat gelegen | *Das Buch liegt auf dem Tisch.* | to lie (be lying) | **Nom** | ⚠ liegen (position) ↔ legen (movement) · South: ist gelegen |
-
-###### *16\. Modal verbs (with an infinitive at the end)*
-
-💡 Modal verbs have no case of their own: the main verb at the end decides (Du sollst **deinem Bruder** helfen. → Dat because of helfen).
-
-| Verb | Präteritum (er/sie) | Perfekt | Example | English | Case | Notes |
-| :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| **können** | konnte | hat gekonnt | Ich kann gut kochen. · Die Frau kann super tanzen\! | can, to be able to | **Modal** | ich kann, du kannst · ⚠ ich kann, er kann (no \-t) |
-| **wollen** | wollte | hat gewollt | Ich will Arzt werden. | to want (to) | **Modal** | ich will, du willst |
-| **mögen** | mochte | hat gemocht | Ich mag Kaffee. · Ich mag Hamburger. | to like | **Modal (+ Akk)** | ⚠ ich mag, du magst, er mag · mostly with a noun (Akk) |
-| **möchten** | wollte (möchten has no Präteritum) | (use wollen: hat gewollt) | Ich möchte einen Tee. · Möchten Sie einen Nusskuchen? | would like | **Modal** | ich möchte, du möchtest |
-| **dürfen** | durfte | hat gedurft | Hier darf man parken. · Darf man auf dem Balkon grillen? – Nein, das ist verboten. | to be allowed to, may | **Modal** | ich darf |
-| **müssen** | musste | hat gemusst | Man muss leise sein. · Darf er in der Wohnung rauchen? – Nein, er muss in den Garten gehen. | to have to, must | **Modal** | ich muss |
-| **sollen** | sollte | hat gesollt | Mein Arzt sagt, ich soll viele Übungen machen. | should, to be supposed to | **Modal** | ich soll, du sollst, er soll |
-
-💡 **möchten** is the polite form of mögen. Use it for ordering and wishes: Ich **möchte** … bitte.
-
-###### *17\. Verb \+ noun expressions*
-
-| Verb | Präteritum (er/sie) | Perfekt | Example | English | Case | Notes |
-| :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| **Hunger haben** | hatte Hunger | hat Hunger gehabt | Ich habe Hunger. · Miriam hat Hunger. · Ich habe so Hunger\! | to be hungry | **Akk** | haben \+ noun · ⚠ du hast, er hat |
-| **(keine) Zeit haben** | hatte (keine) Zeit | hat Zeit gehabt | Ich habe keine Zeit. · Hast du Zeit? – Ja, ich habe Zeit. | to have (no) time | **Akk** | haben \+ keine \+ noun |
-| **Lust haben (auf …)** | hatte Lust | hat Lust gehabt | Ich habe keine Lust. · Lust auf Schwimmbad? – Keine Lust. | to feel like (…) | **Akk  (auf \+ Akk)** |   |
-| **Spaß machen** | machte Spaß | hat Spaß gemacht | Das macht Spaß. · Ich liebe Radfahren. Das macht Spaß. | to be fun | **Akk** | also with Dat: Das macht mir Spaß. |
-| **da sein** | war da | **ist** da gewesen | Der Laptop ist da. · Ist Herr Meier da? · Herr Patschorke ist leider nicht da. | to be there | **Nom** |   |
-| **leise sein** | war leise | **ist** leise gewesen | Sei bitte leise\! · Ihr seid so laut. Seid bitte leise. Ich möchte lesen. | to be quiet | **Nom** | ihr seid leise |
-| **los sein** | war los | **ist** los gewesen | Was ist los? Kann ich Ihnen helfen? | to be going on | **Nom** | es ist los |
-| **recht haben** | hatte recht | hat recht gehabt | Ja, stimmt. Da hast du recht, Hennie. | to be right | **Nom** | recht is small here (not a noun) |
-| **geschieden sein** | war geschieden | **ist** geschieden gewesen | Wir sind geschieden. | to be divorced | **Nom** |   |
-| **Glück haben** | hatte Glück | hat Glück gehabt | Sie haben Glück\! | to be lucky | **Akk** | das Glück \= luck, Sg. |
-| **eine Pause machen** | machte eine Pause | hat eine Pause gemacht | Ich habe viel gearbeitet und keine Pause gemacht. | to take a break | **Akk** |   |
-| **einen Spaziergang machen** | machte einen Spaziergang | hat einen Spaziergang gemacht | Ich habe einen Spaziergang im Wald gemacht. | to go for a walk | **Akk** |   |
-| **(die) Zeitung lesen** | las Zeitung | hat Zeitung gelesen | Ich habe gestern Zeitung gelesen. | to read the newspaper | **Akk** |   |
-| **Hausaufgaben machen** | machte Hausaufgaben | hat Hausaufgaben gemacht | *Ich mache jetzt meine Hausaufgaben.* | to do homework | **Akk** |   |
-| **eine Serie schauen** | schaute eine Serie | hat eine Serie geschaut | *Abends schauen wir eine Serie.* | to watch a series | **Akk** |   |
-| **Sport machen** | machte Sport | hat Sport gemacht | Ich habe eine Stunde Sport gemacht. | to do sport | **Akk** |   |
-| **fertig sein (mit einer Aufgabe)** | war fertig | **ist** fertig gewesen | Ich bin fertig. | to be finished (with a task) | **Nom  (mit \+ Dat)** |   |
-| **in die Tasche packen** | packte in die Tasche | hat in die Tasche gepackt | Ich packe den Laptop in die Tasche. · Ich packe einen Laptop in meine Tasche. | to put into the bag | **Akk  (in \+ Akk)** | in \+ accusative (movement) |
-| **Geld verdienen** | verdiente Geld | hat Geld verdient | Ich will mit meinem Blog Geld verdienen. | to earn money | **Akk** | er verdient · no ge-: prefix ver- |
-| **einen Preis gewinnen** | gewann einen Preis | hat einen Preis gewonnen | *Sie hat einen Preis gewonnen.* | to win a prize | **Akk** |   |
-| **spazieren gehen** | ging spazieren | **ist** spazieren gegangen | Ich gehe spazieren. | to go for a walk | **Nom** |   |
-| **es gibt \+ accusative** | es gab | hat es gegeben | Es gibt einen Hafen. · Den Hamburger Hafengeburtstag gibt es schon sehr lange. | there is, there are | **Akk** | fixed expression: always es gibt \+ Akk (einen Hafen) · gibt es …? \= is there …? |
-| **es geht um \+ accusative** | es ging um | **ist** um … gegangen | Es geht um den Weltknuddeltag. · Es geht nicht nur um Freundschaft zwischen Menschen. | it’s about | **um \+ Akk** |   |
-| **eine Familie haben / keine Kinder haben** | hatte eine Familie / keine Kinder | hat … gehabt | *Sie haben eine große Familie. · Wir haben keine Kinder.* | to have a family / no children | **Akk** |   |
-| **gern tun** | tat gern | hat gern getan | Ich koche gern. | to like doing | **Nom** | gern \+ verb: Ich habe gern gekocht. |
-
-💡 Learn nouns and verbs together: die Zeitung **lesen**, eine Pause **machen**, einen Spaziergang **machen**.
-
-###### *18\. Daily routine and personal care*
-
-| Verb | Präteritum (er/sie) | Perfekt | Example | English | Case | Notes |
-| :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| **auf\|wachen** | wachte auf | **ist** aufgewacht | *Ich wache jeden Tag um sechs Uhr auf.* | to wake up | **Nom** | ⚠ Perfekt with sein (change of state) · er wacht auf |
-| **duschen** | duschte | hat geduscht | *Ich dusche morgens.* | to shower | **Nom** | also: sich duschen |
-| **bürsten** | bürstete | hat gebürstet | *Ich bürste mir die Haare.* | to brush | **Dat \+ Akk** | du bürstest · own body: mir die Haare |
-| **kämmen** | kämmte | hat gekämmt | *Sie kämmt sich die Haare.* | to comb | **Dat \+ Akk** | own body: sich (Dat) die Haare |
-| **föhnen** | föhnte | hat geföhnt | *Ich föhne mir die Haare.* | to blow-dry | **Dat \+ Akk** | own body: mir die Haare |
-| **sich beeilen** | beeilte sich | hat sich beeilt | *Beeil dich\! Der Bus kommt.* | to hurry | **Akk (sich)** | no ge-: prefix be- |
-| **sich setzen** | setzte sich | hat sich gesetzt | *Setzen Sie sich bitte\!* | to sit down | **Akk (sich)** | ⚠ sich setzen (movement) ↔ sitzen (position) |
-
-###### *19\. Free time and hobbies*
-
-| Verb | Präteritum (er/sie) | Perfekt | Example | English | Case | Notes |
-| :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| **fotografieren** | fotografierte | hat fotografiert | *Ich fotografiere gern Tiere.* | to photograph | **Akk** | no ge-: \-ieren |
-| **malen** | malte | hat gemalt | *Meine Tochter malt ein Bild.* | to paint | **Akk** |   |
-| **tanzen** | tanzte | hat getanzt | *Wir tanzen die ganze Nacht.* | to dance | **Nom** | du tanzt |
-| **joggen** | joggte | **ist** gejoggt | *Ich jogge jeden Morgen im Park.* | to jog | **Nom** | ⚠ ist gejoggt (also: hat gejoggt) |
-| **spazieren** | spazierte | **ist** spaziert | *Wir spazieren am Fluss entlang.* | to walk, stroll | **Nom** | ⚠ Perfekt with sein · usually: spazieren gehen |
-| **aus\|stellen** | stellte aus | hat ausgestellt | *Das Museum stellt Bilder von Picasso aus.* | to exhibit | **Akk** | er stellt aus |
-| **erleben** | erlebte | hat erlebt | *Im Urlaub habe ich viel erlebt.* | to experience | **Akk** | no ge-: prefix er- |
-| **sich interessieren** | interessierte sich | hat sich interessiert | *Ich interessiere mich für Musik.* | to be interested | **Akk (sich)  \+ für \+ Akk** | no ge-: \-ieren |
-| **entspannen** | entspannte | hat entspannt | *Am Wochenende entspanne ich mich.* | to relax | **Akk (sich)** | no ge-: prefix ent- |
-| **singen** | sang | hat gesungen | *Wir singen im Chor.* | to sing | **Akk** | also without object |
-| **schwimmen** | schwamm | **ist** geschwommen | *Im Sommer schwimme ich im See.* | to swim | **Nom** | ⚠ Perfekt with sein |
-| **reiten** | ritt | **ist** geritten | *Meine Tochter reitet gern.* | to ride (a horse) | **Nom** | ⚠ Perfekt with sein |
-| **genießen** | genoss | hat genossen | *Ich genieße den Urlaub.* | to enjoy | **Akk** | du genießt |
-| **fangen** | fing | hat gefangen | *Fang den Ball\!* | to catch | **Akk** | du fängst, er fängt |
-| **verbringen** | verbrachte | hat verbracht | *Wir verbringen das Wochenende am Meer.* | to spend (time) | **Akk** | no ge-: prefix ver- · ⚠ mixed verb |
-
-###### *20\. Verbs with fixed preposition \+ Akkusativ*
-
-💡 Certain German verbs require a specific preposition, which cannot always be translated literally from English. Learn **Verb \+ Preposition \+ Case** together.
-
-| Verb | Präteritum (er/sie) | Perfekt | Example | English | Case | Notes |
-| :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| **achten auf** | achtete auf | hat geachtet | Achte auf den Verkehr. | to pay attention to | **auf \+ Akk** |   |
-| **antworten auf** | antwortete auf | hat geantwortet | Ich antworte auf die Frage. | to reply to | **auf \+ Akk** | the person is Dat: Ich antworte dir. |
-| **arbeiten für** | arbeitete für | hat gearbeitet | Ich arbeite für eine Firma. | to work for | **für \+ Akk** |   |
-| **sich ärgern über** | ärgerte sich über | hat sich geärgert | Ich ärgere mich über den Lärm. | to be annoyed about | **über \+ Akk** |   |
-| **berichten über** | berichtete über | hat berichtet | Er berichtet über den Unfall. | to report on | **über \+ Akk** |   |
-| **sich bewerben um** | bewarb sich um | hat sich beworben | Ich bewerbe mich um eine Stelle. | to apply for | **um \+ Akk** | du bewirbst dich, er bewirbt sich |
-| **bitten um** | bat um | hat gebeten | Ich bitte um deine Hilfe. | to ask for | **um \+ Akk** |   |
-| **danken für** | dankte für | hat gedankt | Ich danke dir für das Geschenk. | to thank for | **für \+ Akk** | the person is Dat: dir |
-| **denken an** | dachte an | hat gedacht | Ich denke an meine Familie. | to think of | **an \+ Akk** |   |
-| **diskutieren über** | diskutierte über | hat diskutiert | Wir diskutieren über das Problem. | to discuss (about) | **über \+ Akk** |   |
-| **sich erinnern an** | erinnerte sich an | hat sich erinnert | Ich erinnere mich an meine Kindheit. | to remember | **an \+ Akk** |   |
-| **sich engagieren für** | engagierte sich für | hat sich engagiert | Er engagiert sich für die Umwelt. | to commit oneself to | **für \+ Akk** |   |
-| **sich entscheiden für** | entschied sich für | hat sich entschieden | Ich entscheide mich für das rote Kleid. | to decide on | **für \+ Akk** |   |
-| **sich entschuldigen für** | entschuldigte sich für | hat sich entschuldigt | Ich entschuldige mich für meinen Fehler. | to apologise for | **für \+ Akk** | the person: bei \+ Dat (see section 21\) |
-| **erfahren durch (von)** | erfuhr durch / von | hat erfahren | Ich habe durch einen Freund davon erfahren. | to learn through / find out about | **durch \+ Akk** | ⚠ the usual fixed pair is erfahren von \+ Dat (von dem Unfall erfahren); durch \+ Akk \= through whom |
-| **sich freuen auf** | freute sich auf | hat sich gefreut | Ich freue mich auf den Urlaub. | to look forward to | **auf \+ Akk** | something in the future |
-| **sich freuen über** | freute sich über | hat sich gefreut | Ich freue mich über das Geschenk. | to be happy about | **über \+ Akk** | something now or in the past |
-| **glauben an** | glaubte an | hat geglaubt | Ich glaube an dich. | to believe in | **an \+ Akk** |   |
-| **sich gewöhnen an** | gewöhnte sich an | hat sich gewöhnt | Ich gewöhne mich an das Wetter. | to get used to | **an \+ Akk** | Perfekt: gewöhnt (no extra ge-) |
-| **es handelt sich um** | es handelte sich um | es hat sich um … gehandelt | Es handelt sich um ein Problem. | to be about, concern | **um \+ Akk** |   |
-| **sich informieren über** | informierte sich über | hat sich informiert | Ich informiere mich über den Kurs. | to find out about | **über \+ Akk** |   |
-| **sich interessieren für** | interessierte sich für | hat sich interessiert | Ich interessiere mich für Musik. | to be interested in | **für \+ Akk** |   |
-| **sich kümmern um** | kümmerte sich um | hat sich gekümmert | Ich kümmere mich um meine Kinder. | to take care of | **um \+ Akk** |   |
-| **lachen über** | lachte über | hat gelacht | Wir lachen über den Witz. | to laugh about | **über \+ Akk** |   |
-| **schreiben an** | schrieb an | hat geschrieben | Ich schreibe an meinen Freund. | to write to | **an \+ Akk** | also without an: Ich schreibe meinem Freund (Dat). |
-| **sprechen über** | sprach über | hat gesprochen | Wir sprechen über das Wetter. | to speak about | **über \+ Akk** |   |
-| **sorgen für** | sorgte für | hat gesorgt | Er sorgt für seine Familie. | to take care of, provide for | **für \+ Akk** |   |
-| **sich sorgen um** | sorgte sich um | hat sich gesorgt | Sie sorgt sich um ihre Kinder. | to worry about | **um \+ Akk** |   |
-| **sich unterhalten über** | unterhielt sich über | hat sich unterhalten | Wir unterhalten uns über den Film. | to talk about | **über \+ Akk** |   |
-| **sich verlieben in** | verliebte sich in | hat sich verliebt | Er verliebt sich in seine Kollegin. | to fall in love with | **in \+ Akk** |   |
-| **warten auf** | wartete auf | hat gewartet | Ich warte auf den Bus. | to wait for | **auf \+ Akk** |   |
-| **besorgt sein um** | war besorgt um | **ist** besorgt gewesen | Ich bin besorgt um meine Mutter. | to be worried about | **um \+ Akk** |   |
-
-###### *21\. Verbs with fixed preposition \+ Dativ*
-
-| Verb | Präteritum (er/sie) | Perfekt | Example | English | Case | Notes |
-| :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| **an\|fangen mit** | fing mit … an | hat angefangen | Ich fange mit der Arbeit an. | to begin with | **mit \+ Dat** | separable: mit … an |
-| **beginnen mit** | begann mit | hat begonnen | Wir beginnen mit dem Unterricht. | to begin with | **mit \+ Dat** |   |
-| **sich beschäftigen mit** | beschäftigte sich mit | hat sich beschäftigt | Ich beschäftige mich mit der Grammatik. | to occupy oneself with | **mit \+ Dat** |   |
-| **bestehen aus** | bestand aus | hat bestanden | Das Team besteht aus fünf Spielern. | to consist of | **aus \+ Dat** |   |
-| **diskutieren mit** | diskutierte mit | hat diskutiert | Ich diskutiere mit meinem Freund. | to discuss with | **mit \+ Dat** |   |
-| **ein\|laden zu** | lud zu … ein | hat eingeladen | Ich lade dich zu meiner Party ein. | to invite to | **zu \+ Dat** | the person is Akk: dich |
-| **erzählen von** | erzählte von | hat erzählt | Sie erzählt von ihrer Reise. | to tell about | **von \+ Dat** |   |
-| **sich entschuldigen bei** | entschuldigte sich bei | hat sich entschuldigt | Ich entschuldige mich bei meinem Lehrer. | to apologise to | **bei \+ Dat** |   |
-| **fragen nach** | fragte nach | hat gefragt | Er fragt nach dem Weg. | to ask about | **nach \+ Dat** |   |
-| **gratulieren zu** | gratulierte zu | hat gratuliert | Ich gratuliere dir zu deinem Geburtstag. | to congratulate on | **zu \+ Dat** | the person is Dat: dir |
-| **gehören zu** | gehörte zu | hat gehört | Er gehört zu unserer Gruppe. | to belong to (a group) | **zu \+ Dat** |   |
-| **hören von** | hörte von | hat gehört | Ich habe von dem Unfall gehört. | to hear about / from | **von \+ Dat** | more natural: vom Unfall (von dem \= vom) |
-| **interessiert sein an** | war interessiert an | **ist** interessiert gewesen | Ich bin an diesem Kurs interessiert. | to be interested in | **an \+ Dat** | compare: sich interessieren für \+ Akk |
-| **sprechen mit** | sprach mit | hat gesprochen | Ich spreche mit meinem Lehrer. | to speak with | **mit \+ Dat** |   |
-| **telefonieren mit** | telefonierte mit | hat telefoniert | Ich telefoniere mit meiner Mutter. | to talk on the phone with | **mit \+ Dat** |   |
-| **teil\|nehmen an** | nahm an … teil | hat teilgenommen | Ich nehme an dem Kurs teil. | to participate in | **an \+ Dat** | du nimmst teil · an dem \= am |
-| **träumen von** | träumte von | hat geträumt | Ich träume von einem Haus. | to dream of / about | **von \+ Dat** |   |
-| **sich unterhalten mit** | unterhielt sich mit | hat sich unterhalten | Ich unterhalte mich mit meinem Freund. | to converse with | **mit \+ Dat** |   |
-| **überzeugt sein von** | war überzeugt von | **ist** überzeugt gewesen | Ich bin von seiner Idee überzeugt. | to be convinced of | **von \+ Dat** |   |
-| **sich verabschieden von** | verabschiedete sich von | hat sich verabschiedet | Ich verabschiede mich von meinen Freunden. | to say goodbye to | **von \+ Dat** |   |
-| **sich verstehen mit** | verstand sich mit | hat sich verstanden | Ich verstehe mich gut mit meinem Bruder. | to get along with | **mit \+ Dat** |   |
-| **Vertrauen haben zu** | hatte Vertrauen zu | hat Vertrauen gehabt | Ich habe Vertrauen zu meinem Arzt. | to have trust in | **zu \+ Dat** |   |
-| **ab\|hängen von** | hing von … ab | hat abgehangen | Das hängt von dem Wetter ab. | to depend on | **von \+ Dat** | more natural: vom Wetter (von dem \= vom) |
-
  
 
 **How to solve:**   
@@ -1572,7 +1026,14 @@ Die Kirchen (Nominativ (subject, plural) )gefallen (Verb ) ihm (Dativ ).
 
   ![][image4]
 
-## 
+## Preposition Country: 
+
+| nach  | Wohin  | Exception:  in die Turkei/Schweiz/USA |  |
+| :---- | :---- | :---- | :---- |
+| in  | Wo? | In Munchen. *Exception*:  In die Turkei/Schweiz/USA ODER Aus der Turkei/Schweiz/aus den USA | SDMA |
+| Aus | Woher? |                                                                                                                                        Exception:  Aus der Turkei/Schweiz/aus den USA |  |
+
+## Preposition: Time and Dates 
 
 ## Dativ Preposition
 
@@ -2375,6 +1836,8 @@ The umlaut "ü" makes all the difference.\!
 
 * ## Satzbau
 
+## ![][image24]![][image25]![][image26]![][image27]![][image28]
+
 | Modal verbs (können, wollen, müssen, sollen …) — two verbs |  |
 | :---- | :---- |
 | **MODAL STATEMENT Subject (who?)** \+ **Modal verb (can / want / must)** \+ **other info** \+ **Main verb (end)** | **Ich** **kann** **Deutsch** **sprechen.** *I can speak German.* |
@@ -2621,6 +2084,11 @@ Grammar rule: When something other than the subject comes first (for example, ti
 | Am Wochenende kaufen wir ein. | At the weekend, we go shopping. |
 | Nächstes Jahr wollen wir heiraten. | Next year, we want to get married. |
 | In Berlin wohnt meine Schwester. | My sister lives in Berlin. |
+
+
+
+
+
 
 
 
