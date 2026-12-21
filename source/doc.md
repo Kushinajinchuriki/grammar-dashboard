@@ -1267,6 +1267,112 @@ Summary.
 * Two-way: Wo? \= dative / Wohin? \= accusative. Memory Trick: A A H U U V I N Z (an, auf, hinter, unter, über, vor, in, neben, zwischen)   
 * 6 mandatory contractions: zum, zur, am, im, beim, vom.
 
+## Adjective endings: neuer / neue / neues
+
+An adjective **before** a noun gets an ending. An adjective **after** ist/sind gets no ending.
+
+**Rules**  
+**1\.** After ist/sind: no ending. *Der Computer ist neu.*
+
+**2\.** After der/die/das: **\-e** (plural **\-en**).
+
+**3\.** After ein/kein/mein: the adjective shows the gender, because "ein" can't (**\-er** for der, **\-es** for das).
+
+**4\.** Plural without an article: **\-e**.
+
+| after … | maskulin | feminin | neutrum | Plural |
+| :---- | :---- | :---- | :---- | :---- |
+| **der / die / das** | der neu**e** Computer | die neu**e** Lampe | das neu**e** Telefon | die neu**en** Bücher |
+| **ein / kein / mein** | ein neu**er** Computer | eine neu**e** Lampe | ein neu**es** Telefon | keine neu**en** Bülcher |
+| **no article** | — | — | — | neu**e** Bücher |
+
+**Examples**  
+·         Das ist ein neu**er** Computer.
+
+·         Das ist eine neu**e** Lampe.
+
+·         Das ist ein neu**es** Telefon.
+
+·         Das sind neu**e** Bücher.
+
+·         Das Telefon ist neu.
+
+**nicht vs. kein**  
+kein \= nicht \+ ein. Use kein for a noun with ein or no article. Use nicht for everything else.
+
+| Use | When | Example |
+| :---- | :---- | :---- |
+| **kein** | noun with ein/eine | **Das ist ein Computer. → Das ist kein Computer.** |
+| **keine** | plural noun, no article | **Das sind Bücher. → Das sind keine Bücher.** |
+| **nicht** | adjective | **Der Computer ist nicht neu.** |
+| **nicht** | verb | **Ich arbeite nicht.** |
+| **nicht** | noun with der/die/das or mein | **Das ist nicht mein Computer.** |
+| **nicht** | name | **Das ist nicht Peter.** |
+
+**Adjectives**
+
+| Deutsch | English | Gegenteil | English |
+| :---- | :---- | :---- | :---- |
+| **neu** | new | **alt** | old |
+| **jung** | young | **alt** | old |
+| **groß** | big, tall | **klein** | small |
+| **lang** | long | **kurz** | short |
+| **hoch (hohe)** | high | **niedrig** | low |
+| **breit** | wide | **schmal** | narrow |
+| **dick** | thick, fat | **dünn** | thin |
+| **schwer** | heavy | **leicht** | light |
+| **schwierig** | difficult | **einfach** | easy |
+| **schnell** | fast | **langsam** | slow |
+| **teuer (teure)** | expensive | **billig / günstig** | cheap |
+| **gut** | good | **schlecht** | bad |
+| **schön** | beautiful | **hässlich** | ugly |
+| **warm** | warm | **kalt** | cold |
+| **hell** | bright | **dunkel (dunkle)** | dark |
+| **laut** | loud | **leise** | quiet |
+| **voll** | full | **leer** | empty |
+| **nah** | near | **weit** | far |
+| **früh** | early | **spät** | late |
+| **richtig** | right | **falsch** | wrong |
+| **sauber** | clean | **schmutzig** | dirty |
+| **gesund** | healthy | **krank** | ill |
+| **glücklich** | happy | **traurig** | sad |
+| **interessant** | interesting | **langweilig** | boring |
+| **stark** | strong | **schwach** | weak |
+| **reich** | rich | **arm** | poor |
+| **nass** | wet | **trocken** | dry |
+| **offen** | open | **geschlossen** | closed |
+| **frei** | free (seat) | **besetzt** | taken |
+| **fleißig** | hard-working | **faul** | lazy |
+| **bequem** | comfortable | **unbequem** | uncomfortable |
+| **ledig** | single | **verheiratet** | married |
+| **freundlich** | friendly | **unfreundlich** | unfriendly |
+| **wichtig** | important | **unwichtig** | unimportant |
+| **müde** | tired | **kaputt** | broken |
+| **hungrig** | hungry | **fertig** | finished, ready |
+| **durstig** | thirsty | **praktisch** | practical |
+| **nett** | nice | **modern** | modern |
+| **lustig** | funny | **gemütlich** | cosy |
+| **ruhig** | calm, quiet | **lecker** | tasty |
+| **pünktlich** | on time | **bekannt** | well-known |
+| **zufrieden** | satisfied | **berühmt** | famous |
+| **höflich** | polite | **sicher** | safe, sure |
+| **toll / super** | great | **schrecklich** | terrible |
+| **möglich** | possible | **typisch** | typical |
+| **bunt** | colourful | **ganz** | whole |
+
+   
+**Colours**  
+rot, blau, grün, gelb, schwarz, weiß, grau, braun, orange, rosa, lila lila **(orange, rosa, lila: no ending)**
+
+**Spelling changes**
+
+| Rule | Adjectives | Example |
+| :---- | :---- | :---- |
+| **\-el → drops e** | dunkel, flexibel | **ein dunkler Bleistift** |
+| **\-er after au/eu → drops e** | teuer, sauer | **ein teurer Drucker** |
+| **hoch → hoh-** | hoch | **ein hohes Regal** |
+| **no ending at all** | rosa, lila, orange, beige | **ein lila Stuhl** |
+
 ## Adjektive: Komparativ und Superlativ
 
 | \+ Grundform | Aber \++ Komparativ (-er) | \+++ Superlativ (am … \-(e)sten) | English |
