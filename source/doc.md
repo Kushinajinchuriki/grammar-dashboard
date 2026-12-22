@@ -1399,13 +1399,13 @@ Summary.
 An adjective **before** a noun gets an ending. An adjective **after** ist/sind gets no ending.
 
 **Rules**  
-**1\.** After ist/sind: no ending. *Der Computer ist neu.*
+**1.** After ist/sind: no ending. *Der Computer ist neu.*
 
-**2\.** After der/die/das: **\-e** (plural **\-en**).
+**2\.** After der/die/das: **\-e** (plural **\-en**).   Der neue Computer. Die neuen Bücher. 
 
-**3\.** After ein/kein/mein: the adjective shows the gender, because "ein" can't (**\-er** for der, **\-es** for das).
+**3\.** After ein/kein/mein: the adjective shows the gender, because "ein" can't (**\-er** for der, **\-es** for das).  Das ist ein neu**er** Computer.
 
-**4\.** Plural without an article: **\-e**.
+**4\.** Plural without an article: **\-e**. Das sind neue Bücher. 
 
 | after … | maskulin | feminine | neutrum | Plural |
 | :---- | :---- | :---- | :---- | :---- |
