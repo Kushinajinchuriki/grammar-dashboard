@@ -1407,7 +1407,7 @@ An adjective **before** a noun gets an ending. An adjective **after** ist/sind g
 
 **4\.** Plural without an article: **\-e**.
 
-| after … | maskulin | feminin | neutrum | Plural |
+| after … | maskulin | feminine | neutrum | Plural |
 | :---- | :---- | :---- | :---- | :---- |
 | **der / die / das** | der neu**e** Computer | die neu**e** Lampe | das neu**e** Telefon | die neu**en** Bücher |
 | **ein / kein / mein** | ein neu**er** Computer | eine neu**e** Lampe | ein neu**es** Telefon | keine neu**en** Bülcher |
@@ -1423,6 +1423,33 @@ An adjective **before** a noun gets an ending. An adjective **after** ist/sind g
 ·         Das sind neu**e** Bücher.
 
 ·         Das Telefon ist neu.
+
+**Akkusativ**  
+**Main idea:** The object of the sentence (after haben, brauchen, möchten, nehmen, es gibt) is in the Akkusativ.
+
+**1\.** Only **masculine** changes: der → den, ein → einen, kein → keinen, mein → meinen.
+
+**2\.** Masculine adjectives get **\-en**.
+
+**3\.** Feminine, neuter and plural stay the same as Nominativ.
+
+ 
+
+|   | maskulin | feminin | neutrum | Plural |
+| :---- | :---- | :---- | :---- | :---- |
+| **Nominativ** | ein alt**er** Fernseher | eine neu**e** Lampe | ein modern**es** Radio | keine klein**en** Zimmer |
+| **Akkusativ** | ein**en** alt**en** Fernseher | eine neu**e** Lampe | ein modern**es** Radio | keine klein**en** Zimmer |
+| **with der** | d**en** alt**en** Fernseher | die neu**e** Lampe | das modern**e** Radio | die klein**en** Zimmer |
+
+ 
+
+Ich habe ein**en** alt**en** Fernseher.
+
+Ich brauche ein**en** Parkplatz.
+
+Es gibt kein**en** Schreibtisch.
+
+Ich nehme d**en** Stuhl. (but: **Der** Stuhl ist neu.)
 
 **nicht vs. kein**  
 kein \= nicht \+ ein. Use kein for a noun with ein or no article. Use nicht for everything else.
