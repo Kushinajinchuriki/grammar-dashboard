@@ -1,9 +1,121 @@
+
+
+**[four cases	2](#four-cases)**
+
+[**AKK/DATIV rule	3**](#akk/dativ-rule)
+
+[**Gender and articles	4**](#gender-and-articles)
+
+[der / ein / kein	4](#der-/-ein-/-kein)
+
+[Definite articles (bestimmter Artikel)	4](#definite-articles-\(bestimmter-artikel\))
+
+[Indefinite articles (unbestimmter Artikel)	4](#indefinite-articles-\(unbestimmter-artikel\))
+
+[Negative article (kein)	5](#negative-article-\(kein\))
+
+[Rule: no article	5](#rule:-no-article)
+
+[**Pronouns	5**](#pronouns)
+
+> > > [Informal vs. formal “you”	6](#informal-vs.-formal-“you”)
+
+[**Possessive articles (mein, dein, sein…)	6**](#possessive-articles-\(mein,-dein,-sein…\))
+
+> > > [Which possessive? (Nominativ forms)	6](#which-possessive?-\(nominativ-forms\))
+
+[**der-words: welch- and dies-	8**](#der-words:-welch--and-dies-)
+
+[**Relative pronouns (Relativpronomen)	8**](#relative-pronouns-\(relativpronomen\))
+
+[**Everything in Nom/Akk	9**](#everything-in-nom/akk)
+
+[**Verb Conjugations (Verbkonjugationen)	10**](#verb-conjugations-\(verbkonjugationen\))
+
+> > > [Irregular	10](#irregular)
+
+> > > [Regular verbs e – st – t – en – t – en  OR Present tense conjugation	10](#regular-verbs-e-–-st-–-t-–-en-–-t-–-en-or-present-tense-conjugation)
+
+> > > [Regular (extra \-e- rule) e – est – et – en – et – en	13](#regular-\(extra--e--rule\)-e-–-est-–-et-–-en-–-et-–-en)
+
+> > > [Regular (Only \-t Rule): e – t – t – en – t – en	14](#regular-\(only--t-rule\):-e-–-t-–-t-–-en-–-t-–-en)
+
+> > > [(e → i / ie) Stem-changing verbs e – st – t – en – t – en	14](#\(e-→-i-/-ie\)-stem-changing-verbs-e-–-st-–-t-–-en-–-t-–-en)
+
+> > > [(a → ä) Stem-changing verbs e – st – t – en – t – en	16](#\(a-→-ä\)-stem-changing-verbs-e-–-st-–-t-–-en-–-t-–-en)
+
+> > > [Modal verbs	16](#modal-verbs)
+
+> > > [replacing nouns with personal pronouns (Personalpronomen).	17](#replacing-nouns-with-personal-pronouns-\(personalpronomen\).)
+
+> > > [Präteritum (Simple Past)	18](#präteritum-\(simple-past\))
+
+[Perfekt	19](#perfekt)
+
+> > > [Perfect of Regular or weak verbs: Regelmäßige Verben (+ haben)	19](#perfect-of-regular-or-weak-verbs:-regelmäßige-verben-\(+-haben\))
+
+> > > [3\. Verben auf \-ieren	20](#3.-verben-auf--ieren)
+
+> > > [Perfect of Irregular or strong verbs:  Unregelmäßige Verben (+haben/sein)	20](#perfect-of-irregular-or-strong-verbs:-unregelmäßige-verben-\(+haben/sein\))
+
+> > > [a) mit haben	20](#a\)-mit-haben)
+
+> > > [b)	21](#b\))
+
+> > > [5\. Trennbare Verben (+ haben / sein)	21](#5.-trennbare-verben-\(+-haben-/-sein\))
+
+> > > [6\. Perfekt mit Modalverben	22](#6.-perfekt-mit-modalverben)
+
+[sein and haben in the → war / hatte	22](#sein-and-haben-in-the-→-war-/-hatte)
+
+> > > [Perfect Tense (Perfekt)	24](#perfect-tense-\(perfekt\))
+
+> > > [es gibt \+ Akkusativ (fixed expression )	33](#es-gibt-+-akkusativ-\(fixed-expression-\))
+
+> > > [gefällt/gefallen \+ Dativ	34](#gefällt/gefallen-+-dativ)
+
+[Preposition Country:	35](#preposition-country:)
+
+[Preposition: Time and Dates	36](#preposition:-time-and-dates)
+
+[Dativ Preposition	36](#dativ-preposition)
+
+[Akkusativ Preposition	39](#akkusativ-preposition)
+
+[Wechsel präpositionen	41](#wechsel-präpositionen)
+
+[Adjective endings: neuer / neue / neues	59](#adjective-endings:-neuer-/-neue-/-neues)
+
+[Adjektive: Komparativ und Superlativ	62](#adjektive:-komparativ-und-superlativ)
+
+> > > [Making comparisons (Vergleiche)	63](#making-comparisons-\(vergleiche\))
+
+> > > [Opposites, and the same idea in the comparative	64](#opposites,-and-the-same-idea-in-the-comparative)
+
+[German Conjunctions & Connectors	64](#german-conjunctions-&-connectors)
+
+> > > [1\. Word order: the three groups	64](#1.-word-order:-the-three-groups)
+
+> > > [2\. Connectors by meaning	65](#2.-connectors-by-meaning)
+
+> > > [3\. Two-part connectors (Zweiteilige Konnektoren)	67](#3.-two-part-connectors-\(zweiteilige-konnektoren\))
+
+> > > [4\. Easily confused	67](#4.-easily-confused)
+
+> > > [Imperative	67](#imperative)
+
+> > > [Konjunktiv II	76](#konjunktiv-ii)
+
+[4\. The spoken short form	77](#4.-the-spoken-short-form)
+
+[● Satzbau	81](#satzbau)
+
 **Colour key**
 
 | Nominativ | Akkusativ | Dativ | Genitiv |
 | :---: | :---: | :---: | :---: |
 
-# **four cases**
+# **four cases** {#four-cases}
 
 | Case | Job in the sentence | Question |  |
 | :---- | :---- | :---- | :---- |
@@ -13,7 +125,7 @@
 | **Dat** indirect object |  | Wem? | If you can say “to” someone in English (I give the book to him), it’s usually Dativ. |
 | **Gen** | possession | Wessen? | “of” / ’s (the car of the man \= the man’s car). |
 
-# **AKK/DATIV rule**
+# **AKK/DATIV rule** {#akk/dativ-rule}
 
 | Question | Meaning | Case | Typical verbs |
 | :---- | :---- | :---- | :---- |
@@ -34,11 +146,11 @@
 * **Dativ** \= the person receiving or benefiting. Common verbs: helfen, danken, gefallen, gehören, geben, schenken, zeigen.  
   * Trick: if you can say "*to*" someone in English (I give the book *to him*), it's usually Dativ.
 
-# **Gender and articles**
+# **Gender and articles** {#gender-and-articles}
 
 **Every noun has a grammatical gender:  DER is HE.   DIE is SHE.   DAS is IT.**
 
-## **der / ein / kein**
+## **der / ein / kein** {#der-/-ein-/-kein}
 
 | Case | Masculine (der) | Feminine (die) | Neuter (das) | Plural (die) |
 | :---- | :---: | :---: | :---: | :---: |
@@ -49,7 +161,7 @@
 
 — \= no indefinite plural article.   \+ noun \-n \= Dativ plural noun ending.   \+ noun \-(e)s \= Genitiv masc./neuter noun ending.
 
-## **Definite articles (bestimmter Artikel)**
+## **Definite articles (bestimmter Artikel)** {#definite-articles-(bestimmter-artikel)}
 
 | Case | Masculine | Feminine | Neuter | Plural |
 | :---- | :---: | :---: | :---: | :---: |
@@ -58,7 +170,7 @@
 | **Dat** | **dem** | **der** | **dem** | **den (+n)** |
 | **Gen** | **des (+s/-es)** | **der** | **des (+s/-es)** | **der** |
 
-## **Indefinite articles (unbestimmter Artikel)**
+## **Indefinite articles (unbestimmter Artikel)** {#indefinite-articles-(unbestimmter-artikel)}
 
 | Case | Masculine | Feminine | Neuter | Plural |
 | :---- | :---: | :---: | :---: | :---: |
@@ -67,7 +179,7 @@
 | **Dat** | **einem** | **einer** | **einem** | **— (+n)** |
 | **Gen** | **eines (+s/-es)** | **einer** | **eines (+s/-es)** | **—** |
 
-## **Negative article (kein)**
+## **Negative article (kein)** {#negative-article-(kein)}
 
 | Case | Masculine | Feminine | Neuter | Plural |
 | :---- | :---: | :---: | :---: | :---: |
@@ -76,7 +188,7 @@
 | **Dat** | **keinem** | **keiner** | **keinem** | **keinen (+n)** |
 | **Gen** | **keines (+s/-es)** | **keiner** | **keines (+s/-es)** | **keiner** |
 
-## **Rule: no article**
+## **Rule: no article** {#rule:-no-article}
 
 With **training, lessons, work and feelings** like hunger, there is no article:
 
@@ -86,7 +198,7 @@ With **training, lessons, work and feelings** like hunger, there is no article:
 
 •    Sie hat Deutschunterricht. (She has German class.)
 
-# **Pronouns**
+# **Pronouns** {#pronouns}
 
 •	Personal pronoun: replaces a noun (person, place, animal, thing) so you don’t repeat it.
 
@@ -123,7 +235,7 @@ With **training, lessons, work and feelings** like hunger, there is no article:
 
 •	Sie / Ihnen / Ihr with a capital letter in the middle of a sentence \= formal “you / your”.
 
-###### *Informal vs. formal “you”*
+###### *Informal vs. formal “you”* {#informal-vs.-formal-“you”}
 
 du \= one person you know well · ihr \= several people you know well · Sie \= polite/formal, for one or more people.
 
@@ -134,7 +246,7 @@ du \= one person you know well · ihr \= several people you know well · Sie \= 
 | **Dativ** | **dir** | **euch** | **Ihnen** |
 | **Possessive (base)** | **dein** | **euer** | **Ihr** |
 
-# **Possessive articles (mein, dein, sein…)**
+# **Possessive articles (mein, dein, sein…)** {#possessive-articles-(mein,-dein,-sein…)}
 
 Possessives take the same endings as ein / kein. Feminine and plural add \-e in Nom/Akk.
 
@@ -142,19 +254,19 @@ Possessives take the same endings as ein / kein. Feminine and plural add \-e in 
 
 •	euer drops its middle e when an ending is added: euer → eure, euren, eurem…
 
-###### *Which possessive? (Nominativ forms)*
+###### *Which possessive? (Nominativ forms)* {#which-possessive?-(nominativ-forms)}
 
 | Person | English | Mask. *Nominativ* | Neut. *Nominativ* | Fem. *Nominativ* | Plural *Nominativ* | Hindi/Urdu hint |
 | :---- | :---- | :---: | :---: | :---: | :---: | :---- |
-| **ich** | my | **mein** | **mein** | **meine** | **meine** | mera |
-| **du** | your (informal) | **dein** | **dein** | **deine** | **deine** | tumhara |
-| **er** | his | **sein** | **sein** | **seine** | **seine** | uska |
-| **es** | its | **sein** | **sein** | **seine** | **seine** | uska |
-| **sie** | her | **ihr** | **ihr** | **ihre** | **ihre** | uska (female) |
-| **wir** | our | **unser** | **unser** | **unsere** | **unsere** | hamara |
-| **ihr** | your (you all) | **euer** | **euer** | **eure** | **eure** | tum logo ka |
-| **sie** | their | **ihr** | **ihr** | **ihre** | **ihre** | unka |
-| **Sie** | your (formal) | **Ihr** | **Ihr** | **Ihre** | **Ihre** | aapka / aap logo ka |
+| **ich** | my | **mein** | **mein** | **meine** | **meine** | mera/ my |
+| **du** | your (informal) | **dein** | **dein** | **deine** | **deine** | Tumhara . your |
+| **er** | his | **sein** | **sein** | **seine** | **seine** | Uska his |
+| **es** | its | **sein** | **sein** | **seine** | **seine** | Uska his  |
+| **sie** | her | **ihr** | **ihr** | **ihre** | **ihre** | uska (female) her |
+| **wir** | our | **unser** | **unser** | **unsere** | **unsere** | Hamara our  |
+| **ihr** | your (you all) | **euer** | **euer** | **eure** | **eure** | tum logo ka your |
+| **sie** | their | **ihr** | **ihr** | **ihre** | **ihre** | Unka their |
+| **Sie** | your (formal) | **Ihr** | **Ihr** | **Ihre** | **Ihre** | aapka / aap logo ka your |
 
 ###### 
 
@@ -186,7 +298,7 @@ Possessives take the same endings as ein / kein. Feminine and plural add \-e in 
 | **Dat** | **unserem** | **unserem** | **unserer** | **unseren** *\+ noun \-n* |   | **eurem** | **eurem** | **eurer** | **euren** *\+ noun \-n* |
 | **Gen** | **unseres** *\+ noun \-(e)s* | **unseres** *\+ noun \-(e)s* | **unserer** | **unserer** |   | **eures** *\+ noun \-(e)s* | **eures** *\+ noun \-(e)s* | **eurer** | **eurer** |
 
-# **der-words: welch- and dies-**
+# **der-words: welch- and dies-** {#der-words:-welch--and-dies-}
 
 welch- and dies- copy the last letter of the definite article in every case.
 
@@ -200,7 +312,7 @@ welch- and dies- copy the last letter of the definite article in every case.
 
  
 
-# **Relative pronouns (Relativpronomen)**
+# **Relative pronouns (Relativpronomen)** {#relative-pronouns-(relativpronomen)}
 
 A relative pronoun starts a relative clause. It gives extra information about a noun (English: who / which / that / whose).
 
@@ -233,7 +345,7 @@ A relative pronoun starts a relative clause. It gives extra information about a 
 
 •	Die Kinder, denen ich das Buch gebe, sind nett.   (Dat plural – I give to them)
 
-# **Everything in Nom/Akk**
+# **Everything in Nom/Akk** {#everything-in-nom/akk}
 
 All the words that can stand in front of a noun in the Nominativ – one line per gender, like: er \= der / ein / mein / kein …
 
@@ -255,13 +367,13 @@ All the words that can stand in front of a noun in the Nominativ – one line pe
 
  
 
-# **Verb Conjugations (Verbkonjugationen)**
+# **Verb Conjugations (Verbkonjugationen)** {#verb-conjugations-(verbkonjugationen)}
 
 A verb is a word, which shows action or position or being. The original form of a verb is called the “infinitive form”. This infinitive form is conjugated according to the subject of the sentence and is called conjugated form. The conjugation depends upon the number and person. 
 
 * Conjugation of plural never ever changes and it remains same for all the 1-4 categories. 
 
-###### *Irregular*
+###### *Irregular* {#irregular}
 
 These 3 verbs are used in **60% of German sentences**. "Sie" (formal you) always takes the plural form.
 
@@ -275,7 +387,7 @@ These 3 verbs are used in **60% of German sentences**. "Sie" (formal you) always
 | **sie/Sie** | **sind** | **waren** | hab**en** | **hatten** | werd**en** | wiss**en** | tu**n** |
 | **Beispiel** | *Er ist ein guter Lehrer.* |  | *Ich habe einen Bruder.* |  | *Sie wird eine gute Ärztin.* | *Ich weiß die Antwort.* | *Sie tut ihre Arbeit.* |
 
-###### *Regular verbs e – st – t – en – t – en  OR* Present tense conjugation
+###### *Regular verbs e – st – t – en – t – en  OR* Present tense conjugation {#regular-verbs-e-–-st-–-t-–-en-–-t-–-en-or-present-tense-conjugation}
 
 80% of German verbs are regular
 
@@ -338,7 +450,7 @@ These 3 verbs are used in **60% of German sentences**. "Sie" (formal you) always
 | **sie/Sie** | steig**en** … *ein* | steig**en** … *aus* | steig**en** … *um* | ruf**en** … *an* | komm**en** … *an* | flieg**en** … *ab* |
 | **Beispiel** | *Ich steige in den Bus ein.* | *Er steigt am Hauptbahnhof aus.* | *Du steigst in Köln um.* | *Ich rufe meine Mutter an.* | *Wir kommen um 10 Uhr in Berlin an.* | *Das Flugzeug fliegt um 14 Uhr ab.* |
 
-######  *Regular (extra \-e- rule) e – est – et – en – et – en* 
+######  *Regular (extra \-e- rule) e – est – et – en – et – en*  {#regular-(extra--e--rule)-e-–-est-–-et-–-en-–-et-–-en}
 
 With **du, er/es/sie and ihr**, After removing –en put an extra –e. if the verb ends with   
 –d …finden  
@@ -356,21 +468,21 @@ With **du, er/es/sie and ihr**, After removing –en put an extra –e. if the v
 | **sie/Sie** | find**en** | arbeit**en** | antwort**en** |  |  | find**en** *statt* | land**en** | start**en** |
 | **Beispiel** | *Ich finde den Schlüssel nicht.* | *Er arbeitet in Berlin.* | *Sie antwortet dem Lehrer.* |  |  | *Die Party findet am Samstag statt.* | *Das Flugzeug landet pünktlich.* | *Das Flugzeug startet um 9 Uhr.* |
 
-###### *Regular (Only \-t Rule): e – t – t – en – t – en* 
+###### *Regular (Only \-t Rule): e – t – t – en – t – en*  {#regular-(only--t-rule):-e-–-t-–-t-–-en-–-t-–-en}
 
 verbs, which end with –s, \-ss, \-β, \-z, after removing –en, they take only –t ending with **du**.
 
-|  | heißen *to be called* \+ NOM | sitzen *to sit* nil | fressen,s |
-| :---- | :---- | :---- | :---- |
-| ich | heiß**e** | sitz**e** |  |
-| du | heiß**t** | sitz**t** |  |
-| er/sie/es  | heiß**t** | sitz**t** |  |
-| wir | heiß**en** | sitz**en** |  |
-| ihr | heiß**t** | sitz**t** |  |
-| sie/Sie | heiß**en** | sitz**en** |  |
-|  | *Er heißt Peter.* | *Du sitzt auf dem Stuhl.* |  |
+|  | heißen *to be called* \+ NOM | sitzen *to sit* nil | fressen,s | tanzen *to dance* |
+| :---- | :---- | :---- | :---- | :---- |
+| ich | heiß**e** | sitz**e** |  | tanz**e** |
+| du | heiß**t** | sitz**t** |  | tanz**t** |
+| er/sie/es  | heiß**t** | sitz**t** |  | tanz**t** |
+| wir | heiß**en** | sitz**en** |  | tanz**en** |
+| ihr | heiß**t** | sitz**t** |  | tanz**t** |
+| sie/Sie | heiß**en** | sitz**en** |  | tanz**en** |
+|  | *Er heißt Peter.* | *Du sitzt auf dem Stuhl.* |  |  |
 
-###### *(e → i / ie) Stem-changing verbs e – st – t – en – t – en* 
+###### *(e → i / ie) Stem-changing verbs e – st – t – en – t – en*  {#(e-→-i-/-ie)-stem-changing-verbs-e-–-st-–-t-–-en-–-t-–-en}
 
 |   | geben *to give* \+ D \+ AKK | helfen *to help* \+ D | sprechen *to speak* \+ AKK  | vergessen *to forget* \+ AKK | werden *to become* \+ NOM | essen *to eat* \+ AKK | fressen *to eat (animals)* \+ AKK | sterben *to die* nil | gelten *to be valid* nil | brechen *to break* \+ AKK | treffen *to meet* \+ AKK |
 | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
@@ -414,7 +526,7 @@ verbs, which end with –s, \-ss, \-β, \-z, after removing –en, they take onl
 * gelten: er gilt, no extra t.  
 *  treten/eintreten: the stem also doubles the t (du trittst, er tritt).
 
-###### *(a → ä) Stem-changing verbs e – st – t – en – t – en* 
+###### *(a → ä) Stem-changing verbs e – st – t – en – t – en*  {#(a-→-ä)-stem-changing-verbs-e-–-st-–-t-–-en-–-t-–-en}
 
 |   | fallen *to fall* nil | schlagen *to hit* \+ AKK | halten *to hold* \+ AKK | fangen *to catch* \+ AKK | anfangen *to begin* \+ AKK | Laden *to load, charge* \+ AKK | einladen *to invite* \+ AKK | fahren *to drive / go* | abfahren *to depart* no object |
 | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
@@ -440,7 +552,7 @@ laden: ihr ladet (extra e because the stem ends in d).
 | **sie/Sie** | schlaf**en** | schlaf**en** *ein* | lauf**en** |  | trag**en** | wasch**en** | gefall**en** |
 | **Beispiel** | *Er schläft lange.* | *Das Baby schläft ein.* | *Sie läuft jeden Morgen.* |  | *Sie trägt einen Mantel.* | *Er wäscht das Auto.* | *Das Kleid gefällt mir.* |
 
-###### *Modal verbs*
+###### *Modal verbs* {#modal-verbs}
 
 Ø – st – Ø – en – t – en  
 Exception: möchten: e – est – e – en – et –  er möchte ends in \-e, not \-t.
@@ -464,20 +576,32 @@ Exception: möchten: e – est – e – en – et –  er möchte ends in \-e, 
   * b. Möglichkeit (possibility)  Kannst du jetzt arbeiten?   
   * c. Erlaubnis (permission): Kann ich morgen nicht arbeiten?    
 
-     
+   
+
+###### *Others*
+
+|   | sammeln *to collect* \+ AKK |
+| :---- | :---- |
+| **ich** | samm**le** |
+| **du** | sammel**st** |
+| **er/sie/es** | sammel**t** |
+| **wir** | sammel**n** |
+| **ihr** | sammel**t** |
+| **sie/Sie** | sammel**n** |
+
 trennbare Verben (separable verbs)
 
-|   | mitmachen *to take part* nil | zusammengehören *to belong together* nil |
-| :---- | :---- | :---- |
-| **ich** | mach**e** *mit* | gehör**e** *zusammen* |
-| **du** | mach**st** *mit* | gehör**st** *zusammen* |
-| **er/sie/es** | mach**t** *mit* | gehör**t** *zusammen* |
-| **wir** | mach**en** *mit* | gehör**en** *zusammen* |
-| **ihr** | mach**t** *mit* | gehör**t** *zusammen* |
-| **sie/Sie** | mach**en** *mit* | gehör**en** *zusammen* |
-| **Beispiel** | *Machst du beim Kurs mit?* | *Die Schuhe gehören zusammen.* |
+|   | mitmachen *to take part* nil | zusammengehören *to belong together* nil | sammeln *to collect* \+ AKK |
+| :---- | :---- | :---- | :---- |
+| **ich** | mach**e** *mit* | gehör**e** *zusammen* | samm**le** |
+| **du** | mach**st** *mit* | gehör**st** *zusammen* | sammel**st** |
+| **er/sie/es** | mach**t** *mit* | gehör**t** *zusammen* | sammel**t** |
+| **wir** | mach**en** *mit* | gehör**en** *zusammen* | sammel**n** |
+| **ihr** | mach**t** *mit* | gehör**t** *zusammen* | sammel**t** |
+| **sie/Sie** | mach**en** *mit* | gehör**en** *zusammen* | sammel**n** |
+| **Beispiel** | *Machst du beim Kurs mit?* | *Die Schuhe gehören zusammen.* |  |
 
-###### *replacing nouns with personal pronouns (Personalpronomen).* 
+###### *replacing nouns with personal pronouns (Personalpronomen).*  {#replacing-nouns-with-personal-pronouns-(personalpronomen).}
 
 nouns can replace pronouns,
 
@@ -495,7 +619,7 @@ das → es,
 | Das Rathaus gefällt ihr. | Die Märkte gefallen ihm. |
 | Die Altstadt gefällt ihnen. | Die Schlösser gefallen ihnen. |
 
-###### *Präteritum (Simple Past)*
+###### *Präteritum (Simple Past)* {#präteritum-(simple-past)}
 
 There are two types of verbs:  
  1\. Regular or weak.   
@@ -522,7 +646,7 @@ Past of Irregular / Strong verbs.
 | **ihr** | frag**tet** (you all asked) | **antwortetet** (you all answered) | k**amt** (you all came) | g**ingt** (you all went) |
 | **sie/Sie** | frag**ten** (they / you (formal) asked) | **antworteten** (they / you (formal) answered) | k**amen** (they / you (formal) came) | g**ingen** (they / you (formal) went) |
 
-##### Perfekt
+##### Perfekt {#perfekt}
 
  1\. **Regular or weak:** fixed rule, takes helping (sein and haben).   
 	one perfect form and comes at the end of the sentence.   
@@ -534,7 +658,7 @@ Very few verbs take ‘sein’ as a helping verb.
 
 •       Er **ist** nach Spanien **ge**g**angen**.
 
-###### *Perfect of Regular or weak verbs: Regelmäßige Verben (+ haben)*
+###### *Perfect of Regular or weak verbs: Regelmäßige Verben (+ haben)* {#perfect-of-regular-or-weak-verbs:-regelmäßige-verben-(+-haben)}
 
 | ge \+ Stamm \+ t Endet der Stamm auf \-t oder \-d, kommt ein e dazu: arbeit-en → gearbeitet |
 | ----- |
@@ -558,7 +682,7 @@ Very few verbs take ‘sein’ as a helping verb.
 | antworten | antwort | hat **ge**antwort**et** |  Sie hat heute geantwortet. |
 | surfen | surft | **ist gesurft** | Er ist am Strand gesurft. |
 
-###### *3\. Verben auf \-ieren*
+###### *3\. Verben auf \-ieren* {#3.-verben-auf--ieren}
 
 Stamm \+ **t** (ohne ge-)
 
@@ -570,12 +694,12 @@ Stamm \+ **t** (ohne ge-)
 | fotografieren | fotografiert | hat fotografier**t** | Er hat den See fotografiert. |
 | passieren | es passiert | es **ist** passier**t** | Was ist passiert? |
 
-###### ***Perfect of Irregular or strong verbs:  Unregelmäßige Verben (+haben/sein)***  
+###### ***Perfect of Irregular or strong verbs:  Unregelmäßige Verben (+haben/sein)***   {#perfect-of-irregular-or-strong-verbs:-unregelmäßige-verben-(+haben/sein)}
 
 | ge \+ Stamm \+ en Common patterns:  ·  i → u (finden, singen, trinken) ·  e/i → o (sprechen, schwimmen, nehmen) ·  ei → ie (schreiben, steigen)   The vowel also often changes in the present tense (du/er): liest, sieht, isst, fährt, schläft. |
 | ----- |
 
-###### *a) mit haben*
+###### *a) mit haben* {#a)-mit-haben}
 
 | Infinitiv | Präsens (er/sie/es) | Perfekt | Beispiel |
 | :---- | :---- | :---- | :---- |
@@ -595,7 +719,7 @@ Stamm \+ **t** (ohne ge-)
 | schreiben | schreibt | hat **ge**schr**ie**b**en** | Ich habe eine E-Mail geschrieben. |
 | schlafen | schl**ä**ft | hat **ge**schlaf**en** | Das Baby hat gut geschlafen. |
 
-###### *b)*  
+###### *b)*   {#b)}
 
 | Wann sein? 1\. Movement from A to B: gehen, fahren, fliegen, kommen, schwimmen, surfen 2\. Change of state: aufstehen, einschlafen, passieren 3\. The verbs "sein" (to be) and "bleiben" (to stay/remain): Ich bin zu Hause geblieben. All other verbs (majority\!) form the perfect tense using "haben" (to have). |
 | :---- |
@@ -612,7 +736,7 @@ Stamm \+ **t** (ohne ge-)
 | schwimmen | schwimmt | **ist** **ge**schw**o**mm**en** | Wir sind im See geschwommen. |
 | Surfen On water, use sein. On the internet, use haben. | surft | **ist** **ge**surf**t** | Er ist am Strand gesurft. |
 
-###### *5\. Trennbare Verben (+ haben / sein)*
+###### *5\. Trennbare Verben (+ haben / sein)* {#5.-trennbare-verben-(+-haben-/-sein)}
 
 | Regel:  trennbare Vorsilbe \+ ge \+ Stamm \+ t / en Das ge steht IN DER MITTE, between the prefix and the stem: einkaufen → eingekauft  	anrufen → angerufen |
 | :---- |
@@ -633,14 +757,14 @@ Stamm \+ **t** (ohne ge-)
 | ankommen | kommt **an** | **ist** **ange**komm**en** | Der Zug ist pünktlich angekommen. |
 | abfahren | fährt **ab** | **ist** **abge**fahr**en** | Der Bus ist schon abgefahren.  |
 
-###### *6\. Perfekt mit Modalverben*
+###### *6\. Perfekt mit Modalverben* {#6.-perfekt-mit-modalverben}
 
 | Modalverb allein (ohne zweites Verb):  hat \+ ge…t Ich kann Deutsch.  →  Ich habe Deutsch gekonnt.   Modalverb \+ anderes Verb:  hat \+ Infinitiv \+ Infinitiv (doppelter Infinitiv) Ich kann Deutsch sprechen.  →  Ich habe Deutsch sprechen können.                                                    (Infinitiv 1\)  (Infinitiv 2\) Ich kann machen.  →  Ich habe machen können. |
 | :---- |
 
 ## 
 
-## sein and haben in the → war / hatte
+## sein and haben in the → war / hatte {#sein-and-haben-in-the-→-war-/-hatte}
 
 | For sein and haben, Germans usually use the simple past (Präteritum), not the Perfekt. Ich war müde.  (more common than: Ich bin müde gewesen.) Ich hatte keine Zeit.  (more common than: Ich habe keine Zeit gehabt.) |
 | :---- |
@@ -689,7 +813,7 @@ RB \- Conjugation – Present \- Past – Perfect
 | **ihr** | sei**d** (you all are) | **wart** (you all were) | seid **gewesen** (you all have been) | komm**t** ... an (you all arrive) | k**amt** ... an (you all arrived) | seid **angekommen** (you all have arrived) |
 | **sie/Sie** | s**ind** (they / you (formal) are) | **waren** (they / you (formal) were) | sind **gewesen** (they / you (formal) have been) | komm**en** ... an (they / you (formal) arrive) | k**amen** ... an (they / you (formal) arrived) | sind **angekommen** (they / you (formal) have arrived) |
 
-###### *Perfect Tense (Perfekt)*
+###### *Perfect Tense (Perfekt)* {#perfect-tense-(perfekt)}
 
 **Colour key (sentences):  Subject  ·  haben / sein  ·  Other info  ·  Time / W-word  ·  nicht / kein  ·  Partizip II (end)**
 
@@ -983,7 +1107,7 @@ der Teppich (mas)
 4. Male so sein. Mas for akk sein**en**  
 5. Male so sein. **Mas for nom sein** 
 
-###### *es gibt \+ Akkusativ (fixed expression )*
+###### *es gibt \+ Akkusativ (fixed expression )* {#es-gibt-+-akkusativ-(fixed-expression-)}
 
 **Es gibt \= There is / There are**  
 
@@ -998,7 +1122,7 @@ der Teppich (mas)
 | einen  | Es gibt einen Park. |  |
 |  | Es gibt drei Parks. |  |
 
-###### *gefällt/gefallen \+ Dativ* 
+###### *gefällt/gefallen \+ Dativ*  {#gefällt/gefallen-+-dativ}
 
 tells us to whom or for whom something happens. 
 
@@ -1026,16 +1150,19 @@ Die Kirchen (Nominativ (subject, plural) )gefallen (Verb ) ihm (Dativ ).
 
   ![][image4]
 
-## Preposition Country: 
+## Preposition Country:  {#preposition-country:}
 
-| nach  | Wohin  | Exception:  in die Turkei/Schweiz/USA |  |
+| Wohin  | nach  | Exception:  in die Turkei/Schweiz/USA |  |
 | :---- | :---- | :---- | :---- |
-| in  | Wo? | In Munchen. *Exception*:  In die Turkei/Schweiz/USA ODER Aus der Turkei/Schweiz/aus den USA | SDMA |
-| Aus | Woher? |                                                                                                                                        Exception:  Aus der Turkei/Schweiz/aus den USA |  |
+| Wo? | in  | In Munchen. *Exception*:  In die Turkei/Schweiz/USA ODER Aus der Turkei/Schweiz/aus den USA | SDMA |
+|  | an | An der Universitat  |  |
+|  | in | in Munchen/Rom/ |  |
+|  | bei | bei Siemes/BCG |  |
+| Woher? | Aus |                                                                                                                Exception:  Aus der Turkei/Schweiz/aus den USA |  |
 
-## Preposition: Time and Dates 
+## Preposition: Time and Dates  {#preposition:-time-and-dates}
 
-## Dativ Preposition
+## Dativ Preposition {#dativ-preposition}
 
 Memory Trick: Von Zu S N A M B A G
 
@@ -1088,7 +1215,7 @@ Memory Trick: Von Zu S N A M B A G
 | **zum** | zu \+ **dem** | To“: Direction towards a person or place |  | **Dativ** |
 |  |  |  |  |  |
 
-## Akkusativ Preposition
+## Akkusativ Preposition {#akkusativ-preposition}
 
 Memory Trick: F U D B O G E
 
@@ -1111,7 +1238,7 @@ Memory Trick: F U D B O G E
 | wider | against (rare, literary) | wider den Willen |  |
 | pro | per (rare) | 10 Euro pro Person |  |
 
-## Wechsel präpositionen
+## Wechsel präpositionen {#wechsel-präpositionen}
 
 Memory Trick: A A H U U V I N Z  
 ![][image8]
@@ -1267,7 +1394,7 @@ Summary.
 * Two-way: Wo? \= dative / Wohin? \= accusative. Memory Trick: A A H U U V I N Z (an, auf, hinter, unter, über, vor, in, neben, zwischen)   
 * 6 mandatory contractions: zum, zur, am, im, beim, vom.
 
-## Adjective endings: neuer / neue / neues
+## Adjective endings: neuer / neue / neues {#adjective-endings:-neuer-/-neue-/-neues}
 
 An adjective **before** a noun gets an ending. An adjective **after** ist/sind gets no ending.
 
@@ -1304,8 +1431,8 @@ kein \= nicht \+ ein. Use kein for a noun with ein or no article. Use nicht for 
 | :---- | :---- | :---- |
 | **kein** | noun with ein/eine | **Das ist ein Computer. → Das ist kein Computer.** |
 | **keine** | plural noun, no article | **Das sind Bücher. → Das sind keine Bücher.** |
-| **nicht** | adjective | **Der Computer ist nicht neu.** |
-| **nicht** | verb | **Ich arbeite nicht.** |
+| **nicht** | adjective | **Der Computer ist nicht neu. Ich kann nicht gut Singen.**  |
+| **nicht** | verb | **Ich arbeite nicht. Ich kann nicht singen.**  |
 | **nicht** | noun with der/die/das or mein | **Das ist nicht mein Computer.** |
 | **nicht** | name | **Das ist nicht Peter.** |
 
@@ -1373,7 +1500,7 @@ rot, blau, grün, gelb, schwarz, weiß, grau, braun, orange, rosa, lila lila **(
 | **hoch → hoh-** | hoch | **ein hohes Regal** |
 | **no ending at all** | rosa, lila, orange, beige | **ein lila Stuhl** |
 
-## Adjektive: Komparativ und Superlativ
+## Adjektive: Komparativ und Superlativ {#adjektive:-komparativ-und-superlativ}
 
 | \+ Grundform | Aber \++ Komparativ (-er) | \+++ Superlativ (am … \-(e)sten) | English |
 | :---- | :---- | :---- | :---- |
@@ -1403,7 +1530,7 @@ rot, blau, grün, gelb, schwarz, weiß, grau, braun, orange, rosa, lila lila **(
 Extra \-e- in the Superlativ  
 ·       ⚠ Exception: groß → am grö**ßten** (not *größesten*
 
-###### *Making comparisons (Vergleiche)*
+###### *Making comparisons (Vergleiche)* {#making-comparisons-(vergleiche)}
 
 | Level |   | Pattern | Example |
 | :---- | :---- | :---- | :---- |
@@ -1441,7 +1568,7 @@ With gern (very common\!)
 
 •        Ich trinke **am liebsten** Wasser. → I like drinking water best.
 
-###### *Opposites, and the same idea in the comparative*
+###### *Opposites, and the same idea in the comparative* {#opposites,-and-the-same-idea-in-the-comparative}
 
 | Opposites | Comparative form | English |
 | :---- | :---- | :---- |
@@ -1457,9 +1584,9 @@ With gern (very common\!)
 
 **💡** ⚠️ teuer loses an e in the comparative: teu**rer**, not teuerer.
 
-## German Conjunctions & Connectors
+## German Conjunctions & Connectors {#german-conjunctions-&-connectors}
 
-###### *1\. Word order: the three groups*
+###### *1\. Word order: the three groups* {#1.-word-order:-the-three-groups}
 
 Every connector does one of three things to the verb. Learn the group, and the word order follows.
 
@@ -1476,7 +1603,7 @@ Two special cases:
 •         **nämlich** (because, you see) never starts the clause; it comes after the verb: Ich bin müde, ich arbeite **nämlich** viel.  
 •         **auch** (also, too, even) is an adverb that can sit almost anywhere; it is not a clause connector.
 
-###### *2\. Connectors by meaning*
+###### *2\. Connectors by meaning* {#2.-connectors-by-meaning}
 
 Word order column: **A** \= position 0, **B** \= verb to the end, **C** \= position 1 (inversion).
 
@@ -1512,7 +1639,7 @@ Comparison: **als** \= than (größer **als** ich); **wie** \= as (so groß **wi
 
 Not a connector: **wegen** \+ noun \= because of (**wegen** des Regens). It is a preposition, so no clause follows.
 
-###### *3\. Two-part connectors (Zweiteilige Konnektoren)*
+###### *3\. Two-part connectors (Zweiteilige Konnektoren)* {#3.-two-part-connectors-(zweiteilige-konnektoren)}
 
 | Pattern | Meaning | Example |
 | :---- | :---- | :---- |
@@ -1523,7 +1650,7 @@ Not a connector: **wegen** \+ noun \= because of (**wegen** des Regens). It is a
 | zwar … aber | admittedly … but | zwar teuer, aber gut |
 | je … desto | the … the … | je mehr, desto besser |
 
-###### *4\. Easily confused*
+###### *4\. Easily confused* {#4.-easily-confused}
 
 | Words | Difference |
 | :---- | :---- |
@@ -1537,7 +1664,7 @@ Not a connector: **wegen** \+ noun \= because of (**wegen** des Regens). It is a
 
  
 
-###### *Imperative*
+###### *Imperative* {#imperative}
 
 **Colour key:  Verb  ·  Person (Sie / wir)  ·  Object / other info  ·  Prefix (end)  ·  nicht / kein  ·  bitte / doch / mal  ·  dich / euch / sich  ·  und**
 
@@ -1806,7 +1933,7 @@ These are not imperatives, so they end with ?  The infinitive goes to the end.
 * Ich bin Student. → Student tells us who I am.  
 * Ich habe ein Auto. → ein Auto is the object.
 
-###### ***Konjunktiv II***
+###### ***Konjunktiv II*** {#konjunktiv-ii}
 
 The Konjunktiv II is the **irrealis mood** in German. It expresses what is not real, what is hypothetical, or what is said politely to soften a direct request.
 
@@ -1833,7 +1960,7 @@ würde is in **position 2**, and the infinitive goes to the **end**. Everything 
 
 **💡 würde \+ gern** \= would like to. **würde \+ lieber** \= would rather. ich würde, du würdest, er / sie würde, wir würden.
 
-## **4\. The spoken short form**
+## **4\. The spoken short form** {#4.-the-spoken-short-form}
 
 | Written | Spoken |
 | :---- | :---- |
@@ -1940,7 +2067,7 @@ The umlaut "ü" makes all the difference.\!
 ❌ *Geben Sie mir ein Bier\!* (sharp imperative)  
 ✅ *Ich hätte gerne ein Bier.* (polite)\!
 
-* ## Satzbau
+* ## Satzbau {#satzbau}
 
 ## ![][image24]![][image25]![][image26]![][image27]![][image28]
 
