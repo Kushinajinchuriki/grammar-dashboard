@@ -1513,6 +1513,13 @@ kein \= nicht \+ ein. Use kein for a noun with ein or no article. Use nicht for 
 | **toll / super** | great | **schrecklich** | terrible |
 | **möglich** | possible | **typisch** | typical |
 | **bunt** | colourful | **ganz** | whole |
+| **hart** | hard | **weich** | soft |
+| **kalt** | cold | **heiß** | hot |
+| **warm** | warm | **frisch** | fresh |
+|   |   |   |   |
+| **süß** | sweet | **sauer** | sour |
+| **salzig** | salty | **scharf** | spicy, hot |
+| **roh** | raw | **gekocht** | cooked, boiled |
 
    
 **Colours**  
