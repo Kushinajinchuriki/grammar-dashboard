@@ -256,17 +256,17 @@ Possessives take the same endings as ein / kein. Feminine and plural add \-e in 
 
 ###### *Which possessive? (Nominativ forms)* {#which-possessive?-(nominativ-forms)}
 
-| Person | English | Mask. *Nominativ* | Neut. *Nominativ* | Fem. *Nominativ* | Plural *Nominativ* | Hindi/Urdu hint |
-| :---- | :---- | :---: | :---: | :---: | :---: | :---- |
-| **ich** | my | **mein** | **mein** | **meine** | **meine** | mera/ my |
-| **du** | your (informal) | **dein** | **dein** | **deine** | **deine** | Tumhara . your |
-| **er** | his | **sein** | **sein** | **seine** | **seine** | Uska his |
-| **es** | its | **sein** | **sein** | **seine** | **seine** | Uska his  |
-| **sie** | her | **ihr** | **ihr** | **ihre** | **ihre** | uska (female) her |
-| **wir** | our | **unser** | **unser** | **unsere** | **unsere** | Hamara our  |
-| **ihr** | your (you all) | **euer** | **euer** | **eure** | **eure** | tum logo ka your |
-| **sie** | their | **ihr** | **ihr** | **ihre** | **ihre** | Unka their |
-| **Sie** | your (formal) | **Ihr** | **Ihr** | **Ihre** | **Ihre** | aapka / aap logo ka your |
+| Person | English | Mask. *Nominativ* | Neut. *Nominativ* | Fem. *Nominativ* | Plural *Nominativ* |
+| :---- | :---- | :---: | :---: | :---: | :---: |
+| **ich** | my | **mein** | **mein** | **meine** | **meine** |
+| **du** | your (informal) | **dein** | **dein** | **deine** | **deine** |
+| **er** | his | **sein** | **sein** | **seine** | **seine** |
+| **es** | its | **sein** | **sein** | **seine** | **seine** |
+| **sie** | her | **ihr** | **ihr** | **ihre** | **ihre** |
+| **wir** | our | **unser** | **unser** | **unsere** | **unsere** |
+| **ihr** | your (you all) | **euer** | **euer** | **eure** | **eure** |
+| **sie** | their | **ihr** | **ihr** | **ihre** | **ihre** |
+| **Sie** | your (formal) | **Ihr** | **Ihr** | **Ihre** | **Ihre** |
 
 ###### 
 
